@@ -1,0 +1,499 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-ic-3092645-text/cultivation.html">
+<link rel="prev" href="plucking.html">
+<link rel="next" href="manuring-experiments.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. CULTIVATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-cultivation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. CULTIVATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-tea-association-scientific-department.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN TEA ASSOCIATION / SCIENTIFIC DEPARTMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. AGRICULTURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="plucking.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PLUCKING
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. CULTIVATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="cultivation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. CULTIVATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-cultivation" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CULTIVATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="manuring-experiments.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MANURING EXPERIMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tulsipara-experimental-plots.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TULSIPARA EXPERIMENTAL PLOTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="halem-tea-estate.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. HALEM TEA ESTATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="behora-tea-estate.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. BEHORA TEA ESTATE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-cultivation" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CULTIVATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-cultivation">Chapter 3: CULTIVATION<a class="headerlink" href="#chapter-3-cultivation" title="Permanent link">&para;</a></h1>
+<h2 id="31-cultivation">3.1 CULTIVATION<a class="headerlink" href="#31-cultivation" title="Permanent link">&para;</a></h2>
+<p>‘t, The single plot experiments started in 1922, although the experiments are on large plots, suffer from the normal disadvantage of single plot experiments. We know that no two plots, if treated alike, would yield the same crop, and we cannot guess how great a difference is required to be considered as really due to the difference in treatment.,</p>
+<p>Among the 1g plots there are four which get identical treatment, a deep hoe and 6 light hoes. These yielded in 1935,— plot 78 ... 13.8 mds, Singlo planted 1916</p>
+<p>» 85 w. 10.9 4, Singlo _,, 1918</p>
+<p>» 89 .. IL 4, Matelli ,, 1917</p>
+<p>» 93 .« 8 ,, Matelli ,, 1916</p>
+<p>The plots are long narrow strips (375 by 50 feet) which were thought likely to sample the soil well.</p>
+<p>Comparisons of course should be only between plots with the same jat of bush. Under good treatment (but not under had) the Singlo variety yields a little better than Matelli. The age of the tea cannot now be making any great difference ; but the quality of the work in planting might still be having an effect.</p>
+<p>The 1918-planted Singlo was infilled from a poorer nursery than the 1916 planting, after failure of planting seed-at-stake in rgt7. The Matelli plants of 1917 and 1916 were planted from equally good one-year-old nurseries.</p>
+<p>The difference between the two Singlo plots can be partially accounted for by the fact that plot 78 bas one of its ten lines of bushes bordering clean cultivated soil, while all other plots have deep drains on each side. Plot 85 also contains a definite “‘bad patch” of soil, on which tea grows poorly, such as is present on no other plot except No. 8r.</p>
+<p>There is no ascertainable reason why plot 93 should yield<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">1</a></sup> pair of plots. No difference of less than 1.4 mds, per acre therefore can be ascribed to the effect of treatment.</p>
+<p>It is possible to obtain additional information by comparing yields towards the end of the experiment, with earlier yields, when, in some cases definite changes are apparent.</p>
+<p>Although age of bush is probably now making very little difference, it is better to confine comparisons to plots of the same planting, since plots to be compared are then not too far apart.</p>
+<p>The 1916-planted Singlo.</p>
+<p>Mads. tea per acre. Plot No. Cultivation.</p>
+<p>Average Average years 5 years : 1935</p>
+<p>1925-1929 1931-1935; 78 1 deep hoe, 1 forking round collars of bushes, 6 light hoes ih 13-1 13-8 79 As 78 but no deep hoe we 10-8 126 126 80 Trenched in 1921 and 1922 otherwise like 78 ve 10-0 19-9 13-9 81 As 78, but only 4 light hoes... ; 17 113 113 82 As 78, but 11 light hoes... 11:3 1255 126 83 As 82, but 8 rounds of surface scraping (cheeling) substitut-.</p>
+<p>ed For last 8 rounds of hosing 9-4 1230 124</p>
+<p>The conclusions formed on this evidence, comparing each result with that of the ‘‘standard cultivation” of plot 78, are :—- Plot 79.—The average difference due to the absence of deep hoeing is so small as to be of little practical importance even if it were definite. In 1935 good rain fell early, and it is very probable that the deep hoe exercised a good effect by maintaining soil cleaner of weeds in the early part of the season. Plot 80.--Of recent years has yielded just about the same as plot 78. It is probable that earlier yields were reduced as the effect of. the trenching. Plot 81.—In early years, when cover from bushes was little, the bad effect of reduced rains cultivation was greater. In later years, 4 light hoes instead of 6 or more does leave definitely more weeds and it is probable that the effect of reduced rains cultivation is still bad, though much smaller since the bushes have afforded better cover. Plot 82.—Results here make it appear that, although the result of intensive cultivation was good in early years, yet, eventually some harm is effected. It is more probable however that plot 82 has an inherently somewhat poorer soil than plot 78, although this could not be guessed. It is at any rate clear from this result that light hoeing beyond the point at which jungle is suppressed cannot make much, if any, difference for the better. Plot 83.—In early years, the scraping was not as effective as hoeing in suppressing weeds and crop certainly suffered. An efficient method of scraping was not at first developed. Over the last 5 years, results from hoeing and scraping have been practically the same in each year.</p>
+<p>The 1918-planted Singlo.</p>
+<p>Mds. tea per acre. Plot No Standard cultivation. i Average Average , 5 years 3 years 1935</p>
+<p>1923-1929 1931-1935<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">2</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">3</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">4</a></sup></p>
+<p>The small differences between plots 85 and 86 are considered to be fully accounted for by the presence of a bad patch of soil in plot 85.</p>
+<p>There is no reason to suspect plot 84 of having naturally bad soil. The plot carries very poor tea over its entire length. Its treatment was devised to show the effect of very thorough, deep, and relatively frequent soil stirring, without weed suppression.</p>
+<p>The soil is broken up to nearly a foot in depth, inverted, and very thoroughly stirred. Between these rounds of cultivation grass grows thickly. It is not coarse grass hike thatch : the plots started clean in 1921 and the cultivation has been sutticient to keep out coarse deep-rootitig grass. The thick mat of shallowrooting grass is clearly sufficient to reduce growth of tea very badly, and soil stirring without weed suppression is ineffective.</p>
+<p>The 1917-planted Matelhi,</p>
+<p>Mads, tea per acre. Plot No. Standard cultivation. Average Average</p>
+<p>5 years 5 years ,; 1935</p>
+<p>1925-1929 1930-1935 39 A deep hoe; one forking around bushes: 6 light hoes 10-0 116 11-4 37 As 89, but 11 rounds of sur-</p>
+<p>, face scraping instead of 6 light hoes =... ws</p>
+<p>10-3 10:8 11 88 A deep hoe, one forking round</p>
+<p>; bushes then only one light hoe when extra manure at the cost of 4 light hoes is applied —.., wel oT 15:7 16-0 Plot 87.—The treatment of this plot was devised to show the effect of suppression of weeds without soil disturbance, after the deep hoe. In early years crops were the same as with light hoeing. In later years when both supressed weeds almost completely, the apparent difference in favour of light hoeing is small and probably of no significance, but it is possible that some small bad effect has resulted from long continued scraping. Plot 88.—In 1gar the opinion was formed that weeds did harm by reducing the rate of formation of soluble nitrogen compounds (almost entirely as nitrate). The treatment of plot 85 was devised to test the speculative hypothesis that tea would not be harmed by weeds, if soluble forms of nitrogen were supplied us manure. In early years the tea on this plot disappeared under tall grasses which had to be sickled in September to enable plucking to yo on. After sickling, the tea showed green and healthy, not miserably yellow as tea under thatch normally is. Yield however was greatly reduced; and, on the hypothesis, it must be assumed that the presence of this dense grass reduced the availability of the nitrogen more than addition of 4o Ibs. nitrogen as sulphate of ammonia increased it. This in fact, was shown to be the case by estimation of the nitrate in the soil, As treatment persisted year after year, the coarse tall grass gradually disappeared and was replaced by low-growing shallow-rooted weeds, mainly dhub grass. The sulphate of ammonia being held near the surface, would encourage surface rooting weeds, while the increasing cover of the bushes was assisting. In September 1931 there was practically nothing to sickle and from 1932 sickling was abandoned as. unnecessary, The tea bushes had suppressed practically all weeds except a few ferns. Over the last five years the almost uncultivated plot has averaged 4 mds per acre more tea annually, just about the increase found from an additional 40 Ibs. nitrogen where both sets of plots are equally cultivated. We may assume, then that where weeds are suppressed by other means (in this case, cover from tea bushes), no harm occurs from absence of cultivation.</p>
+<p>These two plots, run at the same cost for cultivation and manuring combined, but giving 4 mds.</p>
+<p>extra tea per acre where manuring is substituted for cultivation, illustrate possibilities of reduction of cost of production.</p>
+<p>Differences in favour of the manuring are increasing.</p>
+<p>The 1o16-planted Matelli,</p>
+<p>Mds. tea par acre. Plot No. Standard cultivation, Average Average</p>
+<p>5 years 3 years 1935</p>
+<p>1925-1929 1930-1935 93 1 ordinary deep hoe: 1 round forking around bushes: 6 light hoes... ve 10-9 124 12-8 92 As 93, but with no light ho and 2 extra forkings around bushes. Sickled in June and</p>
+<p>September ... oa 6-2 10-1 10-5 94 As 93, but deep hoe to 18”</p>
+<p>- deep (instead of about 7”) ... 10-4 12:4 129 95, As 92, but no light hoeing in</p>
+<p>&gt; rains. Weeds sickled in June and September 45 79 85 Plot 92.—The most interesting comparison is that with plot 95.</p>
+<p>which also is uncultivated between the lines but does not have the clean circle maintained around the bushes. This clean circle appears to do some good but not to give the efficiency of cleaning the whole area, illustrated by plot 93. Plots go and gt up til!</p>
+<p>1929 were treated like plot 92, but received 6 and 12 forkings respectively. Plots go, gr and 92 yielded, and looked, alike. 6 or 12 forkings kept the circle no cleaner than 2 forkings, and the extra soil disturbance did no good.</p>
+<p>Plot go and 91 were then devoted to other experiments, Plot 94.—The additional depth of cultivation clearly does no good in normal years of early spring rain, though it does no harm. This 18"—deep cultivation is performed very carefully. No roots are cut, but are practically dissected out of the soil while that is being turned. The cultivation also is performed in such a manner that very little of the subsoil is moved upwards annually, but this plot now has a dark coloured top-soil to 18” depth.</p>
+<p>The lower average yield of 1925 to 1929 is accounted for by a serious drop in crop from the deeply cultivated plot in the year of droughty spring,</p>
+<p>1928, which affected yield in 1929 also. Plot 95.—The absence of weed suppression during the growing season of earlier years reduced crop very greatly, but the effect of the reduced cultivation is not to produce progressive deterioration of the bushes. On the contrary, as the bushes do slowly increase in size under continuous manuring the bad effect of the reduced cultivation is becoming less. The attempt to obtain information from these plots illustrates the uncertainties attending the use of single plots for experiment,</p>
+<p>At the same time, it docs appear clear that if any one plot is compared with any other, yield depends upon the degree of freedom from weeds, and any increase in depth, efficiency, or frequency of soil stirring does very little good, if any. (2). Trial of light hoeing (stirring the soil) against scraping (cheeling) to suppress weeds without disturbing the soil.</p>
+<p>In 1929, plots go and gr were divided into 10 smaller plots all treated alike (hoed) in 1929, 1930, and 1931. They were then divided into two sets of five plots each, which had yielded as below in Ibs. leaf per plot.</p>
+<p>Plot-set 1 Plot-set 2 1930 1981 total 1930 1931 total</p>
+<p>28 959 497 239 260 499 23200 DAL 463 224 248 472 a1 300 STi 215 272 B17 2060 BR) A 217 247 464 222 247 469 241 260 491 total 1159} 1285, 2tde ote tasT aad</p>
+<p>These two sets of plots started in 1932 equal in fertility, and further it is seen that there is a strong correlation between yields in 1930 and yields in 1931.</p>
+<p>In 1932, 1933, 1934 and 1935 plot-set 1 was light hoed five times per season, sufficiently often practically to suppress weeds. Plot-set 2 was scraped to an extremely shallow depth whenever plot-set 1 was hhoed. Neither has had a deep hoe since January 1931.</p>
+<p>The following yields were obtained :-—</p>
+<p>Plot-set 1 hood Plot-set 2 scraped Total 1932 Total 1934 ! Total 1932 Total 1934 and 1933 and 1935 and 1933 and 1935</p>
+<p>451 522 465 5il</p>
+<p>437 490 421 456 jad 564 515 578</p>
+<p>421 454 457 500</p>
+<p>418 45% 453 492</p>
+<p>2251 . 2489 2311 2537</p>
+<p>The ‘“‘scraped”’ plots appear to have gained slightly, and they remain just a little cleaner of weeds than the hoed plots. The difference equivalent to only about 1 md; tea per acre in four years, in favour of the scraped plots is not, however, statistically significant. It is interesting that, so far, no advantage has appeared from the stirring of the surface soil of the hoed plots:</p>
+<p>3. Tue Inpo-Cura prots.</p>
+<p>This variety of tea naturally grows strongly and yields very well. It is also being heavily manured (75 Ibs. nitrogen per acre), the intention being to observe the effects of reduced cultivation on tea giving such cover as to allow little growth of weeds.</p>
+<p>It must be emphasized that results like these shown below can be expected only under thick cover. There are no shade trees,</p>
+<p>Each trial is 6 times replicated. Tea planted in 1922 and treated alike till 1932.</p>
+<p>The total yields of each set of 6 plots destined for different treatment were alike in 1931.</p>
+<p>'Plot-</p>
+<p>Treatment 1932 1933 1934 1935</p>
+<p>1. Deep hoa the day after Normal cul- pruning, to bury prantivation A i ingsas isusual 155 1S 9d 2L28 deep hoe{ 2, [Deep hoe the day he. and six fore pruning, to leave ! light hoes. prunings unburied, to:</p>
+<p>roon the surface... MeL 178 18-4 20-91</p>
+<p>(| 3. |Hand weeded only, 4 times per season ww. L583 195 QE 2112</p>
+<p>4, |As 3, but with deep hoe to bury pranings Reduced in addition ART PATO</p>
+<p>11 5, light hoes only. No! Cultivation deep hoe ve LO F168 LBL 19-21 Noyes ‘ie i</p>
+<p>6. [Sickled only. No form, of cultivation what t ever wes we LHL 160 181 1861</p>
+<p>Differences required for significance 1067 114 Li) Ll</p>
+<p>It will be observed that the failure to bury prunings (compare plot-sets 1 and 2) has not yet made any difference to crop, which can be accounted significant, although the difference in favour of burying prunings was nearly significant in 1934, and had appeared to be progressive. Seasonal factors may affect differences between these plots. Early crop is less where the prunings are buried, presumably from reduction of the available nitrogen in the soil, while the loss is rather more than made up later. For example, in 1935.</p>
+<p>Mads. tea per acre si June July Aug. Sept. Oct. Nov. Prunings buried .. : 1:22 ! “es 458 4:36 412 3:39 0-08 Prunings left on:</p>
+<p>153 B67 446 412 B91. B15 0-65 sur face</p>
+<p>Hand weeding only (plot-set 3) has done quite as well as the intensive cultivation of plot-set 1. In 1932 hand-weeding was expensive. In 1935 there were so few weeds ever present, that their removal was extremely cheap. The addition of a deep hoe * to the hand weeding (plot-set 4) showed significant loss of crop in the first three years. In 1935 the loss is less and not significant. This is believed to be a seasonal effect. The loss of crop from deep hoeing falls mainly on the early crop, late crops again being rather better from the deep hoed plots.</p>
+<p>Where the comparison entails not only the burial against the non-burial of prunings, but also a deep-hoe against no disturbance of the soil at all, the early loss of crop is great, but is less when good rain falls early in the year. The cutting and disturbance of the mat of surface roots formed on the hand-weeded plots causes suffering from any approach to drought to be greatly intensified. In May 1934 the deep-hoed plots looked very yellow and miserable while bushes on the undisturbed soil were green and flushing. In 1935 this difference in appearance was very much less marked.</p>
+<p>Hand-weeded Plot</p>
+<p>Mds. tea = per_—aacry vo June July Aug. Sept. Oct. Nov.</p>
+<p>1934 Without deep hoe...) 81 998 339 474 344 355 109 With deep hoe... Lud 243 3:00 81 332 3:60 109 _ a ee Without deep hoe .... 1-79 282 440 daz axe 82d 091 With deep hoo ...! 1:22 &#36;17 £01 394 331 0-93</p>
+<p>The smaller losses at the beginning of the season, and slightly greater gains at the end of the season, from the deep hoed plots, in 1935 compared to 1934, might indicate the beginning of some benefit from deep hoeing to offset the damage from disturbing roots in dry soil. This will be made clear in future seasons. At present the difference is believed to be a seasonal effect. In 1934, 0.12 inches of rain fell in the critical month of March against 3.5 inches in March 1935 and consequently the damage from disturbance of roots was much less, and recovery of the bushes more rapid in 1935.</p>
+<p>Where four light hoes only are given, (plot-set 5) the plots carry a little jungle at times and crop is reduced significantly. Losses however are small.</p>
+<p>The plots on which the soil is never disturbed at all (sickled only : plot-set 6) give crops insignificantly less than the plots light hoed four times. The weed growth on these plots 1s steadily diminishing and it is expected that we shall be able to show plots receiving no attention at all—not even sickling. When that occurs, it is possible that these completely uncultivated plots may make up their present deficit. Although so Ingh yielding, these Indo-China bushes do not afford great density of cover, and permit enough light to reach the soil to allow growth of weeds, The suppression of weeds attained is believed to be associated with the dense occupation of the surface soil by tearoots. MANURING EXPERIMENTS.</p>
+<p>NitRocENous Manures.</p>
+<p><em>Scan pages 28–38 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report,_1935:_Agricultural_Branch/nid=3092645">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p28-1">
+<p>better than plot 89, and this difference must be set down to some inherent difference in soil, such as might occur between any other&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>A deep hoe; one forking</p>
+<p>around bushes; 6 light hoes 70 10-7 10-9&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>As 85, but all cultivation with</p>
+<p>fork-hoes —... ves 73 115 113&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>Cultivated with English straight</p>
+<p>handled digging fork, but</p>
+<p>only 3 times annually, and</p>
+<p>one forking around bushes ... 31 47 48&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="plucking.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. PLUCKING">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. PLUCKING
+</div>
+</div>
+</a>
+<a href="manuring-experiments.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. MANURING EXPERIMENTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. MANURING EXPERIMENTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

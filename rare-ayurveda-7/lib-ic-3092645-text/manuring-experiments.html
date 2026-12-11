@@ -1,0 +1,745 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-ic-3092645-text/manuring-experiments.html">
+<link rel="prev" href="cultivation.html">
+<link rel="next" href="tulsipara-experimental-plots.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. MANURING EXPERIMENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-manuring-experiments" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. MANURING EXPERIMENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-tea-association-scientific-department.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN TEA ASSOCIATION / SCIENTIFIC DEPARTMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. AGRICULTURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="plucking.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PLUCKING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cultivation.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CULTIVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. MANURING EXPERIMENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="manuring-experiments.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. MANURING EXPERIMENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-manuring-experiments" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 MANURING EXPERIMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="tulsipara-experimental-plots.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TULSIPARA EXPERIMENTAL PLOTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="halem-tea-estate.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. HALEM TEA ESTATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="behora-tea-estate.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. BEHORA TEA ESTATE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-manuring-experiments" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 MANURING EXPERIMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-manuring-experiments">Chapter 4: MANURING EXPERIMENTS<a class="headerlink" href="#chapter-4-manuring-experiments" title="Permanent link">&para;</a></h1>
+<h2 id="41-manuring-experiments">4.1 MANURING EXPERIMENTS<a class="headerlink" href="#41-manuring-experiments" title="Permanent link">&para;</a></h2>
+<p>Different quantities of nitrogen in single and divided doses.</p>
+<p>1. Soluble artificials.</p>
+<p>10 treatments, each 7 times replicated. Preliminary treatment totals of 1929 equalized. 1935 is the sixth year of continuous similar treatment.</p>
+<p>Nitrogen in rotation, two years as sulphate of ammonia, third year as cyanamide. This is to avoid great changes in soil acidity due to manuring. It is desired to measure the effect of the nitrogen alone, undisturbed by the secondary effect of changed soil acidity, and the rotation used has been successful in maintaining soil acidity with little change. Average acidity of soil February 1936 :—</p>
+<p>Manure pH of soil water pH. of noural salt per acre suspension, extract, No manure we ves jel 424 240 Ibs. nitrogen in 6 years... 543 4:29 480 ibs. nitrogen in 6 years... 531 4-26 720 Tbs. nitrogen in 6 yuars—... 339 429</p>
+<p>With each 2 lbs. nitrogen there are appliedt lb. phosphoric acid as superphosphate.</p>
+<p>1 Jb. potash as sulphate (muriate in 1933).</p>
+<p>Crops have been :—</p>
+<p>Tea mds. per acre.</p>
+<p>Average for different total</p>
+<p>Tea mds. per</p>
+<p>Average gain per 40 lbs. ni-</p>
+<p>How applied.</p>
+<p>19331934</p>
+<p>1931 dressings. aids</p>
+<p>1932</p>
+<p>1935</p>
+<p>Total, gio trogen.</p>
+<p>acre, a aS 11 Nil</p>
+<p>Nil</p>
+<p>12°8 2) 40</p>
+<p>1 Dose in March... 3} 40</p>
+<p>20 tbs. ,, fae}</p>
+<p>109</p>
+<p>20 4, y June...</p>
+<p>134 4; 80</p>
+<p>1 Dose ,, March...</p>
+<p>Ife A] 80</p>
+<p>40 lbs, ,, March va)</p>
+<p>40 4 May 5</p>
+<p>14-2 61 80</p>
+<p>400,000, March</p>
+<p>82-0 1945</p>
+<p>LEO 156</p>
+<p>1004, 4 Tone</p>
+<p>13:7 77 80</p>
+<p>19 4 March...)</p>
+<p>13-4</p>
+<p>143 161</p>
+<p>0, » duly}</p>
+<p>83-0} 8 120</p>
+<p>1 dose ,, March...</p>
+<p>16-0</p>
+<p>155 183</p>
+<p>947 9} 120</p>
+<p>60 Ibs, ,, March...)</p>
+<p>168 1941</p>
+<p>164</p>
+<p>60 4, 5 June ... ,)</p>
+<p>98'3</p>
+<p>958 14:3 10/1201 40 ,, ,, March...</p>
+<p>40 5 May lel 187</p>
+<p>173</p>
+<p>0 4 4 July... Difference required for Signi-</p>
+<p>0-78" 1-13</p>
+<p>0:80 ficance,</p>
+<p>Over the 6 years no significant difference appears whether the manure is applied in one dressing, or in two or three divided doses, neither does the date of application of the second dose make any practical difference. For the same total application of nitrogen, crop increase is practically the same,</p>
+<p>Crop increase is proportional to the quantity of nitrogen ipplied up to So Ibs, nitrogen per acre annually. 120 lbs. nitrose per acre gives a still further increase of crop but the increase Xr 40 lbs, nitrogen is less,. The cumulative effect of the manuring is marked.</p>
+<p>Increased crop mds. tea per acre anne over no manure Cost 0} manure</p>
+<p>! per acre</p>
+<p>1930 1931| 193211983} 1934 1935 @ Cale</p>
+<p>, &gt; outta).</p>
+<p>Rs, as, ps. 40 Ibs, nitrogen... 1°83 [2-42 3-42 316 4:40 382 16 0 6 80, ” 2 B46 15-20 17-19 16-53 863 820 32 1 0 120 5, vse 469 BL [9°92 [B42 1153 L014 as 1 6 Average per 40 Ibs, nitrogen ves 1:66 2-49 3-49 [3-02 4:10 3-86</p>
+<p>Although seasonal factors affect response to nitrogen, the general trend shows a strong cumulative effect. The bush cannot make full use of the nitrogen supplied till it has grown to sufficient size. This may explain the smaller responses per unit of nitrogen from the heaviest doses of nitrogen in earlier years. In 1935 responses are not far from proportional to the quantity of nitrogen applied.</p>
+<p>Increased crop over no manure.</p>
+<p>4o lbs. nitrogen wg «= 3.82 = = 3.86 — (0.04</p>
+<p>80 ,, ” .. 8.20 = 3.86 x 2 + 0.48</p>
+<p>120 ,, ” vw. ILI4 = 3.86 x 3 — 0.44</p>
+<p>Leaf from eight of the plot-sets was manufactured separately on 8 occasions during June and July 1935. Details are given in the report of the Chemical Branch, p. 51.</p>
+<p>Average valuations :— Ibs. nitrogen per acre. Calcutta (6 tas ters) London (4 tasters)</p>
+<p>Annas &amp; pies Pence.</p>
+<p>0 10 Il 1443</p>
+<p>40 10 9-4 14:32</p>
+<p>80 10 73 14-06</p>
+<p>120 10074 13:94</p>
+<p>Both London and Calcutta agree that the difference in value of the teas for an increase of 4o Ibs, nitrogen per acre is negligible, but that application of 80 or 320 Ibs. nitrogen per acre lowers quality significantly. In 1934, differences in quality for 60 Ibs. nitrogen per acre failed to be detected, so that 60 lbs. nitrogen may be taken as about the limit of safety for quality. Even with that lose there must be a slight lowering of quality, but the difference appears too small to be detected by the present market. In practice, moderate manuring appears to increase quality. This effect is believed to be indirect. Unmanured gardens can rarely afford to pluck really fine leaf, and plucking makes a big difference to quality, compared to the small difference due even to heavy manuring. In the above experiments the standard of plucking was very strictly the same for all plots. Unmanured plots gave yellower leaf. Apart from that, shoots from high and low yielding plots could not be distinguised apart. The manured bushes give more shoots from bigger bushes,</p>
+<p>2. Cattle MANvre.</p>
+<p>4 treatments 6 times replicated,</p>
+<p>Preliminary treatment totals of 1929 and 1930 equalized. Qaltle manure tons por acre.</p>
+<p>Mds. tea per acre, 1931 1932 ; 1983 to 1935 yy) y939 1933) 1034 1935 annually i; nil nil nil = G12) AT 896 767 805 5 nil 5 957] 10-23 1057) 1033 10-78 10 nil 10 / 10-10] 10:58 11-64) 1285 1279 20 nil nil —||-14-20| 11-66 10°38] 930 833 Difference required for significance vee O54 099 0:70) 0:64 = 0-95 The effect of the 20 tons cattle manure applied in April 1931, and not repeated, was showing significantly till the end of 1934. In 1935 its effect is negligible. Actually, slight increases still showed in the early months of 1935, but the later crops were equal to those from plots never manured.</p>
+<p>( 4o J</p>
+<p>Mds. tea per acre.</p>
+<p>June July Aug. . Sept. Oct. Nov. 20 tons cattle manure in: 1931 aa vee E26 124 138, 1-74 2-03 0-68 Never manured ve Ltt va3} 137 are 202 0-71</p>
+<p>This single dose of cattle manure now may be considered to be worked right out. It provided 160 Ibs. nitrogen per acre, which has produced the following increased crops of tea in mds. per acre,,</p>
+<p>1931 19321933. 1934-1935 Total</p>
+<p>2.08 2.19 1.62 1.63 0.28 7.80</p>
+<p>It is estimated that the same dressing of nitrogen in artificial form would have produced about twice as much increase at greatly less cost, at Borbhetta.</p>
+<p>Cost however varies greatly on different gardens. Where there are cooly-lines which have to be cleaned in any case, it must generally pay well to apply as manure the cattle manure collected, and it is well to compost with it such urine-soaked bedding as is also cheaply available, since nitrogen losses will be reduced. The cost of collection of organic matter in addition tc such sources of supply must, however, be carefully watched,</p>
+<p>The continuous applications (since 1933) show the following increased crops :— Tons cattle</p>
+<p>Tea mds. per acre, manure</p>
+<p>1932 i ‘ ‘ Total Annually Total 1931 (residual) 1933 1034 1935 increase</p>
+<p>5 200, 045) 0-76 . 16d 2-66 273 8:25 10 40 098) LUI 2°68 B18 4-74 14:69 As with the artificial dressing, increased crop is not far from proportional to the quantity of manure applied. The cumulative effect of continuous manuring is here again evident. The 1931 sample contained 4o Ibs. nitrogen per 5 tons cattle manure; the samples of 1933, 1934 and 1935 averaged over 60 lbs. nitrogen per 5 tons. The above increases in crop may be compared with those from the least efficient and the most efficient concentrated manures on the adjoining block of tea planted from the same nursery at the same time, also receiving 4o Ibs, nitrogen in 1931, none in 1932, and 60 Ibs, nitrogen in 1933, 1934 and 1935.</p>
+<p>1932 7 1933 toad aggs |, Total "Treatment.</p>
+<p>1931 (residual) increase Oileake "| 1:30 2-00 3:60 412 1. 12-97 Sulphate of.</p>
+<p>M11) 1-05 3-20 S04 G27 1 1767 ammonia</p>
+<p>The oilcake has produced about 1% times, and the sulphate of ammonia about twice as much increase as the same quantity of nitrogen as cattle manure, applied at the same time,</p>
+<p>It will be observed that, in 1932, sulphate of ammonia, as well as oilcake, show a greater residual effect than the same quantity of nitrogen as cattle manure.</p>
+<p>Quarry oF NITROGEN.</p>
+<p>(1). 7 treatments, 7 times replicated in randomized blocks. Here preliminary records were kept; but treatments being randomized within blocks, preliminary treatment totals were not quite equal, and the experimental yields reported are adjusted using the analysis of co-variance.</p>
+<p>4o Ibs. nitrogen per acre in 1931, no manure 1932, to determine residual effects.</p>
+<p>60 Ibs. nitrogen per acre 1933, 1934 and 1935.</p>
+<p>Yields in mds. tea per acre have been :—</p>
+<p>Annual</p>
+<p>Total cost of</p>
+<p>. ; : manuring</p>
+<p>Treatment. 1933 1934 1935 Total Byer) at present prices.</p>
+<p>Rs as. No manure vee O12) 658 G21 2291 tee nil Organte manures.</p>
+<p>laa i hea 1096 10- rod Oileake (rape) 10-18 10°33 13163 872 28-0</p>
+<p>11:12 Blood meal 10:10 48-11 Horn meal i, i 11-09 ps !</p>
+<p>3413 11-29 43-12 Soluble artifivials- Nitrate of soda... ate 88 10-89 ie O1 33-78 1087 37-2 Calcium cyanamide [12-13 124, 1130 ; 34:67 11-76 28-1 Sulphate of ammonia; 12-32 11-62 ; 12 48 136-42) 1351 27-1 Difference required; for significance .., i O62) OGL 062) 186:</p>
+<p>Oilcake has proved inefficient in each year, compared to calcium cyanamide or sulphate of ammonia. Apart from the oilcake, all other manures were roughly of the same efficiency within the first two years. By the third year sulphate of ammonia has gone definitely ahead of all other manures. In the totals for the three years, blood meal, horn meal, nitrate of soda, and cyanamide are equally efficient within experimental error, Oilcake 1s significantly less efficient and sulphate of ammonia more efficient than the average of these. The greater efficiency of sulphate of ammonia is ascribed to its power of increasing soil acidity. The relative inefficiency of oilcake can be ascribed only to the failure of some of the nitrogen compounds contained in it to become soluble.</p>
+<p>No manufacture of leaf from these plots was made in 1935; but in 1934, all with the exception of nitrate of soda but including the unmanured plots, were manufactured separately on 16 occasions, with the result that, neither in London nor in Cateutta could any difference in quality be distinguished.</p>
+<p>(2). 6 treatments, 3 times replicated without preliminary records.</p>
+<p>30 Ibs, nitrogen per acre 1920 and 1922 to 1931.</p>
+<p>8o Ibs, nitrogen per acre 1932, 1934 and 1935.</p>
+<p>No manure in 1921; or 1n 1933 when the bushes were eut back.</p>
+<p>In early years there were big differences between yields from replicates of the same treatment. Of late years, there has been good agreement, so that differences between averages become significant. Early differences in yield must have been duc to differences in the soils’ natural content of available nitrogen, while all have now fallen rough! hly "to the same level.</p>
+<p>; Mas tea per acre, 1935,</p>
+<p>Total crop. Gain. No manure 1 ves we 501 ve Sinews and hide tee aes ww 6°50 1-49 Nitrate of soda ve ve ve} 3:58 357 Oileake (rape) . 9-66 4:65 Green cuttings of boga medeloa (Tophrosia candida) 10-18 517 Sulphate of ammonia ... we we} 1b22 6-21 Difference required for significance .., ae oe) tn Oileake and boga medeloa cuttings (grown away from the land to which applied) yield alike within experimental error. All other differences are significant or on the verge of significance, The continuous application of nitrate of soda has spoilt the tilth of the soil, as has been demonstrated by physical tests. In early years nitrate of soda did quite as well as sulphate of ammonia, Plots to which sinews and hide have been applied continuously also have lost tilth to a lesser extent, this being ascribed to the action of gelatin as a protective colloid. The main cause of the inefficiency of this material, however, must be the unavailability of the nitrogen compounds contained.</p>
+<p>As in the other trial just quoted, oileake does not came out well compared to sulphate of ammonia. There is no indication of Jost tilth in the soils to which oilcake has been applied, but no improvement can be demonstrated.</p>
+<p>The green cuttings do at least as well. This is rich material containing 1% nitrogen in the fresh state, or about 3% in the organic matter. Such nitrogen is rapidly and efficiently available, and is very unlikely to benefit by the composting which has been recommended in some quarters for cuttings of green crops. Here again, no improvement in tilth or in organic matter content of the soil can be demonstrated, yet.</p>
+<p>Sulphate of ammonia has proved more efficient than the other manures tried. It has greatly increased the acidity of the soil, which probably explains its greater efficiency. There is no loss of tilth on these plots to which sulphate of ammonia has been applied for so long. On the contrary, it has been demonstrated by physical tests that the friability of the soil has been improved.</p>
+<p>Trial of (a) manures supplying ammonia as phosphate.</p>
+<p>and (b) the use of a single big dose of manure for vapid improvement of poor tea.</p>
+<p>The Light-Leaj Mesat-Plots at Borbhetta,</p>
+<p>These consist of 54 small plots of only 1/5oth acre each. As yields of individual plots varied very greatly, and were all very small, the area was divided into 9 blocks of 6 plots each, and only 6 trials conducted, each repeated 9 times.</p>
+<p>In 1931 one plot-set was left unmanured and the other five used for trials of manures providing phosphoric acid in the form of phosphate of ammonia, nicifos and ammophos, against mixtures of sulphate of ammonia and superphosphate.</p>
+<p>Sulphate of ammonia consists of 25.7% ammonia, the balance being sulphuric acid to keep it solid. The sulphuric acid sometimes has a value of its own, but not much, and generally it involves unnecessary freight. Superphosphate similarly contains 20% phosphoric acid; the balance being mainly lime in combination with it, and sulphate of lime, again generally useless.</p>
+<p>By combining the Phosphoric acid with the ammonia, freight on the useless ‘“‘carrier’’ is saved,</p>
+<p>These modern materials also have advantages in reduced tendency to cake, and in not causing the containing bags to rot as superphosphate mixtures do. Thus an extra charge of Rs, 5/- per ton for double bags is saved, and trouble of breaking up a caked mixture on arrival at the garden at least greatly reduced.</p>
+<p>It was shown in 1931 that all the mixtures were of equal efficiency for the same quantity of nitrogen, whether sulphate of ammonia and superphosphate, ammophos or nicifos were used,</p>
+<p>In 1932, the trial was continued, using only one form of phosphate of ammonia (Nicifos), together with nitrate of potash, against the normal mixture -of sulphate of ammonia, superphosphate, and muriate of potash, but increasing the dressings in 1932 from 40 to 80 Ibs. nitrogen on two of the plot-sets, and to 160 Ibs. on another plot-set. In 1933, 1934 and 1935 all manured plots had only 4o Ibs. nitrogen in the different forms. The following have been the results i</p>
+<p>Mauuring lbs. nitrogen Plot. per acre Phos.</p>
+<p>mds. tea per acre phoric Potash rr re acid as; 1931 jis 1933 ah , 1932 1938 1934 1935 Wie ape pe ee 1, ws Nit} Ni} wa |. me ATL 5891 5.37 4-58 "| &#36;0) 40) 40] 40} 40! nisitor nittate 665 8:26 9-27 7.78 40! 40; uo 40 40 super marinte 6-52 808 8-86 7-45 #/ 40) 80} 40) 40] 40! nicifos nitrate 744 8-90 9-65 7-91<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">1</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">2</a></sup></p>
+<p>(a). Trial of nicifos against superphosphate and sulphate of ammonia.</p>
+<p>Plot-sets 2 and 4 receive nicifos and nitrate of potash;</p>
+<p>Plot-sets 3 and 5 receive sulphate of ammonia, superphosphate and muriate of potash.</p>
+<p>Average yields</p>
+<p>(mds, tea per acre)</p>
+<p>1932 1983 1934 1935 Nicifos mixture (2 and 4)... we TIS) 858 G40 784 Sulphate of ammonia mixture (Band 5)... 1 7:20} 8-72 O38 8-00 Difference required for significance wee O49) O78 O49 O54</p>
+<p>For the same quantities of nitrogen, phosphoric acid “and potash, there is no difference in yield due to the different forms in which the constituents are applied.</p>
+<p>(b). The effect of a big dressing of manure applied once only,</p>
+<p>Increased yields over unmanured</p>
+<p>Ibs. nitrogen per acre, plots mds. tea per acre in 1932</p>
+<p>1932 1933 1934 1935 Total<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">3</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">4</a></sup></p>
+<p>Increased yield over unmanured</p>
+<p>Ibs, nitrogen per acre plots mds, tea per acre in 1932</p>
+<p>1932 1933 1934 1935</p>
+<p>Total 80 Ths. (average of plot sets band 5) 285) 354 ) 441 367 i 1447 of wes 160 Ibs, (plot-set 6) ... ve 443 505 5-72] + Difference due to 80 Ibs. extra nitrogen applied in 1932 only...) 168) LOL 13h Difference required for significance O-61 0-95 0-61</p>
+<p>During 1933, 1934 and 1935, all manured plots have received the same treatment. The differences in yield for these years, are due only to the difference in manuring in 1932.</p>
+<p>That additional manure in the form of soluble artificial applied in 1932 should produce significantly increased crop over four succeeding years, is a matter of great interest and importance,</p>
+<p>From these experiments it is clear that a large dose of soluble artificial may be used without fear to restore a bad patch of tea to profitable yield, the higher level reached being maintained by normal moderate manuring,</p>
+<p>Value of tea prumings as manure.</p>
+<p>Four trials four times replicated in randomized blocks. Experimental yields adjusted using analysis of co-variance.</p>
+<p>1st year of treatment.</p>
+<p>Treatment 1.—Prunings buried with deep hoe in January.</p>
+<p>Artificial mixture in March to supply</p>
+<p>4o Ibs, nitrogen, 20 lbs, phosphoric acid and 20 lbs, potash. Treatment 2,—As 1, without artificial. Treatment 3.—Prunings removed before deep hoe. No artificial.</p>
+<p>Treatment 4.—Prunings removed before deep hoe. Artificial as for treatment 1.</p>
+<p>"| Mds. tea per acre 1935.</p>
+<p>With Without |AY@™8"</p>
+<p>artificial. } artificial.</p>
+<p>eee Prunings buried a wee 1242 10:29 11-35 Pranings removed tes ve 1L77 9:17 10-47 Average... ons “| 12-14</p>
+<p>9°73 Difference between averages required for significance = .496 mds,</p>
+<p>The average gain of 0.88 mds. due to burial of prunings is therefore significant,</p>
+<p>The prunings appear to exercise greater effect in the absence of the artificial than in its presence, but this “‘interaction’”’ is not significant : within experimental error the sum of the separate effects of prunings and artificial is equal to the effect of the two used together.</p>
+<p>The prunings are estimated to have supplied 114 tons of dry organic matter per acre, containing 60 Ibs. nitrogen.</p>
+<p>4o Ibs. nitrogen as artificial produce 2:41 mds. tea.</p>
+<p>60 Ibs. nitrogen as prunings produce 0.88 mds. tea.</p>
+<p>The prunings therefore are very slow-acting and probably inefficient as sources of nitrogen as manure. Part of the nitrogenous matter probably remains in the soil to increase its organic matter content. The provision of so much organic matter as prunings may account for our failure to obtain anv evidence of advantage from the use of any additional form of organic matter as manure,</p>
+<p>In future years it will be interesting to observe the action of sulphate of ammonia on a soil receiving no organic matter at all. On the plots from which prunings are removed, fallen leaves also are picked up, while no weeds are allowed to grow on any of the plots.</p>
+<p>With this quantity of prunings there was no indication of any depression of tea crop at any time.</p>
+<p>Tria or Tea WASTE aS MANURE.</p>
+<p>The only tea available for this trial was 7 years old and had already received 200 Ibs. sulphate of ammonia per acre in March 1935. It is unlikely that young tea on fairly good soil already manured could make much use of further supplies of nitrogen and the apparent failure of the tea-waste and the very small effect of the sulphate of ammonia used for comparison are probably to be ascribed to this cause.</p>
+<p>6 trials, 6 times replicated in randomized blocks, yields in 1935 up to July r1th being used as preliminary yields. Final yields adjusted using the analysis of co-variance. All manures applied on June rgth. Previous trials show that they could not show effect before July 18th.</p>
+<p>The actual quantities of nitrogen applied per acre were :—</p>
+<p>As sulphate of ammonia .., 30 Ibs.</p>
+<p>As 7% mds. tea waste =... 22.7 Ibs.</p>
+<p>As 15 mds, tea waste 45.4 Ibs. Mads, tea per acre July 18th to November 28th inclusvie.</p>
+<p>Tea waste mds, per acre Average per</p>
+<p>0 Th 15 18 plots Without sulphate of am- .. monia ., “ 719 TAT 731 7:32 With sulphate of ammonia, “ 7870, 7-79 7:96 7-87 Average per 12 plots ... 753 763 7-63</p>
+<p>Between averages of 12 plots a difference of 0.16 mds, would have constituted a significant difference; but, although so accurate, these experiments fail to show any good effect to be due to tea waste. The difference due to the small dose of sulphate of ammonia is significant, but very small compared to the average effect of such a dose.</p>
+<p>We may conclude that tea waste is less efficient than sulphate of ammonia as manure, but not that tea waste has no value as manure. Cropping of these plots will continue in 1936, without further addition of manure, to see whether the effect of the manures applied in June 1935 then shows up.</p>
+<p>Trial of green crops.</p>
+<p>4 trials replicated in § blocks of 4 plots each.</p>
+<p>Preliminary treatment totals of 1933 equalized.</p>
+<p>Mds. tea per acre. j lbs, nitro- Plot- ef ge per set acre , ay buried in</p>
+<p>1934 1930 ovary 1 No nitrogen gar 790 nil 2 Cowpeas sown in March between every row, hoed in at end of May, in 1934 and again in 1935 vee, 923 797 58 3 Boga medeloa sown in March 1934 between alternate rows of tea,</p>
+<p>Resultant hedges kept —rigorously lopped up the sides and across the top at 5 ft. throughout 1934 and 1935, Loppings were buried immediately after weighing and</p>
+<p>; sampling te 8°56 8-20 153 4 30 Ibs, nitrogen per acre as sulphate of ammonia applied March 1934 and again in March 1935 veel 982 5 956 60</p>
+<p>Difference required for significance ; O32 0-37</p>
+<p>All plots received a basal dressing of 40 Lbs. phosphoric acid as basic slag and 4o Ibs. potash as sulphate in 1934 only. Without this dressing green crops grow very poorly at Borbhetta. With it, fully average crops of cowpeas and boga medeloa were grown, Sulphate of ammonia. The small dose of artificial produces significantly increased crops particularly in the second year. The tea, then, was in condition to take nitrogen, if it could get it. If the green crops fail to produce increased tea crop, it must be because they fail to supply available nitrogen to the soil.</p>
+<p>Cowpeas. Good crops of cowpeas were grown which contained at the time of hoeing in, practically as much nitrogen as was supplied as sulphate of ammonia, yet the increase in tea crop is negligible in both years. Cropping will be continued without further addition of manure, to make certain that no long distance residual effect from the cowpeas appears; but no effect is now expected from manure which has failed to show any effect for so long. No good effect on tilth is apparent in the soil in which 6 tons per acre of green stuff has been buried; and, if there were any such effect, it would be of no value unless it produced increased crops of tea or better tea.</p>
+<p>Weekly crops of tea over the two years were equal within experimental error, though there were indications of increases in the 4th and 5th weeks after the burial of the cowpeas. The most probable explanation of the failure of the cowpeas to do good is that, sown in spring on soil rich in nitrates, no nitrogen was fixed from the atmosphere, and that the nitrogen buried as cowpeas was merely returned to the soil from which it was taken and represented no fresh addition.</p>
+<p>Farther trials are to be made among young tea with several such ground crops allowed to grow for much longer periods, The more mature plants may fix nitrogen from the atmosphere, particularly as they will occupy the soil at seasons when soil nitrate concentration is very low.</p>
+<p>Boga medeloa. Over the two years during which the boga medeloa has occupied the soil, it has produced a loss of tea crop of 0.35 mds, tea per acre, which loss is within experimental error, There has however been no gain from the use of boga, medeloa, In the first year of growth, loss of tea crop from the plots under boga medeloa increased as the boga medeloa grew bigger, and the total loss for the season was significant. In the second year very large quantities of loppings were buried, and a gain not quite significantly great was made.</p>
+<p>Throughout the season gain appeared a few weeks after loppings were buried, followed by loss as the boga medeloa grew more leafy.</p>
+<p>Mds. tea per acre, 1935.</p>
+<p>No Boga Probable explanation of diffemanure medeloa rence due to boga medeloa To April 18th. oe OOG 0-08 ' Residual effect of loppings buried Sept, 1934 April 25th, May 2nd and</p>
+<p>9th, ve O18 0-12 + Loss due to burial of loppings on April Lith. May 16th, 23rd., and 30th. 0-27 0-40 © Gain due to burial of lopp-</p>
+<p>\: ings on April 11th, Jane 6th... 0-14 0:14 Gain ceases June 13th. and 20th. 0-36 0-28 Loss due to growth of boga i _medeloa among tea, June 27th, and July 4th... 0-49 O43 Slight loss due to burial of loppings on June 18th. July 11th. 0-28 0-28 Loss ceases July 18th. and 25th. 0-65 0-85 Gain due to burial of loppings on June 18th. August Ist. to 29th, 1:83 1:84 Gain from previous manuring counterbalancing losses from growth of boga medeloa. Sept. 5th, 12th, and 19th. 100 0-89 Loss from growth of boga medeloa exceeding gain from past manuring with loppings. Sept. 26th, and Get. 3rd. 0-72 0-57 Loss accentuated by effect of burial of loppings on</p>
+<p>Sept. 19th. Oct. 10th., 17th, 24th., and</p>
+<p>31st. . .. 134 174 Gain due to burial of lopp-</p>
+<p>. ings on Sept. 19th, Nov. 7th, 14th, 21st. and</p>
+<p>2th... . 0-60 0-57 Effect of growth of boga medeloa counterbalancing gain from past manuring with loppings.</p>
+<p>At the end of 1935 the tea under boga medeloa was holding its own in crop, and it certainly looked better than the tea on the corresponding unmanured plots; though the bushes are rather lop-sided, growing strongly on the side against the line where loppings were buried, and weakly on the side against the boga medeloa hedge.</p>
+<p>These hedges were reduced to bare sticks, 5 feet high, by cutting away the sides, and across the top on each of the three occasions on which they were lopped.</p>
+<p>On each occasion, the loppings were weighed and carefully sampled before burial on the plots on which they grew.</p>
+<p>April 11th.—Total weight of fresh green matter 3,616 Ibs. per acre consisting ofi Containing per cent</p>
+<p>Moisture Ash nee Nitrogen 1791 tbs, leaf... GeTL 239 8490 BQ 680 Ibs. green stem ws, TOT 199 aTRS 078 1145 Ibs, woody stem ss 6086 -EBE B1BE 0-52</p>
+<p>The average composition of the mixed stem and leaf at the time of cutting was :—</p>
+<p>Moisture . 63.64 %.</p>
+<p>Ash «1.99 %.</p>
+<p>Organic matter we. 32.44 %.</p>
+<p>Nitrogen uw. 1.057%.</p>
+<p>38.2 lbs, nitrogen per acre were hoed in as loppings.</p>
+<p>June 18th.—Total weight of loppings 4,313 lbs. per acre consisting of —</p>
+<p>1 aoe °</p>
+<p>Containing per cent ay: " Organic</p>
+<p>‘Moisture = Ash Nitrogen</p>
+<p>\: : matter 2877 Ibs. leaf... we T2559 153 25:88 1:03 781 Ibs. green stem wa TH5B 126 2321 038 655 lbs. woody stem ee) HOG LOT 3222 ; O34 The average composition of the mixed stem and leaf was :--</p>
+<p>Moisture vee 72.22%.</p>
+<p>Ash we LAT %,</p>
+<p>Organic matter . 26.37 %-</p>
+<p>Nitrogen .. 0,807%.</p>
+<p>34.8 Ibs. nitrogen were hoed in as loppings. September 18th.—Total weight of loppings 5,232 Ibs. per acre consisting of—</p>
+<p>Containing per cent</p>
+<p>Organic Ash Nitrogen</p>
+<p>Moisture matter ° Leaf 2977 Ibs. we 09°25 29-20 155 146 Green stem 3816 ,, ve TLO3 1 26-97 1400 0880 Wood ,, 1439 ., ve) UEBS 3470 102 0°68 The average composition of the mixed stem and leaf was :--</p>
+<p>Moisture 68.35 %.-</p>
+<p>Ash we 1.38 %.</p>
+<p>Organic matter ws) 30.27 %-</p>
+<p>Nitrogen ve 157%.</p>
+<p>60.5 Ibs. nitrogen were hoed in as loppings. Total nitrogen hoed in as loppings :—</p>
+<p>1934 ... 20.0 Lbs.</p>
+<p>April 1935... 38.2</p>
+<p>June 1935 we 34.8,</p>
+<p>September 1935 ... 60.5 4,</p>
+<p>Total... 153.5</p>
+<p>The boga medeloa will be left up to provide shade during the cold weather 1935-36, and will be again lopped in early 1936, after which the woody parts will be removed.</p>
+<p>In 1936, in the absence of the depressing effect, on tea crop, of the presence of growing boga medeloa in the tea, it is expected that definite gains in tea crop will appear.</p>
+<p>In connection with the use of boga medeloa, which appears so valuable in practice, several unsolved problems remain. Further information will be sought, on another block of tea, using boga medeloa, lopped and unlopped, manured and unmanured. Either manuring or lopping may be found to affect the efficiency of fixation of nitrogen.</p>
+<p>Trial of (a) application of artificial manure without following cultwation to cover it,</p>
+<p>(b) autunim against spring manuring.</p>
+<p>Four treatments, four times replicated with preliminary records.</p>
+<p>First year of treatment,</p>
+<p>Mas, tea per acre, mat Treatment, roan 1935 1935</p>
+<p>= 20th t0 ond July Total.</p>
+<p>to Nov June, end to</p>
+<p>Bist. Nov. \~ oe a 1} Manure broadcast on March 25th) 222 244 111-30 15-96</p>
+<p>1935, soil not cultivated at all till May 20th,<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">5</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">6</a></sup></p>
+<p>(a). Comparison between the results from plot-sets 1 and 2, shows that nothing was lost by failure to cover the manure, in 1935. Conditions however were very favourable to the trial. Good rain fell the day after application, under which conditions no loss would be expected from broadcasting a soluble manure, on flat land, without any other method of mixing with the soil. The dangers of failure to incorporate even a soluble manure with the soil are that it may be removed by high wind if the weather is dry, or that it may be washed by very heavy rain from high to low spots and possibly into drains,</p>
+<p>It will require several years of trial before it can be certain that a hoe may be saved, after manuring clean soil, under average conditions. It is however already considered that it would be safe to broadcast soluble manures, on clean flat. land, with no following cultivation, if the soil were moist at the time of broadcasting,</p>
+<p>(b). Autumn compared with spring manuring.</p>
+<p>It has been suggested that in districts liable to drought, the valuable early crop is reduced, not only by shortage of water, but by the delay in coming into action of the manures, which cannot be taken by the bush till the soil has sufficient water. The manure was applied to plot-set 2 on October 6th, 1934. Yields from these plot-sets had been practically equal up to that date, but from the October-manured plots yields increased definitely from October 27th onwards.</p>
+<p>In the early crops for 1935, the October-manured set continued slightly but definitely ahead of the March-manured plots, but fell behind later.</p>
+<p>The autumn manuring therefore has shown a slight advantage in producing rather better crops at quality seasons of thie year, though total crops are equal. In 1935 the spring rain (in March) was very favourable. It is possible that greater relative advantage may appear from autumn manuring in years of spring drought, and may do something to assist recovery of bushes which have suffered from drought.</p>
+<p>The autumn dressing of 1935 was delayed till October 25th, in the hope that the effect on the second flush teas in the following year might prove greater. In 1935, 0.15 inches of rain fell in October and 0.37 inches in November. The manure was applied to dry soil which remained dry, and the manuring of October 1935 failed to show any effect during the 1935 season. That there probably was some small good effect is indicated by the fact that while the October-manured plots yielded less than the March-manured plots in August, September and October, they rose to equality of yield in November. It will now be interesting to observe the behaviour of these plots in 1936.</p>
+<p>Potash AND Pxospuorre Actin.</p>
+<p>1. 16 treatments, 8 times replicated.</p>
+<p>Preliminary treatment totals of 1930 equalized,</p>
+<p>Fifth year of continuous similar treatment.</p>
+<p>Mds. tea per acre 1935, tba. potash per acre. veraves</p>
+<p>0 15 30 66 VETS. bs, 0/1245 |... 1280 [1284 9 12-70 for no phos: avid. Phosphoric 15 (1238 1272/1247 1268 1256 ,, 15 tbs., Acid 30 1269 |1274 1299 |ia9d tasd BUY, Per aero 60 1284 [1245 13-00 1330 1290 . co &gt; Average 1259 11263 12-81 1294 forno; for for tor potash 15 Ibs. 30 Ibs. 60 Ibs.</p>
+<p>potash potash potash</p>
+<p>Difference between yields from individual treatments required for significance = 0.906 mds, tea per acre, None of the differences are significantly great.</p>
+<p>The sixteenth set of 8 plots has received no manure at all, In 1935 this yielded 7.77 mds, tea per acre. This yield is increased, in the fifth year of continuous annual application of 4o Ibs. nitrogen, alone, by 12.45 less 7.77 mds. = 4.68 mds. tea per acre at a cost for manure (in Calcutta) of about Rs. 10/4,- for 195 lbs. sulphate of ammonia at Rs, 117/- per ton. Even if we could account significant the additional increase of 0.85 mds. from the use of 60 lbs, phosphoric acid and 60 Ibs. potash, the additional cost of the dressing is Rs. 18/+ per acre, which cannot show a prot.</p>
+<p>In 1933 and 1934 significant increases in crop did appear from the use of potash and phosphoric acid together, though not from either alone. These increases however were very small, and over the five years during which the experiment has progressed, the cost of the use of potash and phosphoric acid has been greatly in excess of the value of the increased crop.</p>
+<p>Probably at some time in the future, the soil’s natural contents of potash and phosphoric acid will be sufficiently depleted to render artificial additions necessary, but until this occurs costs may be reduced by relying on nitrogen alone, as far as crop is concerned. Borbhetta is more deficient in potash and phosphoric acid by any analytical test than nearly every other tea soil of which we have record, and crops other than tea show marked responses both to potash and phosphoric acid on it, yet the um assisted soil appears able to supply the 25 lbs. potash and ro Ibs. phosphoric acid annually which are estimated to be removed by the crop of tea taken.</p>
+<p>With regard to the effect of potash and phosphoric acid on quality, no experiments were made in 1935. The question is to be very thoroughly examined in 1936. In previous years valu tions have been slightly greater for the teas grown with phos phoric acid than for the teas grown without it, and although the difference was not proved to be significant, it is recommended that a little phosphoric acid should continue to be used in ordet to be on the safe side; but the cost of the phosphoric acid must be additional to that of the essential nitrogen. Phosphoric acid must not be applied at the cost of the nitrogen estimated to be necessary to produce the permissible crop. With a normal dose of 4o Ibs, nitrogen per acre, 20 tbs. phosphoric acid probably are enough and may be supplied as so Ibs, concentrated superphosphate which at Rs. 140/- per ton costs Rs. 3/2/-, in Calcutta. An expenditure of Rs. 13/6 per acre to supply qo. Ibs. nitrogen and 20 lbs. phosphoric acid, instead of Rs. 10/4/- for the nitrogen only, may be justified; but if 40 lbs. nitrogen are required, it would not be sound to spend Rs. 3/2/- on phosphotic acid and Rs. 7/2 to provide only 28 Ibs. nitrogen, Whete manuring costs must be strictly limited, the expenditure must be on nitrogen alone. The effect of the nitrogen on crop is certain, that of the phosphoric acid on quality very doubtful.</p>
+<p>With regard to potash, the evidence to date indicates that small doses make no difference to quality, while doses of 60 Ibs. per acre reduce quality slightly. As its effect on crop is so small there is therefore good reason to save all expenditure on potash for the present, at least where normal moderate dressings of nitrogen are used.</p>
+<p>2. Another set of plots has been manured with and without potash, phosphoric acid, or both since 1922. These are replicated only four times without preliminary records, and the experimental error is so high that the results must be looked upon as of little more than qualitative interest.</p>
+<p>If however potash, phosphoric acid or both had any considerable effect, results from them would have shown up by now.</p>
+<p>The actual yields in 1935 were :—</p>
+<p>Mads. tea per acre without with limo lime *¥@™88 No potash or phosphoric acid ve] LAOT] 1416) L411 Potash only... “ 1502] 1349] 14-92 Phosphoric acid only we ve UhO2 1382) 14-22 Potash and phosphoric acid... ee LOST 1482 1442</p>
+<p>Average Ladd 1405</p>
+<p>A difference of 2 mds, per acre between individual treatment yields would have been significant. 20 Ibs. nitrogen annually undoubtedly would have produced such a difference. In the 13 years a total of 805 lbs. per acre phosphoric acid {as super).has been applied to those plots receiving phosphoric acid, and 1,515 Ibs, per acre potash (as sulphate) to the plots receiving potash. The treatment with lime, potash and phosphoric acid continued without nitrogen from 1922 to 1925, and with 4o Ibs. nitrogen per acre to all plots, from 1926 to 1933 in the form of 3%4 ewt. per acre dried blood except in 1933 when sulphate of ammonia was used.</p>
+<p>In 1934 and again in 1935, 600 Ibs. sulphate of ammonia per acre were given to all plots in the attempt to cause effects of potash or phosphoric acid deficiency to show up.</p>
+<p>Bushes on the plots which have never had anything but nitrogen, so far, appear healthy and exhibit normal growth.</p>
+<p>All the plots were heavily cut back in 1928. At no time has potash, prosphoric acid, or both, appeared to assist recovery after pruning.</p>
+<p>Som Aciprry AND LIME.</p>
+<p>1. In the experiment last quoted, lime was applied to give a total of 1,700 Ibs. pure lime per acre in the 13 years, of which about 52 Ibs. have been neutralized by the sulphate of ammonia used in the last 3 years. From the results quoted it will be observed that the effect on crop of such small doses of lime is negligible, although the effect on soil acidity is significant.</p>
+<p>2. The effects of single larger applications of lime in 192? have also been observed in following years. The experiments were started on young tea (planted 1919) without preliminars records and each trial was replicated only five times. The occurrence of a small number of plots affected by “bad patches” makes the estimate of error high, but the accuracy is sufficient! to show that small doses of lime have very little effect, althoug! the biggest dose, enough temporarily to make the soil nearly neutral in reaction, has a distinct effect.</p>
+<p>By 1924 the effects of lime had been small, and the yields in that year are quoted for comparison with the 1935 yields.</p>
+<p>Mads. tea per Average pH acre of soil</p>
+<p>1924 1935 1924 1934 1. No manure 1L56 935 BLL 552 2.1 15 mds. crushed limestone only in ;;</p>
+<p>1922... «| L069 898 540 i 5-60 3. No lime, 40 Ibs. nitrogen annually .. 1b84 11544) 516] 52d 4. 15 mds, crushed limestone in 1922, and 40 Ibs. nitrogen annually... 11-94 15°68 5:50) 5:32 5. 124 mda, slaked lime in 1922, and</p>
+<p>40 Ibs. nitrogen annually ve FILTH W540 Sb2 5-33 5, 30 mds. crushed limestone in 1992.</p>
+<p>and 40 lbs. nitrogen annually... [11°73 (15-80 5:65 537 7, 25 mds, slaked lime in 1922, and 40 i</p>
+<p>Ibs, nitrogen annually ve [LLLT Ltd SL 5d0 8.1 10 mds, crushed limestone in 1922, i !</p>
+<p>1923 and 1924, and 40 Ibs. nitrogen annually we »fLEG7 ldd4 602 351 Y. 80 mds. crushed limestone in 1922 and 40 Ibs. nitrogen annually we LD 12:67 6465 5-68</p>
+<p>Difference required for significance... |... UBS}.</p>
+<p>Since 1927 nitrogen has been applied as sulphate of ammonia,</p>
+<p>The smaller doses of lime have not affected crop, but the heaviest dose has produced a significant loss. Although the soil is now almost normally acid, it still contains excess lime.</p>
+<p>Even the most heavily limed tea on this otherwise good soil is still much better than average tea, and the loss from liming would not, be suspected but for the comparison with the unlimed soil, This is not an uncommon experience in practice where large dressings of lime have been applied artificially even when the surface soil is still under-acid. No case is known where tea has been successfully planted on soil not naturally acid. Even soils which have continued to grow good tea for years after heavy liming, have sometimes failed when eventually replanted.</p>
+<p>3. A third trial to determine more accurately the effect of small changes in soil acidity were commenced in 1930, with 9 replications of each treatment, the preliminary treatment totals of 1929 being equalized.</p>
+<p>Mds. tea per acre pH of soil</p>
+<p>Dressing in 1932 - —_</p>
+<p>1929 1935 ) 1931</p>
+<p>1935 560 Ibs. pure lime por acre</p>
+<p>15-70 15-36 600 5:3Y</p>
+<p>(930 Ibs. slaked lime)</p>
+<p>1636 553 538 No lime or sulphur... L58L</p>
+<p>1673 BAT 5:30 400 Ibs. sulphur... 15°75 Difference required for si ignificance</p>
+<p>- bay</p>
+<p>The temporary nature of the change in soil acidity from the use of small dressings of lime or of sulphur is again indicated. 1,200 Ibs. sulphate of ammonia per acre have been applied to all plots in the interval,</p>
+<p>The effect on crop also is small. In early years there was no significant difference. Differences are greater in 1935 than in any previous year, in spite of the present small differences in soil acidity. Even in 1935, only the difference between the extremes, sulphur against lime, is significantly great,</p>
+<p>4. It is only when lime dressings are very large that great effects on growth are observed.</p>
+<p>We have not any sufficiently large area of tea available to make measurement of yield possible ; but a number of small plots serve sufficiently well to demonstrate the effect of large dressings.</p>
+<p>These plots, which were then occupied by tea, received respectively in 1922 no lime, 50, 100, 150, 200, 300 and 400 mds. per acre of crushed limestone. There was no obvious effect o the appearance of the tea after two years.</p>
+<p>Bushes were ther uprooted and new bushes planted. At the end of 3 years there was no obvious difference with dressings of up to 150 mds. crushed limestone per acre; but the bad effect of the heavier dressings was very marked. Half of each plot was then dressed with a quantity of sulphur calculated to be equivalent to the limestone previously applied. The sulphured halves then recovered, while the bushes on the heavily-limed but unsulphured plots continued to deteriorate,</p>
+<p>In 1935 the most heavily limed areas contain only a few living bushes while even the more moderately limed areas show weaker growth than that of the unlimed area. The sulphured halves of the heavily limed plots grow normally good bushes.</p>
+<p>Similar smal! scale demonstrations of the effect of very heavy dressings of sulphur in 1933 and 1934, on tea already established, now show reduced growth on the sulphured plots.</p>
+<p>The differences in soil acidity are again found to become less with time,</p>
+<p>. pH. of soil</p>
+<p>‘Total sulphur mn es a por acre, January 5 October</p>
+<p>1935 1935 nil 5.30 4:90</p>
+<p>500 450 #15</p>
+<p>1900 Al 390</p>
+<p>3000 365 570</p>
+<p>Even on the most acid plots the tea is fully up to average in appearance, but is just noticeably poorer than the untreated tea.</p>
+<p>As far as can be judged from examinations of large numbers of tea soils, tea is best suited by soils of pH between about 5.0 and 5.6, into which range the great majority of North East Indian tea soils fortunately fall.</p>
+<p>Very few cases of soils of pH of less than 5.0 have beet found. A considerable number (though a small percentage of the total area under tea) of soils.on which tea grows poorly have been found to have acidities between 6.0 and 7.6. Most of these are from ‘‘bad patches’’ of small extent. In many such cases the presence of charcoal, or broken pottery, in the soil indicates contamination with wood ash, when the bad ‘‘condition”’ of the soil due to the deflocculating effect on the clay of soluble bases, is probably as big a factor in causing infertility as the low acidity.</p>
+<p>Other cases are old white-ant (termite) hills. The soil of these is approximately neutral in reaction. The reason for their lack of acidity is undetermined, but they consist of yellow subsoil brought up from a considerable depth. All new deposits from rivers in North-East India are slightly alkaline, neutral or of low acidity. It is probable that the older soils which are good tea soils are acid only because the lime has been washed out of them, and it may be presumed that this lime accumulates in the subsoil, from which the termites build their mounds.</p>
+<p>These mounds in their natural state will not grow tea, but an average case will carry good tea if treated with about 1% ozs. sulphur per square yard, and given the plant food in which they are naturally deficient.</p>
+<p>There are however a number of large areas, particularly in the Dooars, on which crops other than tea are good, but tea fails to grow. These are relatively recent flood deposits from rivers which have passed through limestone in the hills, and the only cause to which the failure of tea can be assigned is the presence of excess lime and magnesia. Any soil with more than 0.05% of lime soluble in one per cent citric acid solution must be looked upon with suspicion, though a soil rich in organic matter or clay may stand a little more lime and still do well under tea,</p>
+<p><em>Scan pages 39–67 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report,_1935:_Agricultural_Branch/nid=3092645">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p48-1">
+<p>5) 401 80] 40) 40) 49 super — imuriate 7-88] 9:36 1 9.91] 9.55&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>40] 160} 40) 40} 40} nicifos nitrate 9-14 10-64 11109 9.29 Significant difference :— te i 070) L410! 0-701 0.76&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>tbs, (average of plot-sets 2 and 3) L07 258 ) 3:69 3:03 11127&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>Ibs. (average of plot-sets 4 and 5): 295 ) S54) 441 367 14°57 Difference due to extra 40 uy</p>
+<p>nitrogen applied in 1932 only O98 90] O12 O64 3:30 Difference required for significance , 0-49 0°78 0-49; 0-54</p>
+<p>Similarly the 160 lbs. dose in 1932 shows long-lasting effect compared to the 80 Ibs. dose,&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Manure broadcast on March 25th) 224 240. (i 21) 1585 1935, and covered at once by</p>
+<p>light hoe, o Manure broadcast and covered by aL POL “1088 i 1610</p>
+<p>light hoe, on October 6th 193+ and again on October 23th 1935.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>No manure ves we! 229) VG4 B33] 1256</p>
+<p>0-18 0-88 1-20 Difference required for significance, O'17&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="cultivation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. CULTIVATION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. CULTIVATION
+</div>
+</div>
+</a>
+<a href="tulsipara-experimental-plots.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. TULSIPARA EXPERIMENTAL PLOTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. TULSIPARA EXPERIMENTAL PLOTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

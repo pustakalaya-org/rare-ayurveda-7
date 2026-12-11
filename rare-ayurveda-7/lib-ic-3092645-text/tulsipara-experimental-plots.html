@@ -1,0 +1,589 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-ic-3092645-text/tulsipara-experimental-plots.html">
+<link rel="prev" href="manuring-experiments.html">
+<link rel="next" href="halem-tea-estate.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. TULSIPARA EXPERIMENTAL PLOTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-tulsipara-experimental-plots" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. TULSIPARA EXPERIMENTAL PLOTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Annual Report (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-tea-association-scientific-department.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN TEA ASSOCIATION / SCIENTIFIC DEPARTMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="agricultural.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. AGRICULTURAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="plucking.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PLUCKING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cultivation.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CULTIVATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manuring-experiments.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MANURING EXPERIMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. TULSIPARA EXPERIMENTAL PLOTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="tulsipara-experimental-plots.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. TULSIPARA EXPERIMENTAL PLOTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-tulsipara-experimental-plots" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 TULSIPARA EXPERIMENTAL PLOTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="halem-tea-estate.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. HALEM TEA ESTATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="behora-tea-estate.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. BEHORA TEA ESTATE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-tulsipara-experimental-plots" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 TULSIPARA EXPERIMENTAL PLOTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-tulsipara-experimental-plots">Chapter 5: TULSIPARA EXPERIMENTAL PLOTS<a class="headerlink" href="#chapter-5-tulsipara-experimental-plots" title="Permanent link">&para;</a></h1>
+<h2 id="51-tulsipara-experimental-plots">5.1 TULSIPARA EXPERIMENTAL PLOTS<a class="headerlink" href="#51-tulsipara-experimental-plots" title="Permanent link">&para;</a></h2>
+<p>g treatments each 7 times replicated. Preliminary treatment totals of 1930 equalized. Experiment commenced in January 1931.</p>
+<p>Yields for 1931 averaged 3 mds. per acre on account of mosquito blight. The following yields have since been obtained.</p>
+<p>Mds, tea per acre</p>
+<p>Total</p>
+<p>Plot-set</p>
+<p>4 years</p>
+<p>1934 1935</p>
+<p>1932</p>
+<p>1933 Pruned annually 3, Pruned December, without clean-,</p>
+<p>10-74) 904) 86-02</p>
+<p>' 6-88</p>
+<p>4-96 ing out 1, Pruned December with light</p>
+<p>10-94} 10-28] 39°75</p>
+<p>L118 cleaning out...</p>
+<p>11:20 5, Pruned December, stick pruned December 1930, since lightly</p>
+<p>10-16</p>
+<p>O51} 10-28) 875 cleaned out annually</p>
+<p>5°80 7, Prunned mid-April (after frst</p>
+<p>845) 7-34) 31-00</p>
+<p>9-82 flush) with light cleaning out Praned ia alternate years. 4, As 1, but pruned December</p>
+<p>15-37) 909 40-89 1930, 1932, 1934 only</p>
+<p>10-00</p>
+<p>9:28 2, As 2, but pruned, December</p>
+<p>13-33 10:36} 43-11</p>
+<p>10°93 1930, 1932, 1934 only</p>
+<p>B49 6, Stick pruned December 1930, pruned with light cleaning ont</p>
+<p>12-93} 9-54) 39°43</p>
+<p>December 1932 and 1934.</p>
+<p>Ted &amp;, As 4, but pruned April 1930,</p>
+<p>15°39) 7-86} 43:24</p>
+<p>10-37</p>
+<p>9°62</p>
+<p>1932 and 1934 Pruned at intervals of 18 months 3. Pruned with light cleaning out:</p>
+<p>June 1931. December 1932,</p>
+<p>7-37 15-25 43-17</p>
+<p>9-33</p>
+<p>11-22</p>
+<p>June 1984</p>
+<p>Difference required for si</p>
+<p>1-30| 1:48</p>
+<p>109 ficance</p>
+<p>The 1935 results taken alone provide no striking new information, but confirm previous results,</p>
+<p>Mas, tea per acre, 1933</p>
+<p>Pruned on|Pruned on; Average leyear 2-year of old wood old wood 14 plots, Pruned December without cleaning out ... 904 9:09 9-07 Praned Decembor with light cleaning out 10:28 10:36 10-32 Proned December with light cleaning out, 1931 and since : stick'pruned in December 1930 so to see 10°28 954 9a} Pruned April after Ist. flush we TB4 137 735</p>
+<p>Average of 28 plots... we 9289-09</p>
+<p>Again as in 1933, there is no difference in yield whether pruning is on one-year-old or two-year-old wood, when both are plucked alike. When the tea is pruned there is a gain from cleaning out, In 1935 this gain persisted to the end of the season. In most years, at some date after mid-season, gain has ceased and loss has shown late in the season. It seems possible that this change is correlated with the degree and date of attack by mosquito blight. Mosquito blight was practically absent in 1935.</p>
+<p>The bushes stick-pruned before the 1931 season, which showed heavy losses for the four following years, have practically recovered by 1935. Whether they will show any eventual gain remains to be seen. The pruning in April continues to show heavy loss. Although a good first flush is taken, the time wasted during the growing season is not recovered during the same year.</p>
+<p>Neglecting 1931 when crops were almost negligibly small on account of terrible mosquito blight attack, two two-year cycles of pruning in alternate years have now been completed, and it is convenient to compare the results with those from annual prut ing. By considering averages of two years the experimental error is greatly reduced. At Tulsipara there is not such a close correlation between yields of successive years as there is at Borbhetta, but plots which do relatively poorly in one season tend to make it up in the next,</p>
+<p>First 2-year cycle Second 2-year cycle average yields 1932 average yields of 1934 and 1933 and 1935</p>
+<p>Means of 7 Means of 7 plots plots</p>
+<p>——— Mean ~~ Mean j &gt; 7 : q</p>
+<p>Praned Brel 7 " Pruned Frm dl “f u anmual-| pi annmal-| Ut &amp;e ots</p>
+<p>Coy ernate ly {ternate</p>
+<p>* years , years Praned Dec. no cleaning out 842) 961) 901 9-90 ' 1238: 111 Praned Dec. with light cleaning out vee O76) HTL 973 11061 LSE Liege Praned Dee, with light cleaning ont since 1930; but stick praned 1930...) 798 S48} 828 900 11-23 1lOaT Pruned April after first flush : with light cleaning out... 760) 10271 803° 7-90 (1162 976 Averages of 28 plots va) BEA 952 957 1178 Dijference required for significance Between averages of 7 plots LLU mds. 102 mds. Between averages of 14 plots O73, 0-72, Between averages of 28 plots 055, O51</p>
+<p>Leaving tea unpruned in alternate years.</p>
+<p>In both cycles there is a significant gain compared to annual pruning. When however the tea is cleaned out, annual pruning does as well as alternate-year pruning in the first cycle, and only just siginficantly worse in the second cycle.</p>
+<p>The gain from leaving unpruned is greatest when the tea is pruned late (April). There is yet no sign of deterioration from leaving tea unpruned,</p>
+<p>Cleaning out.</p>
+<p>Light cleaning out shows significant gains on annually pruned tea in most years but not in all. Its good effect is always great on early crop, but the effect ceases and is usually reversed late in the season. This is believed to be due to the comparative immunity to mosquito-blight attack of bushes not cleaned out. In 1935, when mosquito was absent, the gains from cleaning out persisted.</p>
+<p>On tea pruned in alternate years, there has been no gain from cleaning out.</p>
+<p>The drastic stick-pruning prior to the 1931 season has produced significant losses: but in 1935 the bushes may be considered to have recovered.</p>
+<p>April prummng.</p>
+<p>In spite of giving a big first flush, the following loss of part of the growing season is not made up in the same year. If the tea is left unpruned in the following season, this loss is made up in that season. If pruning is annual, loss from late pruning is annual,</p>
+<p>Pruning at intervals of 18 months,</p>
+<p>Two more years are required before two cycles are completed.</p>
+<p>We can however observe the cflects over the last four years compared with both annually-pruned and with alternate-yearpruned tea, all lightly cleaned out when pruned.</p>
+<p>Mds. tea per acre</p>
+<p>-——| Total</p>
+<p>1932 1933 1934 1935 1. Pruned Dec, 1930, 1932, 19384 849 10-93 13-33 10°36 43-11 2. Pruned Dee. annually 7-27 11:26 10-94 10-28 39-75 3. Pruned June, 1931, Dee. 1932</p>
+<p>June 1934 ... . 9-33 [11:92 737 18:95 (43-17</p>
+<p>In 1932 tea (No. 3) pruned at 18-month intervals, was uttpruned after pruning in the June of the previous season and it gives much more than the annually pruned tea (No. 2) and a little more than the tea pruned six months earlier (No. 1),</p>
+<p>In 1933 after pruning on 18-month-old wood it gives the same crop as the tea pruned at the same time either on 12-month-old or 24-month-old wocd. This appears general as is it occurs also at Borbhetta,</p>
+<p>In 1934 when pruned in the growing season it, of course, loses crop heavily,</p>
+<p>In 1935 when unpruned it yields much more than the other two, both of which were pruned, and roughly makes up the loss made in 1934 compared to tea pruned in alternate years,</p>
+<p>Total crop 1934 and</p>
+<p>1935, mds. tea per acre.</p>
+<p>Pruning at intervals of 2 years ... 23.69</p>
+<p>” ” sy ” 1% ” 22.62 ba) FB) vy yy I ” wes bee 21.22</p>
+<p>Over the complete three-year cycle 193 3, 1934, 1935 crops are not significantly different whether tea is pruned annually or at 18 months intervals,</p>
+<p>Total crop, 3 years. Pruning at 18 months intervals 33.84 mds.</p>
+<p>by 99 12 ” ” ne 32.48 9 There appears therefore to be no objection to June pruning So long as the bushes are left unpruned in the following year to make up the loss which must be made in the year of pruning,</p>
+<p>PLUCKING. 9 treatments each 7 times replicated. Preliminary treatment totals of 1930 equalized. Fifth year of continuous treatment.</p>
+<p>Weekly plucking.</p>
+<p>Mads, tea per</p>
+<p>Style of plucking</p>
+<p>. acre averages of 7 plots, 1935 Ll. 6° initial growth then to janam 12-26 2. 3” ” ” ” uM ” 111 3 6, ” » 4 big leaf once only wee 11-95 5 8” at ” a” »” ” ” ” ” 10°74 4, 67 ” im + 9 9 ov till mid-August .., 10°33 6. 4", ” » 9» 1» 9 throughout season 3-67</p>
+<p>Difference required for significance between averages of 7 plots 0-92</p>
+<p>- Influence of initial growth and of leaving a leaf.</p>
+<p>‘ Plucking to Plucking to Average of</p>
+<p>. ® leave a leaf</p>
+<p>Janam once only 14 plots, Initial height 6” 12-26 11-95 12-10 ” » 8 It11 10-74 10-92 Average of 14 plots 11-68 11-34</p>
+<p>Between averages of 14 plots a difference of 0.65 mds. is significant.</p>
+<p>Whether a leaf is left (once only) or not, is not now affecting crop significantly, although losses from leaving the leaf in early years were considerable. Loss from leaving the longer initial growth still continues to be significantly great. This also was the experience in the similar experiments at Borbhetta. The leaving of a leaf does appear so to strengthen a bush that it yields as well as the harder plucked bush after some years, No such relative improvement appears from leaving longer initial growth.</p>
+<p>When a big leaf continues to be left more than once only, losses of crop continue to he significant. The 4" plucking yields a big early crop, but as bushes get more and more leafy from continual leaving of leaves, crop falls away badly.</p>
+<p>Mds. tea per acre 1935</p>
+<p>‘Toond) « a tee June , July Aug.} Sept. Oct. Nov. ne nar EE — 6" to jonam ... vee OT9) LAT P48) 261 252 263 1-03 6” then a big leaf once only ; O75, 1402 146: 261) 257) 261, ODL 6” then a big leaf till mid-</p>
+<p>August... ve O75 096 115 202] 207) 263) 0-76 4” then a big leaf throughout</p>
+<p>SeASON ass vee {| L205 0-99) 126) 175] 160) 153) O43</p>
+<p>Effect of varying intervals between pluckings.</p>
+<p>All plucked at 6” to janam.</p>
+<p>Mds, tea per acre 1935 7 days, with breaking back ... ves 12°26 Ww , y woe -_ 12:37 10, without. ,, ye a 11:83</p>
+<p>Difference required for significance... 092</p>
+<p>It makes no significant difference to crop whether bushes are plucked at intervals of 7 or 10 days. Breaking back also makes no significant difference.</p>
+<p>Extending the interval to 14 days produces a significant loss of crop. Although every care is taken to maintain the same standard of plucking, and the percentage of two-leaves and a bud varies little, the leaf from plucking at longer intervals is, of course, coarser,</p>
+<p>CULTIVATION.</p>
+<p>(1). Trial of (a) deep cultivation in cold weather;</p>
+<p>(8) different methods of suppressing jungle in rains.</p>
+<p>8 treatments each 5 times replicated.</p>
+<p>Preliminary ‘‘treatment totals’ of 1930 equalized..</p>
+<p>Fifth year of similar treatment.</p>
+<p>Yields in mds, tea per acre 1935.</p>
+<p>. Without any,</p>
+<p>With deep ae Plot-set Light cultivation hoe in cul tivawen Average of</p>
+<p>. January im col i ten p lots</p>
+<p>; 7 weather</p>
+<p>1. 8 Light hoes annually ... 8-22 774 7-93</p>
+<p>3. 8 Rounds surface scraping</p>
+<p>(“ Cheeling ”) we 820 TAT T3839</p>
+<p>4, ' 8 Rounds sickling we es 6°63 644</p>
+<p>Averages of 20 plots... 736 701</p>
+<p>Deep Cultivation.</p>
+<p>The difference required for significance between averages of 20 plots is 0.65 mds. tea per acre. The difference due to the deep hoe is not significant.</p>
+<p>This result is rather surprising. We may accept it as true, from results at Borbhetta, that no benefit accrues from the deeper stirring of the soil entailed by deep hoeing : but, at Tulsipara, the plots not deep-hoed get no cultivation at all between October and March, and benefit from the extra round of cultivation given in January to the deep hoed plots would be expected since it should keep them cleaner of weeds, particluarly with treatments 2 and 4 which do allow the growth of considerable jungle.</p>
+<p>If the results be examined it will be observed that-treatments 1, 2 and 3 do give better yields with a deep hoe than without a deep hoe, although the differences between the means of five plots only are not significant within the error of the experiment,</p>
+<p>No definite statement can be made on the evidence of the figures obtained, but from examination of the plots it is believed that while treatments 1, 2 and 3 do lose a little from the absence of the January hoe, yet treatment 4 actually gains from the absence of the deep hoe, because when examined in April the plots not deep hoed were actually less weedy than the plots which were deep hoed. These plots which are only sickled so that the soil is never disturbed at all unless deep-hoed, grow tea roots very close to the surface; and, it is suggested as a possibility to be watched that just as the presence of weeds reduces the growth of tea, so the occupation of the surface soil by tearoots reduces the growth of weeds. Further the application of a deep hoe not only puts the surface roots of tea out of action, but leaves a good séed-bed in which weeds establish themselves, before the pruned bush clothes itself with leaves to provide weedsuppressing cover.</p>
+<p>Light Cultivation.</p>
+<p>The difference required for significance between averages of 10 plots is, 0.915 mds, tea per acre. ’</p>
+<p>There is‘no significant difference in crop whether weeds are suppressed by light hoeing, stirring the soil to several inches, or by scraping (‘‘cheeling’’) off surface weeds without disturbing the soil.</p>
+<p>When the number of rounds of light hoeing is reduced to four (March, May, July and September) the land gets weedy between rounds, and crop is significantly reduced.</p>
+<p>The plots of this cultivation experiment at Tulsipara are not manured and the tea is beginning to get poor and to provide little cover even on the naturally good patches of soil,.</p>
+<p>Sickling only keeps weeds always low, but leaves the soil occupied by roots, and the effect on crop is the same as that of allowing the land to get dirty and then hoeing at intervals of two months,</p>
+<p>- Mayurinc. (1), Nine treatments.</p>
+<p>7 blocks were originally laid out, each containing the 9 treatments,</p>
+<p>6 of these blocks are on normal soil and carry fairly even tea. The seventh block is partly on a ridge of gravel on which growth is very poor, and response to manuring is much less than on normal soil.</p>
+<p>It is considered therefore to give a better estimate of the effects of manuring to leave the stony block out of account, and to judge on six replications only, using the preliminary records of 1930 to adjust final yields and to obtain the estimate of error using the analysis of co-variance.</p>
+<p>Crops in 1935 were :— lbs. per acre annually since 1931</p>
+<p>, Mds, tea per Plot-set - ey 7” aa acre 1935</p>
+<p>Nitrogen Phosphoric Potash lL. 0 0 0 10°28</p>
+<p>2, o@ 0 0 TOE</p>
+<p>3. 40 0 40 12:06</p>
+<p>4, 40 0 80 1233</p>
+<p>5. 40 40 0 i 12-04</p>
+<p>6. 40 40 40 12-02</p>
+<p>7, x 0 1309</p>
+<p>8. i 80 0 80 13-03</p>
+<p>9, 80 0 160 13-40 Difference required for significance te vee 1. O98</p>
+<p>Neither potash nor phosphoric acid is having any signifivant effect on crop.</p>
+<p>The effect of nitrogen is significant. 4o ths. per acre annually in the fifth year of application gives 1.8 mds. tea per acre more than no manure : while 80 Ibs. nitrogen give 2.9 mds, per acte more tea than is obtained without manure, and 1.1 mds. more than in obtained with 4o lbs. nitrogen,</p>
+<p>These differences are small compared to what is obtained at Borbhetta from the same manuring, neither do we get at Tulsipara increased crops proportional to the dose of nitrogen, as we do at Borbhetta. The differences however are increasing.</p>
+<p>(2). Trial of cattle manure against artificial mixture.</p>
+<p>3 treatments, 3 times replicated with preliminary records in 1930.</p>
+<p>(1). A mixture of soluble artificials providing 4o Ibs, nitroven 4o lbs. phosphoric acid and 4o Ibs. potash and (2) cattle manure at 5 tons per acre (which on analysis has always contained about 100 Ibs, nitrogen, about 60 Ibs. phosphoric acid and 50 lbs, potash) are tried against (3) no manure. Application of manures has been annual since 1931.</p>
+<p>Mads. tea per acre</p>
+<p>1935.</p>
+<p>1, Artificial ve 12.12</p>
+<p>2. Cattle manure tes 11.06</p>
+<p>3. No manure we 9.74</p>
+<p>Difference required for significance oes 1.18</p>
+<p>Both manures are significantly better than no manure. The artificial is not quite significantly better than the cattle manure,</p>
+<p>TRENCHING,</p>
+<p>The results in 1935 record the effect of operations in January 1934. During season 1934 neither the trenching nor the manuring exercised any effect. The actual average yields (of 6 plots of 200 bushes each devoted to each treatment) have been during season 1935.</p>
+<p>Mads, tea per acre 1935</p>
+<p>With 10;</p>
+<p>“tons cattle Without Ave™ge of 12 plots</p>
+<p>\: with different</p>
+<p>; manure manure ltivation</p>
+<p>; peracre [ ou Ordinary deep hoe 1134 1156 1145 V-shaped trench 9” deep bet 116 10-99 11-07 ween every line of bushes Rectangular. trench 18” deep} by 9” wide between ane} 1105 1056 10-80 nate line - Average of 18 plots with and ayaa aoe att General without manure average</p>
+<p>The arrangement of plots used is a Latin Square, with which arrangement it is not possible to equalize the yields per set of plots before treatment,</p>
+<p>The yields per plot-set in 1933, when all 36 plots were treated alike, were :—<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">1</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">2</a></sup> Jt will be observed that yields in 1935 after treatment are much in the same order as in 1933 before treatment. Using the preliminary yields of 1933 to adjust the final yields of 1935, by the method of analysis of co-variance, we get the following comparable figures —</p>
+<p>Adjusted vivid 1935.</p>
+<p>Average.</p>
+<p>Manaring in Cultivation treatment in 1934, 1934 Aver-</p>
+<p>10 tons : age of cattle 4. 2 vil. plots, manure per acre. Ordinary deep hoe ... ve LE29 (11-35 11-32 - Difference re- V—shaped trench, 9% deep quired for sig- Setween every row 11-06 11°09 51105 nificance Rectangular trench 18” deep by 9 between averwide between alternate rows ... ‘1100 L085 1092 ages of 12 a ee _ plots.</p>
+<p>1L10 i 11-10 0°56 Difference required for significance between means of 18 plots... les O45</p>
+<p>It is quite clear that the cattle manure has exercised no effect whether broadcast and deep hoed in, or buried in either” type of trench. This tea appears to obtain, from the unassisted soil, all the food it can use. The yield from the unmanured plots § is, of course, very good.</p>
+<p>With regard to the effect of the trenching there appears to a slight bad effect increasing with the depth of the trenching; but the maximum difference, that due to the 18" trenches, cannot be considered as definite, in view of the calcutated error of the experiment,</p>
+<p>SPRAYING.</p>
+<p>Red spider or other disease being practically absent, no experiments were made on this subject in 1935. HALEM TEA ESTATE.</p>
+<p>Manurine.</p>
+<p><em>Scan pages 68–80 of the <a href="https://www.indianculture.gov.in/rare-books/title=Annual_Report,_1935:_Agricultural_Branch/nid=3092645">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p79-1">
+<p>Mads. tea per acre 1933</p>
+<p>Average of 6 plots</p>
+<p>manuring in 1934</p>
+<p>Cold weather cultivation</p>
+<p>in 1934</p>
+<p>Average of 12&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>tons plots</p>
+<p>catile oN</p>
+<p>manure</p>
+<p>per acre = ! Ordinary deep hoe 942 955: 948 V-shaped trench, 9" deep bet- = 0.00. 0. ween every line of bushes 950 928 l 940 Rectangular trench, 18” deep by 97 wide between ae 933 Odd 9°23 nate line Average of 18 plots ved 942 9-33 9:37 General . average&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="manuring-experiments.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. MANURING EXPERIMENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. MANURING EXPERIMENTS
+</div>
+</div>
+</a>
+<a href="halem-tea-estate.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. HALEM TEA ESTATE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. HALEM TEA ESTATE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
