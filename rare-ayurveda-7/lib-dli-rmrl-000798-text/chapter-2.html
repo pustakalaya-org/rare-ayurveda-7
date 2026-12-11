@@ -1,0 +1,683 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-dli-rmrl-000798-text/chapter-2.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="chapter-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. பதார்த்தசீரணகால அளவைகூறல் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. பதார்த்தசீரணகால அளவைகூறல்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">பதார்த்தகுணசிந்தாமணி (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+பதார்த்தகுண சந்தாமனி
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. பதார்த்தசீரணகால அளவைகூறல்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. பதார்த்தசீரணகால அளவைகூறல்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 பதார்த்தசீரணகால அளவைகூறல்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+பெயரகராதி
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 பதார்த்தசீரணகால அளவைகூறல்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: பதார்த்தசீரணகால அளவைகூறல்<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 பதார்த்தசீரணகால அளவைகூறல்<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>பதார்த்தசீரணகால அளவைகூறல்.</p>
+<p>IF - கற்கம் - செயரீர் - குளிர்ந்தநீர் - வெர்நீர்</p>
+<p>இவைகளின் சிரணகாலம்-வி-ம்.</p>
+<p>பாரினின் மாந்த ருண்ணும் பய்பல பண்டமெல்லாரு.</p>
+<p>சீரண மாகுங் காலர் தெளியவே செப்பக் கேண்மோ</p>
+<p>காரண ாசமோ ரேழு கடிகையாஞ் செயரே கர்கம் -</p>
+<p>விரணத் தண்ணீர் சாமம் வெந்நீரு மிரண்டே சாமம்.</p>
+<p>இ-ள். ாசம் - ஏழு நாழிகை, கற்கம் - செயரீர் - தண்ணீரும்- ஒருசாமம், வெர்நீர் இாண்டுசாமத்தி அஞ்சீ என்ம் ஆகும். (கசஅஅ)</p>
+<p>காய்ந்தா றியசலம்-கஷாயம்-பழச்சா ற-சோ அ</p>
+<p>பால்-தேன்-இலைகளின் சிரணகாலம்.</p>
+<p>சாலவே காய்ச்சி யா அஞ் சலம்பத முன்றே முக்கா ந</p>
+<p>சிலமாங் கஷாய முன்று சேர்பழச் சாற மாருர்</p>
+<p>தாலமாஞ் சோரி எண்டு சாமமா மிருப காகும்</p>
+<p>பாலுதேன் பன்னி எண்டுநாழிகை பகரு வாசே.</p>
+<p>இ-ள். காய்க்தா றியசலம் - மூன்றேமுக்கால் காழிகை, கஷாயம் முன்றாகாழிகை, பழச்சாற - ஆறாகாழிகை, சோற-இரன்டு சாமம் பச்சரிசில் சாறு- இருபதாகாழிகை, பாலும்-தேனும்- பன்னிரண்டு கா ழிகையி அஞ்சி 1 ணம் ஆகும்.</p>
+<p>(55 2/50)</p>
+<p>தயிர்ச்சோறு-மோர்ச்சோறு-டூர்ச்சோறு-வெண்ணெய்</p>
+<p>சோற-சாராயம்-இவைகளின்சீரணகாலம்.</p>
+<p>வார்துவை தயிருஞ் சோறும் வகுத்திடிற் பதினென்றுகும்</p>
+<p>மோர்கிடு பதம்பன் மூன் அமொழிபதம் பதனெட்டாகும்</p>
+<p>ஆருவச் சோறி எண்டு சாமமா மரிய வெண்ணெய்</p>
+<p>சாருமா வன்னஞ் சாமஞ் சாராயங் கடிகை பைந்தாம்.</p>
+<p>இ-ள். தயிர்ச்சோற - பதினைராழகை, மோர்ச்சோற - பதி மூன் அநாழிசை, நீர்ச்சோஅ - புதனெட்டுநாழிகை, ஆருவச்சோஅ இரண்டுசாமம், வெண்ணெய்சோற - ஒருசாமம், சாராயம், ஐர்த காழிகையிலுள் சோணம் ஆகும்.</p>
+<p>(570)</p>
+<p>குரனம்-தைலம்-லேகியம்-கிருதம்-பஸ்பம்-கறிகள்</p>
+<p>பழங்கள்-இவைகளின் சாணகாலம்.</p>
+<p>சூரணக் தைல மிலேகங் கிருதஞ்சொற் பனிரண் டென்னச்</p>
+<p>சேருநா ழிகையாம் பஸ்பஞ் சிரணம் அரைச்சா மத்திற்</p>
+<p>கூறிய கறிக வொல்லாங் கூறில்நா ழிகையே ழாகுஞ்</p>
+<p>சீறிய பழங்களெல்லான் சோணன் சாமர் தன்னில்.</p>
+<p>இ-ன். சூரணம் தைலம் லேசியம் கிருதம் இவைகள்பன்னிரண் O காழிகை, பல்பம் அரைசாமம், கறிகள் ஏழுகாழிகை, பழங்கள் ஒருசாமத்திலுஞ் சிசனம் ஆகும்.</p>
+<p>(55°655)</p>
+<p>கருணேமுதலியகழங்குகள்-வெர்தயாகமானவிதைகள்</p>
+<p>பழச்சா றகள்-பச்சையாய்- அல்லது-வெந்ததாயுள்ள</p>
+<p>த அவகைச்சுவை- இவைகளின் சி 1ணகாலம்.</p>
+<p>உைகரு ஜோக்கிழங்கோ டிட்கிழங் கெல்லாஞ் சாமம்</p>
+<p>கிரைகளும் பழத்தின் சாறும் வெந்திடிற் சாமமேயாம்</p>
+<p>பரிசுற சுவைகள்பின் னும் பச்சைய தாய்த் தின்று லுங்</p>
+<p>கரையவேர் ததைத்தின் மூலுங் கடிகையைர் ததன்மேலில்லே.</p>
+<p>இ-ள். கருணேக்கிழங்குமுதலாகிய கிழங்குகள் ஒருசாமம், வி சைகள் பழச்சாறம்வெக்தால் ஒரு சாமம், பச்சையாய் ஆல்லது வெர்ததாயுள்ள ஆறவகைச்சுவைகள் ஐர்தாரழிகையிலுஞ் சாணம்</p>
+<p>(&amp;F 502) BOU.</p>
+<p>கழுநீர்-தாடி-இவைகளேக்குடித்தல்-பாஉண்டை-பொங்கல்</p>
+<p>பசம்பால்-இந்நான்குங்கூட்டியுண்ணல்</p>
+<p>இவைகளின் சிதனைகாலம்.</p>
+<p>காகிரேர் கண்ணுப்கோாய் கழுகீர்கா டியும்ஐந்தாகும்</p>
+<p>பாவுடன் உண்டைபொங்கல் வகைகளோ டாவினற்பால்</p>
+<p>மேடிமோர் தனத்திர்நான்கு விதமுஞ்சேர்த் தருர்தும் உண்டி</p>
+<p>புகின வேர்தாரழி போயபின் சி விக்கும்.</p>
+<p>இ-ள். கழுகீர் காடியும் ஐந்தா, ழிகையிலும், மாவு உண்டை பொங்கல் பசும்பால் இர்நான்கும் கட்டியுண்டால் இருபது நாழிகை பிறன் சானம் ஆகும்.</p>
+<p>( 4 4 4 15.)</p>
+<p>கஞ்சிவகை-நல்லவெல்லம்-தேன்-காய்கள்-பச்சரிசி</p>
+<p>இவைகளின் சோண்காலம்.</p>
+<p>வர் ததிக்கும் வடித்த கஞ்சி வகையேழிற் சிரணங்கான்</p>
+<p>தித்திக்கு கல்ல வெல்லர் தேனிரு பதார ழிக்குள்</p>
+<p>அற்றிடுங் காயினங்களற்றிடு மெண்ப தத்துட்</p>
+<p>கத்தம்பச் சரிசி காலேம் கடிகையுட் சி ணிக்கும்.</p>
+<p>இ-ன். கஞ்சிவகைகள்-எழுகாழிகையிலும், கல்லவெல்லம்-தேன், காய் இனங்கள் - பச்சரி - இவைகள், இருபதுகாழிகையிலுஞ், சீ ணம் ஆகும்.</p>
+<p>(8862)</p>
+<p>இவாகீர் - சருக்கரை - பானகம் - இவையருந்தல்</p>
+<p>தயிரின்மேல் - மோருஞ் சலமும்பருகுதல்-வறத்த</p>
+<p>மாவைக் தண்ணீரில் கரைத்துக் குடித்தல்</p>
+<p>இவைகளின் சிரணகாலம்.</p>
+<p>இளகீர்சர்க் கன தபா-னக்கம் எழுநாழி கையிற்செ ரிக்கும்</p>
+<p>வளமுள தயிரின் மேலும் வார்த் தணு மோரின் மேலுக்</p>
+<p>தெளிவுற தண்ணீ ருண்ணச் செரித்திறங் கடிகை பைக்தில்</p>
+<p>தெளியால் வறுமா நீருஞ் செரித்திம் கடிகையேழில்.</p>
+<p>இ-ன். இளரீர்-சருக்கரை-பானக்கம்-ஏழுநாழிகையிலும், தயிர-</p>
+<p>இவைகள் உண்டபின் உண்ணும்சலம் ஐந்தநாழிகை அல்லதுமோர் பிலும்வறு ந்தமாவைத் தண்ணீரில் கதைத்துகுடித்தால் எழுகாழிகை யிலுஞ் சீரணம்ஆகும்.</p>
+<p>சுட்டகீர்-முக்காற்சுண்டியகீர்-திட்டமாக ஆறியகீர்.</p>
+<p>இவைகளின் சிரணகாலம். சுட்டடீர்உண்ணுங் காலே சொல்லிய ஆரும் முக்கால் மட்டிலே கொதித்த வெர்நீர் வகுக்கலே ழரையோகுர் திட்டமாய்க் குளிர்ந்த நீர்தான் செறிக்குமொன் பதின்மேலென்ன வட்டமா முலயினுளே வழுத்தார ழிகையைத் தானே.</p>
+<p>இ-ன். சுட்டீர் - ஆறாரிகையிலும், முக்காற்சண்டியர்-வழ மை நாழிகையிலும், திட்டமாக ஆறிய நீர்-ஒன்பதா நிகையிலும், சீர ணம் ஆகும்.</p>
+<p>5瓜药药)</p>
+<p>மாம்-செடி- இவைகளின் மகாந்தம்-பூ-கொழுந்து</p>
+<p>இவக்ளின் சிரணகாலம்.</p>
+<p>தருசெடி களிலுன் டாங்கே சாங்கள்பூ கொழுந்தே பெல்லாம்</p>
+<p>அரிவையே தன்றி டிற்சீ பனசாமர் தனிலிவ் வாறே</p>
+<p>தாகிய கினங்கட் கெல்லாஞ் செப்பிடும் வேதமென்றே</p>
+<p>குருபா வடியைப் போற்றங்கு றமுனி யரைத்த வாறே. இ-ன் மேற்சொல்லியவையெல்லாம், ஒருசாமத்தில்சி எணம் ஆகும்.</p>
+<p>தே-கோபணுகாவி தி-வெண்பா.</p>
+<p>தன்ன மிரன்கோ சேக்க வடக்காமீற்</p>
+<p>பென்னின்பா லொன்றைப் பெருக்காம - லுன்னுங்கா</p>
+<p>னீர்கருக்க மோர்பெருக்க கெய்யுருக்கி யுண்பவர் தம்</p>
+<p>பேருதைக்கிற் போமே பிணி.</p>
+<p>இ-ள் மலசலங்களே படக்காமலும், பெண்ணினிடத்த போக த்தை அதிகமாகவிரும்பாமலும், உண்ணும்போத - நீரைக்காச்சி மோரைப்பெருக்கி-கெய்யையுருக்கி யுண்பவர்கள்பேரைச் சொன்னு லம் பொத்கள்போய்கிடும்.</p>
+<p>(55;56))</p>
+<p>தே-இதுவுமது-வி-ம்.</p>
+<p>பா வண்போ வெண்ணெய்பெ நின் வெந்நீரி ற்குளிப்போம்</p>
+<p>பகற்புணரோம்பகற்றுயிலோம்பயோதாமுமுத்த</p>
+<p>எலஞ்சேர் குழலிய போடிள வெயிலும் விரும்போம்</p>
+<p>இரன்டளத்கோமொன்றைவிடோமிட துகையிற்படுப்போம்</p>
+<p>மூலஞ்சேர்கறி நகரோமுத்ததயிருண்போம்</p>
+<p>முதனிற்சமைத்தக நியமுதெனினுமருக்தோம்</p>
+<p>ஞாலர்தான் வர் நிடி ஹம்பரித்தொழியவிண்ணேம்</p>
+<p>நமனர்க்கிற்கே தகவை காயிருக்குமிடத்தே. ( கசகக)</p>
+<p>தே-இதுவுமது. உன்பதருபொழுதொழியமுன் நபொழு தண்ணேம்</p>
+<p>உறங்குவதாரவொழியப்பக லுறக்கஞ்செய்யோம் பென்கடமைத் தங்களுக்கோர்காலன் றிமருவோம்</p>
+<p>பெருர்தாகமெடுத்திடி ஹம்பெயர் க் தரி எரு நீ தாப் பண்பாவுகிழங்கு senிற்கருணாயன் றிப்புகியோம்</p>
+<p>வாழையிளம்பஞ்சொழியக்கனியருந்தல்செய்யோம் நன்புபெறவுண்ட்டின்புகுறாடையிங்கொள்வோம்</p>
+<p>நமஞர்கிங்கே துகவை நா மிருக்கு மிடக்தே.</p>
+<p>தே-இதுவுமது. ஆறதிங்கட்கொருதடவைவமனமருந்தயில்வோம்</p>
+<p>அடர் நான் குமதிக்கொருக்காற்பே தியுறை நாகர்வோக் தேறுமதியொன்றரைக்கோர்தாகியம்பெறவோக்</p>
+<p>திங்களைக்கி 1 ண்டு தரஞ்சவள் விருப்பு றவோம் விறசதுர் நாட்கொருக்கானெய்முழுக்கை தவிரோம்</p>
+<p>விழிகளுக்கஞ்சனமூன் றநாட்கொருக்காலிம் வோம் நா றகந்தம்புட்பமினைநடு நிசியின் மு நோம்</p>
+<p>ரமனர்க்கு வகே தாகவை நாமிரூக்குமிடத்தே.</p>
+<p>(5)05)</p>
+<p>தே-இதுவுமது. பதத்தொழுக்குமாத*ாசங்*காந்துடைப்பமிவைத் தூட்</p>
+<p>படகெருங்கோல் திபமைந்தர்மா திழலில் வல்போஞ் *சுகப்புணர்ச்சியசனபசனத்தருணஞ்செய்யோக்</p>
+<p>தஞ்ச ஆண் கிருமலஞ்சைபோகமழுக்காடை வகுப்பெடுக்கிற்சிர் தகசமிலைமா இவிடுப்போம்</p>
+<p>வற்சலந்தெய்வம்பி தர்சற்குருவைவிடமாட்டோம் நகச்சலமுமுன்ச்சலமுக்தெறிக்குமிடமணுகோம்</p>
+<p>நமனர்க்கிற்கே தகவைநாமிருக்கு மிடத்தே.</p>
+<p>(=602)</p>
+<p>இ-ள். பசுவின்பால உண்போம் எண்ணெய் பிட்டுக் கொள்ளில் வெந்நீரில் ஸ்நானஞ்செய்வோம் பகற்காலத்தில் சையோகமும் நித்தி 1 ரையுஞ்செய்யோம் தன் வயதுக்கு மேற்பட்டவயதுள்ள மாதரையும் இளவெயிலயும் இச்சியோம் மலசலங்களே யடக்கேர்ம் சுக்கிலத்தை யடுத்தடுத்து விடோம் இடதுகைக் கீழாகப்படுப்போம் மூலரோகத் தையுண்டாக்கும் பதார்த்த வகைகளோ 'யுண்ணேம் புளிக்ததயிரை * ஆடு-கழுதை- தடைப்பம் - இவைகளின் தாள்மேலே படும்படி நெருங்கோம் * தீபம் - மனிதர் - மாம்-இவைகளின் நிழ்வில் இருக் கோம் * உண்டது சாணமாகுங்காலத்தில் புணர்ச்சிசெய்யோம். யுண்போம் முன்னைற் சலம்த்தகறி அமிர்தத்துக்கொப்பான அம் புசியோம் பசித்தாலல்லது சாப்படோம் திண்மொன்றக்கு இரண்டு தாமல்லது மூன்றதாமுன்னே உடிசித்தவுட னுட்கார்ந்து றங்குதல் கள்மையென்ற சயன நூலிற் சொல்லியிருப்பினும் அவையும் கலிற் செய்யோம் மாதரை மாதத்திற் கோர்தாமே சேர்வோம் மிகுந்த தாகமுண்டாயினும் போஜனமுடிவிலன்றிப் பின்புஜலபானஞ்செய் போம் கருணேக்கிழங்கன்றி மற்றக்கிழங்குகளேத்தின் னேம் வாழையி ன் இளம்காயையே யல்லதபழக்கைக் தின் ேனும் புசிக்கபின்பு குற கடையாக கடப்போம் ஆறமாதத்திற் கொருதாம் வாந்தியாகும்படி பாயும் நான்குமாதத்திற்கொருதாம் பேதியாகும்படியாயும் மருக் தண்போம் ஒன்றறைமாதத்திற் கொருதாம் நகியஞசெய்துக்கொள் வோம் மாதத்திற்கு ச-தாஞ்சவாஞ்செய்துக்கொள்வோம்நான்கு தின • த்துக்கொருதாம் அப்பியங்கள்செய்வோம் மூன் அராட்கொருதாம் கண்களுக்குமையிடுவோம் கஸ்தூரிமுதலிய வாசண திரவியங்களேயும் புட்பங்களேயும் நூரத்திரியில் ஆக்காணியோம் தாரஸ் திரிநடக்கு! ம்போத பறக்குக்தாசியும் மேலடிபடும்படி நெருங்கோம் இரவில். தீபத் தினிழல் மனிதர் கிழல் விருட்சமிழல் இவைகளிற்றங்கோம்போச னஞ்சீரணிக்குங்காலத்தில் புணர்ச்சுசெய்போம் நித்திரைபோசனம் மலசலம்புணர்ச்சி அழுக்குவஸ் திரம் சீப்பிட்டுச்சிவும்போது சிக்துகி ன்ற ோமல் ஆகிய இவைகளே மானைக்காலத்தில் ரீக்குவோம் தன்னே கெடிய பசுவையும் தெய்வத்தையும் பிதுர்க்களேயும் ஆசிரியரையும் அம்மா கேக்காலத் திற் பூசிப்போம் நகச்சலமும் சிகைச்சலமும் தெரிக் குமிடததில் நெருங்கோம் ஆதலால் நோயைமுன்னிட்டு வரும் இயம து i கு நம்பிடத்திற்கென்னவேலேயிருக்கிறது ஒன்றுமில்லே என்க.</p>
+<p>தே-திரைறியிழிவுக றல்-வி-ம். சொல்லாருக் தேயபே தங்களிணு ணிற்கவிங்ஙன் அகளுரைத்தற் கல்லா து முள்ள தமா கியபதார்த் தங்களுமற் றிய லுஞ்சோன்னேம் நல்லாக்க் நெறிகடப்பர்சிலர்பிறழ்க்கு நடப்பரெனி ஞென்செய்கேம் பொல்லாவல் லாவுடனே பழகுவர்தம் பயனடைவர் புகலுங்காலே.</p>
+<p>இ-ள். தேசங்கள்தோறம் உண்ணுகன்ற வுணவுகள் தவிர இந்த விட்டிலிருப்பவர்கள் உண்ணத்தக்க குற்றமில்லாத பதார்த்தங்களே யும் குற்றமுள்ளபதார்த்தங்களேயும் அவைகளேப் பாகஞ்செய்து புசிக் கவேண்டி இலக்கணத்தையும் இதுவரையில் விவரமாகச் சொன் றேம் விவேகள் இம்முறையில் நின்றம் வருவாத கடப்பார்கள். சிலர் இதற்குமா றிரடப்பார்களேயாகில் நாம்செய்யக்கட வதியாத இத குல் அவர்களடைகின்ற பயனே சொல்லுமிடத்த மஹாவிஷசர்ப்பத் தடன் நாடோறம் பழகுவர்கள் அடையும் பயணே படையார்க Om or #.</p>
+<p>் தோன்னெறிப்பெருமைகூறல்-வெண்பா.</p>
+<p>தாவியவூழ் தில் லானர்க்கே தின் தனுப் விப்பார்</p>
+<p>பாவியநோய் காணராய்ப் பால-ரிரவியைரோ</p>
+<p>மெய்யுங் களித்திகொன் மிக்காயுள் பெற்றீரேழ்</p>
+<p>வையங் களித்திடவாழ் வார்.</p>
+<p>இ-ன். பதார்த்தங்களின் குணங்களேயும்- அவைகளேப் புகிக்கவே ண்டிய காலபேதங்களேயும்-பகுத்தறிர்து புசித்து அதனைகிடைக்கிற சுகத்தை அனுபகிப்பவர்கள் - பலவாகச் சொல்லப்பட்ட வியாதக · ளேக் காணுதவர்களாய்ப் புத்திரர்களேயும் - மலேயைப்போல உறதி யுள்ள சரீரக்தையும்-இர்தவுலகத்தைச் சிருஷ்டிக்கும் பிரமதேவணேப் 1 போல மிரூர்த ஆயினயும் பெற்றப் புதின்லு உலகத்திலிருப்பவர்க ளுங்கண்டு களிக்கத்தக்கதாக வாழ்வார்கள். எ-று.</p>
+<p>(56)7)</p>
+<p>இவ்வாறே தெய்வப்புலமைத் திருவள்ளுவ நாயரைம்-மருந்து என்னும் - அதிகாரத்திற் கட்டளேயிட்டனர்.</p>
+<p>திருக்குறள்.</p>
+<p>அற்ற தறிர்து கடைப்பிடித்து மாறல்ல</p>
+<p>ஆய்க்க துவரப் பசித்து.</p>
+<p>இ-ள். ஒருவன் முன் னுண்டது அற்றபடியை யறிந்து-பின்பிகப் புசித்து எண்ணுமிடத்து மாறகொள்ளாத உணவுகளேக் குறிக்கொ ண்டு உண்ணக்கடவன்-மாறகொள்ளாமையாவது - உண்பவன் சரீர சுபாவத்தோடு மாறகொள்ளாமையும் - காலஇயல்போடு மாறகொ ள்ளாமையும் - சுவைவீரியங்களால் தம்முளமாற கொள்ளாமையும் மாறபாடில்லாத வுணவுகளேயானதும் - மனம் வேண்டிய மட்டில் உண்ணுமல் - பிணிவாரா அளவிரைல் உண்ணவேண்டும் - இவ்வாற உண்பவர் உட்பிணிகளால் தன்பமுறுமல் சுகமுறவர்.</p>
+<p>பதாத்ததனைதந்தாமணி</p>
+<p>மூலமும் - உரையும்</p>
+<p>மூற்றிற்று.</p>
+<p>தொகைபகரா த.</p>
+<p>பக்கம். பெயர்.- பையா.</p>
+<p>Usel</p>
+<p>செடியின் சமூலவகை</p>
+<p>Genul is Synis Bana அப்பியங்கஸ் கா ன வி தி</p>
+<p>K. 8 Sr</p>
+<p>செடியின்வோக இறைச்சிவகை.</p>
+<p>செடியின் இலேவகை</p>
+<p>5 Fn Fn</p>
+<p>செடியின் பூவகை</p>
+<p>செடியின்பிஞ்சுவகை உண்கலவதை</p>
+<p>K2P</p>
+<p>5GG</p>
+<p>உ எசு செடியின் காய்வகை 2.601.5008</p>
+<p>5. S. 2.</p>
+<p>செடியின்பழவகை</p>
+<p>561 3</p>
+<p>செடியின்வித்துவகை ஒஷை தியின் வகை</p>
+<p>5.9 5m</p>
+<p>CFF. கஞ்சிவகை</p>
+<p>நாட்ச சோற்றின் வகை</p>
+<p>R.2. 6T கடல்மீன் க றிவகை</p>
+<p>2.8.01 கடைச்சாக்குவகை</p>
+<p>உ உரட தயிர்வதை கங்கண்டி.ன் வகை</p>
+<p>தாமபூலவகை</p>
+<p>K or காயத்தானியவகை</p>
+<p>தானியவதை</p>
+<p>5 55 67</p>
+<p>5.4.56 சி1வகை</p>
+<p>Bomman</p>
+<p>5 K_Y</p>
+<p>Gsr.</p>
+<p>தனக்கிரமாலங்காரப் கொடியின்வகை</p>
+<p>67 56 கொடியின் சமூலவகை</p>
+<p>്ടത്പങ്ക</p>
+<p>86 Fir கொடியின் கிழங்குவகை</p>
+<p>300 கொடியின்வேர்வகை</p>
+<p>ரவடக்கினவகை</p>
+<p>55F</p>
+<p>2.67.6 கொடியின் இலேவகை</p>
+<p>岳压压 கொடியின் பூவகை</p>
+<p>BBE</p>
+<p>ரீர்வகை கொடியின்பிஞ்சுவகை கொடியின்காய்வகை</p>
+<p>5 5 m (15)</p>
+<p>கெய்வகை</p>
+<p>M_ST கொடியின்பழவகை</p>
+<p>567 55 கொடியின் வித்துவகை</p>
+<p>5961</p>
+<p>பஞ்சபூதவகை</p>
+<p>பதார்த்தம் அல்லது சபனவகை</p>
+<p>IL IL O</p>
+<p>கறிவகை ச நக்களை வகை</p>
+<p>பதார்த்தச்சனகாலவகை</p>
+<p>IL ST K.</p>
+<p>பத்தியவகை 4 M M A M A A</p>
+<p>பரிமளப்பூச்சுவகை</p>
+<p>FIL</p>
+<p>பல்காரவகை</p>
+<p>压产品 இத்திரான்னவகை.</p>
+<p>பறவைக்க திவகை</p>
+<p>广东西</p>
+<p>206</p>
+<p>· LIF. செடியின்வுகை</p>
+<p>கு பான்வகை</p>
+<p>பக்கம்.</p>
+<p>பக்கம். பெயர். Guui.</p>
+<p>உஎ0 மாத்தின்பழவகை</p>
+<p>5015 பாத்திரபேதவெக்கீர்வகை</p>
+<p>உட மாத்தின்வித்துவகை</p>
+<p>கஅக பால்வகை</p>
+<p>மருந்துவகை</p>
+<p>9_961</p>
+<p>மீன்கறிவகை புசிப்பின்வகை</p>
+<p>F22</p>
+<p>2.46 புணர்ச்சிவகை</p>
+<p>TE: B A</p>
+<p>அஅ¦முத்தி வகை นุ่งติต่อตร</p>
+<p>F 15. புல்லின் கிழங்குவகை</p>
+<p>CLON.</p>
+<p>55 ( 571 புல்லின் வேர் வகை</p>
+<p>ககள மோர்வகை புன் செய்த் தானியவகை</p>
+<p>· 5.50 51</p>
+<p>வஸ்திரவகை</p>
+<p>15.55 L STUME</p>
+<p>8 51 பதவின் வகை</p>
+<p>IF_ (F) 2</p>
+<p>ഖாகனவகை LIJAM5 மாத்தின் சமூலவகை</p>
+<p>கை விசிறிவகை</p>
+<p>F. F. ot மாத்தின் சிழங்குவகை</p>
+<p>Sa Sa மாத்தின்வேர்வகை</p>
+<p>வெண்ணெய்வகை</p>
+<p>க்எ</p>
+<p>ந_சா மாத்தின்பட்டை வகை</p>
+<p>ககக வெந்நீர்வகை மாத்தின் பிசின் வகை</p>
+<p>கஉட வெல்லத்தின் வகை</p>
+<p>8° 61 மாத்தின் இலேவகை</p>
+<p>82 K மாத்தன் பூலகை</p>
+<p>வைத்தியாங்கம்</p>
+<p>58 8</p>
+<p>2 2/2 மாத்தின் பிஞ்சுவகை மாத்தன்காய்வகை</p>
+<p>தொகை அகராதிமுற்றிற்று.</p>
+<p>கடு எ</p>
+<p>கடவுள் துணே.</p>
+<p>பெயரகராதி பெயர்.</p>
+<p>பக்கம். பெயர்.</p>
+<p>1550 அகத்திப்பூ</p>
+<p>அம்மான்பச்சரிக</p>
+<p>கச எ அகத்திமாவேர்</p>
+<p>அயச்சிர்தாரபத்தியம்</p>
+<p>885</p>
+<p>2. 5. 5r அகத் தியிலே</p>
+<p>அயச்சிக்தாரம்</p>
+<p>2-467 அசெல்ம்ரம்</p>
+<p>அயிரைமீன்</p>
+<p>ரு உ</p>
+<p>2.55 அங்கரகாரம்</p>
+<p>AI i (3</p>
+<p>2.57.6 அக்கா ரப்பட்டை</p>
+<p>அரசமாசமூலம்</p>
+<p>5, 5 அடனிரீர்</p>
+<p>அரத்தையின்பொது-உ</p>
+<p>2152 அடுக்கு இளகீர்</p>
+<p>அரிசிமது</p>
+<p>45.650</p>
+<p>அரிதாரம் அட்டமூலம்</p>
+<p>க்கஆ</p>
+<p>2.018 அட்டுப்பு</p>
+<p>அருநெல்லிக்காய்</p>
+<p>௨௫௬ அண்டங்காக்கைக்கறி</p>
+<p>அருகெல்லிமாவேர்</p>
+<p>555 அதளக்காய்</p>
+<p>அருவிகர்</p>
+<p>557 85 அதிகஓட்டம்</p>
+<p>அருள்மாம்</p>
+<p>ট্রিল அத்குளிர்ச்சிக்குளத் துநீர்</p>
+<p>എതെ പ്രപ്പപ്പെട്ടെ കേഷി</p>
+<p>The Bel ·அதிசுடு கையன்னம்</p>
+<p>அரோகசந்தானப்</p>
+<p>FL2_61 அதிமதூம்</p>
+<p>प्रकातं मंमि</p>
+<p>2万万 அதாசம்</p>
+<p>அரேகணிக்கடுக்காய்</p>
+<p>ዀ፝፝ቝዀ</p>
+<p>224 அதிவிடயம்</p>
+<p>அலரிப்பூ</p>
+<p>2 15 - அத்திக்காய்</p>
+<p>அல்லிக்குளம்</p>
+<p>கருஅ அத்திப்பால்</p>
+<p>அல்லிப்பூ</p>
+<p>கருந் அக்திப்பிஞ்சு</p>
+<p>அவரைக்காய்</p>
+<p>5.5m ot அத்திமாத்தின்மது</p>
+<p>அவசைப்பிஞ்சு</p>
+<p>கஞ் அத்திமாப்பட்டை</p>
+<p>அவரையில</p>
+<p>8850</p>
+<p>5 .F. F</p>
+<p>ച്ചുമുനിധിൽ-ഉ-കക அந்தாத்தாமரை</p>
+<p>6767</p>
+<p>காடக அபத்தியபதார்த்தம்-உ</p>
+<p>அவுரிவேர்</p>
+<p>LOO</p>
+<p>ககந அபயன்கடுக்காய்</p>
+<p>அவையடக்கம்</p>
+<p>225 ച്ചു എങ്ങി</p>
+<p>அழிஞ்சில்மாம்</p>
+<p>2824 அப்பளக்காரம்</p>
+<p>அழிஞ்சில்வித்து</p>
+<p>2 572</p>
+<p>5-2/2 அப்பளம்</p>
+<p>அழுக்குவஸ்தாம்</p>
+<p>ዀኇኇ</p>
+<p>5.2.5 அப்பியங்கனம்</p>
+<p>அறகங்கிழங்கு</p>
+<p>TL &amp; 67</p>
+<p>50 fr அப்பொகம்</p>
+<p>அறுகம்புல்</p>
+<p>2.57.57</p>
+<p>9 5ta அப்புவின்குணம்</p>
+<p>அறகீரை</p>
+<p>615.50 அமரதக்கடுக்காய்</p>
+<p>அறசலையிகுதி</p>
+<p>22.01</p>
+<p>M 02 அமுக்காக்கழங்கு</p>
+<p>அற்பச்சுடுகையன்னம்</p>
+<p>5. 67</p>
+<p>FL2 6T Auni</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0370.jpg" alt="Page 370 of the scan: a picture, a plate or a page with little text." loading="lazy" width="1416" height="2314">
+<figcaption><strong>Scan page 370.</strong> Page 370 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 363–372 of the <a href="https://archive.org/details/dli.rmrl.000798">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: பதார்த்தகுண சந்தாமனி">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+பதார்த்தகுண சந்தாமனி
+</div>
+</div>
+</a>
+<a href="chapter-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: பெயரகராதி">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+பெயரகராதி
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

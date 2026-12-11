@@ -1,0 +1,881 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-dli-rmrl-001405-text/1.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-4.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. 1. பஞ்ச லக்ஷண நிதாநம் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. 1. பஞ்ச லக்ஷண நிதாநம்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">மாதவ நிதாநம் (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+மாதவ நிதாநம
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+முகவுரை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. மாதவ நிதாநம் ரோக விநிச்சயம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. 1. பஞ்ச லக்ஷண நிதாநம்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="1.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. 1. பஞ்ச லக்ஷண நிதாநம்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-1" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 1. பஞ்ச லக்ஷண நிதாநம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ஜ்வரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="3.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. 3. அதிஸார நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="4.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. 4. கிரஹணி ரோகநிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="5.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. 5. அர்சோ நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="6.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. 6. அக்னிமாந்த்யாதி நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="7.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. 7. கீருமி நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. பாண்டுரோகாதி நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="8.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. 8. காமலா நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="9.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. 9. இரக்த-பித்த நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="10.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. 10. இராஜயக்ஷமாதி நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="11.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. 11. காஸ நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="12.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. 12. ஹிக்கா-ச்வாஸ நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="13.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. 13. ஸ்வரபேத நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="14.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. 14. அமோசக நிதாமம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="16.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. 16. தருஷ்ண நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="17.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. 17. மூர்ச்சாத நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="18.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. 18. பாநாத்யயாதி நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="19.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. 19. தாஹ நிதாஙம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="20.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. 20. உர்மாத நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="21.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. 21. அபஸ்மார நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="22.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. 22. வாதலியாதி நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="23.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. 23. வாத-ரக்த நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="25.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. 25. ஆமவாத நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="26.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. 26. சூலாதி நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="27.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. 27. உதாவர்த்தாதி நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="28.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. 28. கல்ம நிதாடம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="29.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. 29. ஹருத் ரோக நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="31.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. 31. மூத்ராகாத நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="32.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. 32. அச்மர் நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="33.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. 33. பிரமேஹ நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="34.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. 34. மேதோ ரோக நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="35.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. 35. உதரபோக நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="36.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. 36. சோத நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="37.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. 37. வருத்தி நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="38.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. 38. களகண்டாத் நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="39.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. 39. சல்பத் நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="40.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. 40. வீத்தி நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="41.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. 41. விரணசோத நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="42.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. 42. சாரீரலிரண நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="43.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. 43. ஸத்யோவிரண நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="44.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. 44. பக்க நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="45.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. 45. நாடீவிரண நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="46.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. 46. பகந்தர நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="47.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. 47. உபதம்ச நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="48.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. 48. சூகதோதை நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="49.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. 49. குஷ்டரோக நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="50.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. 50. உதர்த-கோட நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="51.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. 51. அம்ல-பித்த நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="52.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. 52. விஸர்ப்ப நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="53.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. 53. விஸ்போட் நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="54.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. 54. மஸூரிகா நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="55.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. 55. கூடிுத்ரரோக நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="56.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. 56. முகரோக நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="57.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. 57. காணரோக மீதாமம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="58.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. 58. நாஸாரோக நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="59.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. 59. நேத்திரரோக நிதர்கம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="60.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. 60. சிரோரோக நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="61.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. 61. அஸ்ருக்தா நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="62.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. 62. யோநிவியாபந் நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="64.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. 64. மடகர்ப்ப நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="65.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. 65. ஸூதகாரோக நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="66.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. 66. ஸ்தனமோக நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="67.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. 67. ஸ்தந்யதோஷ நிதாநம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="68.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. 68. பாலரோக நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="69.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. 69. விஷ நிதாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="70.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. 70. அடியாங்க்கமணிகா
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+அநுபந்தம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+விஷய அகராதி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+வியை அகராதி
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-1" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 1. பஞ்ச லக்ஷண நிதாநம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-1">Chapter 2: 1. பஞ்ச லக்ஷண நிதாநம்<a class="headerlink" href="#chapter-2-1" title="Permanent link">&para;</a></h1>
+<h2 id="21-1">2.1 1. பஞ்ச லக்ஷண நிதாநம்<a class="headerlink" href="#21-1" title="Permanent link">&para;</a></h2>
+<p>யால் இந்த நிலேமையில் அக்குறி விளங்கத் தோன்ருது: இப்பூர்வ ரூபம் அந்தந்த வியாதிக்குத் தகுந்தவாறு பேதப்படும்.1 5, 6.</p>
+<p>ருபம்:—அப் பூர்வரூபக்குறியே விளங்கத் தோன்றிருல் ருபற் எனப்படும். இதுவே ஸம்ஸ்த்தாகம், வியஞ்ஜகம், லிங்கம், இலகூதனம், சிஹ்மம், ஆக்ருதி என்கிற பெயர்களா லும் வழங்கப் படும². 7.</p>
+<p>உபசயம் :— (உபசயமும் அநுபசயமும்)3 :— வியா தியின் காரணத்திற்காவது வியாதிக்காவது இயற்கையில் நேர் எதிரிடை</p>
+<p>1. இனி உண்டாகப் போகிற வியாதி இன்னதென்பதை முன்ன தாகவே ஸூசிப்பிக்குங்குறி பூர்வரூபம். இது இருவகைப் படும். (1) வியாதியின் காரணம் தேஹத்திற் பற்றி, தோஷ-தாதுக்களுக்குக் கலவாத் தைத் தர்து, ஜ்வரம் முதலிய குறிப்பிட்ட விபாதி யுண்டாகுமென்பதை மாத்திரம் முன்னதாகத் தெரிவிக்கும் பொதுக் குறி ஸாமாந்ப பூர்வரூபம். ஜ்வாம் உண்டாவதற்கு முன்பு சொமம், அமைதியின்மை, முகம் முதலி யதிற் கலக்கம் முதலியவை ஸாமார்ய பூர்வரூபக் குறிகள். (2) உண்டாகப் போகிற வியாதி வாதாதி தோஷங்களில் இதனிதன் கோளாருல் முக்கிய மாய் உண்டாகுமென் ந ஒருவாற ஊஹித்தறியக் கூடிய குறி விசேஷ பூர்வரூபம். ஜ்வாத்தில் அது நன்கு உண்டாகு முன்பு முற்கூறிய ஸாமார்யக் குறிகளோடு கொட்டாவி அதிகமானல், உண்டாகும் ஜ்வாம் வாத ஸம்பர்தமா யிருக்குமேன்றம், கண்களில் அழற்சி யேற்பட்டால் பித்ச ஜ்வாம் உண்டாகுமென் றம், அன்னத்தில் அருசியுண்டானல் அது கபஸம்பர்தமா யிருக்குமென்றும் ஊஹிக்கலாம். இவை லிசேஷ பூர்வ ரூபத்திற்கு திருஷ்டார்தமாகும். மேலே முதலிற் குறிப்பிட்ட (1) என்தெற பாகம் ஸாமார்ய பூர்வரூபத்திற்கும், இரண்டாவது குறிப்பிட்ட (2) என்பத விசேவு பூர்வருபத்திற்கும் இலக்கு ணங்கள். குளிர்ந்த காற்று வீசுவதும், கார்மேகம் ஆகாயத்திற் சூழ்வதும் மழை வாப்போவதை முன்னதாய் அறி விச்குமாட்போலே, பூர்வ ரூபங்கள் என்கிற சில முந்திய தோற்றங்கள் பிறகு வாக்கூடிய வியாதிக்கு ஸூசகங்களாம்.</p>
+<p>2. ரூபம் என்றுல் வியாதி யுற்பத்தியான பிறகு காணும் குறி. ரூபத்தைக்கொண்டு வியாதி இன்னதென்று அறிகிறேம்; ரூபமின்றி வியாதி யுண்டாகாது. அருசி, அமைதியின்மை, தாபம் முதவியவை சேர்ந் தால் ஜ்வாம், பிறகு விவரிக்கப்படுமாறு காஸம் முதலிய பதினேரு இலக்ஷணங்கள் சேர்ந்தால் அவை இராஜபக்ஷமாவைக் குறிப்பிடும். ஆகவே ரூபங்களே வியா தியின் காரியங்களெனக் கூறலாம். ‘‘ அப் பூர்வரூபக் குறியே......'' என்பதால், விசேஷ பூர்வரூபக் குறி முக்கியமாகக் குறிக் சப்படுகிறது. பெரும்பாலும் பூர்வரூடீம் தோன் றியே அப்பால் ரூபம் காணு மாகையால் ‘‘அப் பூர்வரூபக்குறியே’’ எனக் கூறப்பட்டது, பூர்வ ரூபத் திற்குப் பிறகு ஸம்பாாப்தி விஷயம் கூறப்பட்டு, அதன் பிறகே ரூபவிஷயம் மொழிய வேண்டியிருக்க, பூர்வரூபத்திற்குப் பிறகு ரூபம் இங்கு எடுத்துக் கொள்ளப்பட்டது. விஷயம் சிறிது விரிவாகக் கூறப்படவேண்டி பிருப்ப தால் அதன் விவரணம் பஞ்ச லக்ஷண நிதாமத்திற் கடை சியிற்கூறப் படுகிறது.</p>
+<p>3, உபசயம் என்றுல் வியாதி நிவ்ருத்தியாதல், நிதாகம் எனப் யான, அல்லது அவற்றிர்க்கு எதிரிடையான காரியங்களேச் செய்யக்கூடியவையான ஒளஷதம், உணவு, வேலே இவற்றின் பரபோகத்திலை வியாதிகிவாரண ரூபமான சுகத்தை உண்டு பண்ணும் உபயோகத்தை உபசயம் என்ற அறிக; இவ் வுப சயமே வியாதினாத்மியம் எனப்படும். அப்படிக்கின்றி முற் குறித்த ஒளஷதா தகளின் உபயோகம் கியா தியை நிவ்ருத்திக்கா கிடில், அவ்வநாகல மின்மையே அநுபசயம் என்றம், வியாத்ய ஸாத்மியம் என்றும் கூறப்படும், 8, 9.</p>
+<p>ஸம்ப்ராப்தி:---தோஷம் முதலிற் கோளாறடைந்த வகைகள யும், அப்பால் அது தேஹத்தில் வியாடுக்கும் விதங்களேயும், அதனை வியா தியுண்டாகும் கிரமத்தையும் அறிவிக்கும் முறை படும் ரோக காரண்த்திற்காவது, ரோநத்திற்காவது குணத்தில் எதிரிடை யான ஒளவுதத்தையும், உணவையும், வேலேயையும் உபயோகிப்பதால் வியாதிக்கு உபசயம் (உபசார்தி) உண்டாகும். என்றுல் ___ ஹே த விபரீத மான அல்லது வியாதி விபரீதமான ஒளவுத-அன்ன விஹாரங்களால் வியாதிக்கு உண்டாகும் தணிவு உபசயம். நிதாகத்திற்காவது வியாதிக் காவத எதிரிடையல்லாத குணமுள்ளவைகளாகத் தோற்றட்வையும், இது திலீல் (பலனில்) அவற்றிற்கு எதிரிடையான காரியங்களேச் செய்ப வையுமான ஒளவத்த-அன்ன.விஹாரங்கள் ஹேது விபரீதார்த்தகாரிகள் என்றம், வியாதிவிபரீதார்த்தகாரிகள் என்றம் கூறப்படும். உதாரணங் கன் .---(1) ஹேது விபரீதமான தனவுதம்---கரு ஸ்ரிக்த்த சீதங்கள் என் னம் காரணங்களால் உண்டான வியாதியில், இலகு ரூக்ஷ உல்தணங்கள் என் திற குணங்களேயுடைய பதார்த்தங்களே முறையே பிரயோகித்தல். (2) ஹேத விபரீதமான அன்னம்—ஸர்தர்ப்பணத்திலை (தேஹத்திற்கும் மன தக்கும் த்ருப்தி யுண்டுபண்ணி பலந்தரும் சிகித்லையால்) உண்டான வியா தியில் அபதர்ப்பணமான (இலங்கம் முதலிய) சிகித்னையைச் செய்தல். (3) ஹேதவிபரீதமான விஹாரம் — மிதமிஞ்சி உழைப் தால் ஏர்பட்ட வியாதியில் உடம்பு அசையாமல் அமைதியா யிருத்தல். (4) சபத்தினுல் டன்டான ஜ்வாத்தில் கபகாமான கிருதபானம் செய்வித்தல் வியா தி விப ரீதமான ஒளவுதமாம். (5) அதே கபஜ்வாத்தில் பேயா என்னும் கஞ்சி வகைகளே உபயோகித்தல் வியாதி விபரீதமான அன்னமாம், (6) அதே ஜ்வாத்தல் அமைதியாகப் படுத்திருப்பது வியாதிவிபரீதமான விஹாரமாம். (7) ஹேத விபரீதார்த்தகாரியான ஒளவுதம் — பித்தப்பொதானமான கீக்கத்தில் பித்தகாமான உவ்தணமாயுள்ள பிசு முதலிய ஒற்றடங்களே உபயோதத்தல்; இதனுல் பித்தவீக்கம் தணியும். (8) ஹேது விபரீதார்த்த காரியான அன்னம்— அதே பித்தவீக்கத்தில் உஷ்ண வீர்யமான விதாஹி குணமுள்ள உணவுகளே உபயோகத்தல். (9) சர்த்தியில் விரல் குச்சி முதலியவற்றைத் தொண்டையில் செலுத்தி சர்த்தியையே உண்டுபண் ணுதல் ஹேதவிபரீதமான செயல் அல்லது விஹாரமாகும். (10) சர்த்தி பென்னும் வார்தியில் அதையே உண்டாச்சக்கூடிய உப்பு முதலியதை உப போதைத்தல் வியாத விபரீதார்த்தகாரி ஒளவுதமாம். (11) அதிஸாரத்தில் விரேசன முண்டு பண்ணும் பாலயே உட்கொள்ள, சில விரேசனம் ஆய் அதிஸாரம் கிற்கும்; இத வியாதி விபரீதார்த்தகாரியான அன்னம், ஸம்ப்ராப்தி எனப்படும். இதற்கே ஜாதி என்றம் ஆகதி யென் றம் பெயராம்.1 இது ஸங்க்யாஸம்ப்ராதி யென்றும், விகல்பஸம் ப்ராப்தி பென்றம், பிரதாக ஸம்ப்ராப்தி பென்றம், பல ஸம் ப்ராப்தி பென்றம், கால ஸம்ப்ராப்தி பென்றம் அகேக வகைப் படும். இதன் பிறகு அடுத்த நிதாநத்தலேயே ஜ்வரம் எட்டுகிதம் என்ற ஆரம்பித்து ஒவ்வொரு வியாதியின் உட்பிரிவுகளேயும் பகுக்து, அவற்றின் எண்ணிக்கைகளேக் குறிக்கப்போகிற விஷயம் ஸங்க்யாஸம்ப்ராப்தியாகும்.2 பல தோஷங்கள் சேர்ந்து வியாதியை யுண்டாக்கையில், பிரகோப மடைந்த அக்தோஷங் களுக்குள்ள தாரதம்யங்களே, அல்லது தோஷங்கள் பெரகோபிப் பதற்குக் காரணமான ருக்ஷா திருணங்கீளப் பகுத்தறிக்து, அவற்றின் அம்சங்களாகவோ அல்லது அவ்வம்சங்களின் இல பகுதிகளாகவோ வகுக்கப்பட்டு நிர்ணயிக்கப்படும் விகற்பம் விகல்ப ஸம்ப்ராப்தி யெனப்படும்.3 சுதந்திர மீயா தியென்றும், பர தந்திர வியா தியென் அம் பகுத்து, ஒரு வியா திக்குப் பொதார்யத் தைக் கூறுவது பிரதாந ஸம்ப்ராப் இயனப்படும்.4 ஒருவியா திக்கு (12) உட் புகுக்த தன்பமளிக்கும் சல்யத்தை வெளிப்படித்த போகியை வண்டியில் ஏற்றி மேடு.ப்ள்ளங்களில் இழுப்பது வியாதி விபரீதார்த்தாரி யான விஹாரமாகும்.</p>
+<p>[லாத்மியம் என்றுல் அநகூலமானது. அஸாத்பியம் என்றுல் அநகலமல்லாதது. இவை நிதாகக் கொக்தத்தில் வியாதிஸாக்மியம் என் றம், வியா த்யஸா த்மியம் என்றும் அல்லது உபசயம் என்றம், அதுபசயம் என் றும் முறையே வழங்கப்படும்.]</p>
+<p>1. ஜவாத்தில் வாதாதி தோஷங்கள் பிரதிகூல பதார்த்தங்களால் அல்லது செயல்களால் கோளாதடைய (ஆம தோஷாதிகளால் வாதாதி கள் விகாரமடையு), அகளுல் தேஹத்தில் வ்ரோதோ முகங்கள் என்னும் நிண்கீர்க்கு ழாய் முதலிய தவாரங்களில் ஆமதோ ஷம் விருத்தியாய், தாதுக்களில் இயற்கையிற் காணும் பாசா வேலே திமிதப்பட்டு, உட்புற உஷ்ணவேசம் வெளியில் பாடீவே ஜ்வாம் ஸம்பவிக்கிறது என்பது இவ் வியா தியின் ஸம்பாப் தியாம்.</p>
+<p>2. ஸங்க்யா ஸம்ப்ராப்தி — ஜ்வரம் எட்டுவிதம் என்றும், காஸம் ஐந்துவிதம் என்றும், குன்மம் எட்டுவிதம் என்றும் இவ்வாற ஒவ்வொரு வியாதிக்கும் தோஷாதி விசேஷங்களிகு லேற்படும் வித்தியாஸங்கீளக் குறிப்பிட்டு எண்ணிக்கையிற் கூறப்படும் பேதம்.</p>
+<p>3. விகல்ப ஸம்ப்ராப் தி—வாதாதி தோஷங்கள் தனித்தனியாகவோ, இாண்டிரண்டாகவோ, மூன்றம் சேர்க்கோ வியாதியை யுண்டுபண்ணு கையில் அவற்றின் பிரிவுகளேயும், அவற்றுள் ஒவ்வொரு தோஷத்திற்கு முள்ள ஏற்றக்குறைவான அளவுகளேயும் குறிப்பிடும் விஷயமாம். அல்லது வாதாதி தோஷங்கள் அதற்குள்ள காரணங்களில் (ரூக்ஷ-இலகு-சேதா களில்) எந்தெந்த அம்சத்தினுல் கோளாறடைந்தன வென்ற குறிக்கப்பட் டாலும் அத விகல்ப ஸம்ப்ராப்தியைச் சேர்க்கதே.</p>
+<p>பாதாக ஸம்பாாப் து_வியாதி சுதர்திடுமன் றம், பாதர்திர டிமன்றம் இரு வகைப்படும். சுதக்தாமான (வாதாதிபிரகோப ரூபமான) தொம் முதலிய பஞ்ச லக்ஷணங்கள் முற்றிலும் ஸம்பவித்திருப் பதையும், அல்லது அவற்றில் சிற்சில இலக்ஷணங்கள் மாத்திரம் ஏற்பட்டிருப்பதையும் கொண்டு ரோகம் பலமானது அல்லது தர்பலமானது என்று பேதம் கூறுதல் பலஸம்ப்ராப்தியாகும்.1 வியா தியான து இரவிலாவது, பகலிலாவது, ஒவ்வொரு ருதுவிலா வது, ஆஹாரம் உட்கொண்டபொழுதாவது இவ்வாறு ஒவ்வொரு குறிப்பட்ட காலத்தில் அர்தர்த தோஷத்தன்மைகளே அநுசரித்து ஸம்பகிக்கும் வகையைக்கொண்டு, வியாதிக்கு காலஙிர்ணயம் செய்யும் முறை காலஸம்ப்ராப்தி யென்ற வழங்கப்படும்.2 10-13.</p>
+<p>வீயாதிக்குப் பொதுக் காரணங்கள்:— இங்ஙனம்</p>
+<p>நிதா ந3 விஷயம் சுருக்கமாகக் குறிப்பிடப்பட்டது. இனி இதுவே விவ கானங்களால் உண்டாகும் வியாதிகள் சதைந்தொங்கள் ; ஒரு வியாதியைக் கா எணமாகக்கொண்டு உண்டாகும் மற்ெறரு வியாதி பரதர்திரமாகும். சுத்திரமான காரணத்தினுல் அஜீர்ணம் உண்டாகும். அஜீர்ணத்தினுல் அதிலா ரம் உண்டாகலாம், இவற்றுள் அஜீர்ணம் சுதந்திர வியாதி.</p>
+<p>भू द्वि ஸாரம் பாதந்திரவியாதி. இவ்வாற வியாதிகளுக்குச் சுதந்திர பாதந்திர (பிரதான-அப்பிரதான) பேதங்களேக் குறிப்பிட்டு விவரிக்கப்படும் விஷுபமே லைம்ப்ராப்தியாம், ஆகவே பிரதான ஸம்ப்ராப்தி பென்ற சொல்லும்போது தாதைவே அப்பிரதாக ஸம்பாாப்தி யொன்ற உண்டென்பதம் ஏற்படு கிறது. ஆகவே சுதந்திரமென்பதால் பிரதாக ஸம்ப்ராப்தியும், பரதந்திர மென்பதால் அப்பிரதாக ஸம்ப்ராப்தியும் குறிக்கப்படுகின் றன.</p>
+<p>1. பல ஸம்ப்ராப்தி—(இதில் தர்ப்பல ஸம்ப்ராப்தி யென்பதும் அடங்கும்). ஒவ்வொரு வியாதிக்கும் என்னென்ன காரணங்கள் உண்டோ, அவ்விதமே பூர்வரூப-ரூபாதிகள் எவ்வளவு உண்டோ, அவையெல்லாம் அந்தந்த வியா தியில் பூர்ணமாகக் கண்டிருந்தால் அது பலமான வியா தியா பிருக்குமாகையால், அது பல ஸம்ப்ராப்தி யென்றம், அவற்றில் ஏதாவது சில பாகங்கள் மாத்திரம் காணப்படுமாஞல் அது தர்ப்பல ஸம்ப்ராப்தி என்றம் சகுதப்படும்:</p>
+<p>2. கால ஸம்ப்ராப்தி—எந்த தோஷம் பிரகோபமடைய எது அந க லமான காலமோ அக்காலத்தில் அத்தோஷம் வியாதியை உண்டுபண்ண லாம், அல்லத விருத்தி பண்ணலாம், எப்படி யென்றுல்—கபஜ்வாம் இாவின் ஆரம்பத்திலும், விசயற்காலத்திலும், புஜித்த மையத்திலும், லைக் தரு துவிலும் விருத்தியாகும் அல்லது உண்டாகும். 'கால ஸம்ப்ராப் திக்கு வேறு விவரமான உசாாணமும் கூறலாம் — இராத்திரியின் ஆரம் பத்தில் கபமும், மத்தியில் மத்தமும், இறுதியில் வாதமும் விருத்தியடை யும். பகலிலும் இதே கோமத்தில் தோஷங்கள் பிரகோபிக்கும்.</p>
+<p>ரதுக் களில் வஸர்த ருதுவில் கப்பும், சரத்ருதாவில் பித்தமும், வர்ஷருது வில்</p>
+<p>விருத்தியடையும். அங்ஙனமே போஜாம் செய்த வாயுடிம் முறையே டிடனே கபமும், உணவு ஜீர்ணமாகையில் பித்தமும், ஜீர்ணமான பிறகு வாதமும் பிரகோபிக்கும், ஆகவே அக்கர்த வியாதியில் வாதாதி தோஷக<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">1</a></sup> ரித்துக் கூறப்படும்.1 எல்லா வியா தகளுக்கும், பெகோபமடைந்த தோஷங்கள் காரணமாகும். அத்தோஷங்களின் பெரகோபத்துக் குக் காரணம் பலவித ஹிதமில்லாத ஆஹாரங்களே உபயோகிப்பதம், அஹிதமான காரியங்களேச் செய்வ துமேயாம்.2 14, 14½.</p>
+<p>ரோகமே வேறு ரோகத்திற்குக் காரணமாவது:—ஒரு ரோகம் வேற ரோகத்திற்கு நிதாநளுபமாகப் பலனில் முடிவதுண்டு. அதெங்ஙனமெனில்—(1) ஜ்வாத்தின் கடுஞ்சூடானது, இரத்த- பித்த வியா தியைக் கிளப்பிவிடும். (2) இரத்த-பித்தத்தைக் காாண மாகக் கொண்டு ஜ்வரமும் உண்டாவதுண்டு. (3) ஜ்வரம், இரத்த- டித்தம் இவ்விரண்டாலும் சோஷம் என்கற இராஜயக்ஷமா கானும். (4) ப்லீஹம் வீங்குவதால் உதரரோகம் உண்டாகலாம். (5) மஹோதரத்தினல் சோதை பென்கிற வீக்கம் காணும், (6) அர்சஸ் என்கிற மூலவியாதியால் உதர ரோகம் உண்டாகலாம். (7) அர்சஸ் குல்மரோகத்தையும் உண்டாக்கும். (பகல் நித்திரை</p>
+<p>1. இனி ஜ்வா கிதாகம் முதலிய அத்தியாயங்களில் விவரிக்கப் படும் விஷயங்கள் எனக் கருத்து.</p>
+<p>இதனல் ரோகத்திற்கு ஸர்ரிக்ருஷ்டம், விப்ரக்ருஷ்டம் என்கிற இாண்டு காரணங்கள் குறிக்கப்படுகின்றன. பிரகோபமடைந்த வாதாதி தோஷங்கள் ஸர்ரிக்ருவ்தட காரணங்கள்; அத்தோஷங்களேக் கோளா றடையச் செய்யும் அஹிதமான ஆஹார.விஹாரங்கள் விப்ரக்ருஷ்ட கார ணங்கள். ‘ எல்லா வியாதிகளுக்கும்’ என்பதால் வாதாதி தோஷங்களின் கோளாறைக் காரணமாகப் பெருத ரோகமே இல்லே என்று ‘‘ நாஸ்தி ரோகோ விநா தோஷை:’’ என்கிற சாகவாக்கியம் குறிக்கப்படுகிறது. அடிபட்டு உண்டாகிற விரணம் முதலிய ஆகர்தாக விகாரங்களில் முதலில் தோஷப்பிரகோப மில்லே யென்குலும், அடி தாக்கிய பிறகு உடனே வாதாதி தோஷங்கள் கோளாறடைவது நிச்சயம். தேஹதாதுக்க°னத் தூஷிப்பிக்குர் தன்மையுள்ளவையாதலால் வாத பித்த கபங்களுக்கு தோஷங்கள் என்கிற பெயர் வர்ததென்றம், அவை ஒவ்வொருவருடைய தேஹத்தில் எங்கும் எப்பொழுதும் வியாபித்திருக்கின் றன வென்றும் கூறப்படுகிறது. அப்படியானல், அத்தோஷங்கள் ஸர்ரிக்ருஷ்ட காரணங் களாகவும் இருப்பதால், அவை தேஹத்தில் எப்பொழுதமே வியாதியை உண்டுபண்ணிக் கொண்டிருக்குமல்லவா என்ற கேள்வியுண்டாகும். இவ் வித ஸர்தேஹத்திற்கு இடமுண்டாகக் கூடாதென்றே பிரகோபமடைந்த தோஷங்கள்' (அல்லது கோளாறடைந்த தோஷங்கள்) என்ற மேலே குறிக்கப்பட்டது. வாதாதி தோஷங்கள் இயற்கை கிலமையில் இருந்து வரும் வரையில் அவை அநாகூலமானவையே; அவை கோளா றடைந்தால் அப்பொழுது வியாதிக்குக் காரணங்களாகும், அவை தாகைவே கோளா றடைய மாட்டா; ஆஞல் பலவித அஹிதமான ஆஹார்.விஹாரங்கள் அத் தோஷங்களின் கோளாறுக்குக் காரணங்களாகும்.</p>
+<p>3. முதலில் உண்டான ஒரு ரோகம் விருத்தியாய் வேற ரோகத் முதலிய தகாத செயல்களால் பேதிச்யாயம் உண்டாகும்1). (8) பிரதச்பாயத்தினை காஸமும், (9) காஸத்தினை தாதுக்கிணமும் கோன் அவதுன்டு. (10) தாதுக்ஷீணம் இராஜயசுஷ்மாவுக்கும் காரணமாகும். ஆகவே அவை முதலில் ரோகமாயிருந்து, பிறகு வேற ரோகங்களே யுண்டுபன் ணுவதற்கான காரணங்களின் Calmenus Grunie. 15-181</p>
+<p>விபாதி லங்கரம் முதலிய விசேஷம்:—(1) ஒரு ரோகம் மற் ெறரு ரோகத்திற்குக் காரணமாயிருந்து, அதை யுண்டுபண்ணி விட்டு முதலில் உண்டான அந்த ரோகம் தானே தணிந்து விடுவ தண்டு. (2) மற்றொர வகையுமுண்டு; அதில் முதலில் உண் டான வியாத வேற ரோகத்திற்குக் காரணமாய் அதை உண் டாக்கித் தானும் தணிவதில்லே. இவ்விதமாக மனிதர்களுக்குப் பெருந்தொல்லே யளிக்கும் மிச்ரவியாதிகள் பல காணும். ஆகை யால் வியாதகளேத் திறமையுடன் சிகித்லித்துத் தமக்கும் பிணி யாளருக்கும் நன்மை பயக்க விரும்பும் உத்தம வைத்தியர்கள் ஜ்வரம் முதலிய ரோகங்களப்பற்றி. இனி விவரிக்கப்படும் நிச்ச யார்த்தங்களப் படித்தறிவாராக.2 19–21.</p>
+<p>() இக்குறிகளுக்குள் அடங்கியுள்ள விஷயம் மாதவகான் இயற் ருத பிரக்ஷிப்தம் எனப்படு கிறது. இங்ஙனமே இதன் பிறகும் () இவ்வித மான குறிகளுக்கிடையில் எழுதப்பட்டிருப்பவை யெல்லாம் பிரக்ஷிப்தங் களாகக் கருதப்படுபவை.</p>
+<p>2. வாதாதி தோஷ ஸ்வரூபங்கள் :---இனி ஒல்வொரு அத்தியா யத்திலும் கூறப்படும் வியாதிகளுக்கெல்லாம் வாத-பித்த-கபங்களுடைய ஸம்பர்தம் கியதமாகக் கூறப்படும்; ஆகவே இத்தோஷங்களுடைய குணங் களேயும், அவற்றிற்கு எதிரிடையான குணங்கீளயும் சுருக்கமா உஇங்கு விவரிக்கின்றேம்:---வாதத்தின் குணங்கள்: ரூபம் (பசையற்றது), சீதம், இலகு (இலேசு), ஸூக்ஷமம், சலம் (அசைவு), விசதம் (தெளிவு), காம் (உரப்பு) இவையாம். இக்குணமுள்ள வஸ்துக்களால் வாயு விருத்தி யாகும். ஸ்ரிக்த்தம் (பசையுள்ளது), உஷ்ணம், குரு (பாரமானது), ஸ்த்தாலம், ஸ்த்திரம் [அசைலற்றது], பிச்சிலம், மிருத இவை ருக்ஷாதி களுக்கு முறையே எதிரிடையான குணங்கள், பித்தத்தின் குணங்கள் ஸ்கிக்த் பம், உஷ்ணம், திக்ஷணம், திரவம், அம்லம், ஸாம் (தானோ நாற் புறமும் கெகிழக்கூடியது), கடுரஸம் ஆக இவையாம். ரூக்ஷம், சீதம், மக்தம், காம், ஷாரம், ஸ்திரம், மதா ாஸம் இவை முர்கூறிய ஸ்ரிக்க் தாதிகளுக்கு முறையே எதிரிடையானவை, கபத்தின் குணங்கள் : குரு, சீதம், மிருது, ஸ்ஙிக்த்தம், மதாம், ஸ்த்திரம், பிச்சிலம். இவற்றிற்கு எ இரிடையான குணங்களாவன: -- இலகு, உஷ்ணம், கடிகம், ரூக்ஷம், திக்தம், சலம், கரம் இணையாம்,</p>
+<p><em>Scan pages 29–34 of the <a href="https://archive.org/details/dli.rmrl.001405">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p32-1">
+<p>களுக்குள்ள நிலேமைகள் காலபேதத்தை அநுஸரித்து வித்தியாஸப்படுமாத லால், இவ்வித ஸம்ப்ராப்தி காலஸ்ட்ப்ராப்தி யெனப்படும்.</p>
+<p>நிதாகம் என்பதால் பஞ்ச லக்ஷணங்கள் எனக் கருத்து. Digitized By Roja Muthiah Research Library திற்குக் காரணமாய் புதிய வியாதியை யுண்டுபண்ணும். இதை ‘‘ கிதா ாார்த்தகாம் '' அல்லது ‘டீடபத்திரவம் '' என்பார்கள். Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. மாதவ நிதாநம் ரோக விநிச்சயம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. மாதவ நிதாநம் ரோக விநிச்சயம்
+</div>
+</div>
+</a>
+<a href="chapter-4.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. ஜ்வரம்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. ஜ்வரம்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
