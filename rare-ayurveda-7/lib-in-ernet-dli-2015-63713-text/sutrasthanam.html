@@ -1,0 +1,755 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-in-ernet-dli-2015-63713-text/sutrasthanam.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="chapter-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. SUTRASTHANAM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-sutrasthanam" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. SUTRASTHANAM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sushruta Samhita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. SUTRASTHANAM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sutrasthanam.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. SUTRASTHANAM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-sutrasthanam" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 SUTRASTHANAM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER XXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. CHAPTER XXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. CHAPTER XXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CHAPTER XXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxx.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. CHAPTER XXX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. CHAPTER XXXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. CHAPTER XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. CHAPTER XXXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. CHAPTER XXXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. CHAPTER XXXV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. CHAPTER XXXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CHAPTER XXXVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. CHAPTER XXXVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxxix.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. CHAPTER XXXIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xl.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. CHAPTER XL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xli.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. CHAPTER XLI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlii.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. CHAPTER XLII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xliii.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. CHAPTER XLIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xliv.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. CHAPTER XLIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlv.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. CHAPTER XLV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xlvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. CHAPTER XLVI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-sutrasthanam" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 SUTRASTHANAM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-sutrasthanam">Chapter 1: SUTRASTHANAM<a class="headerlink" href="#chapter-1-sutrasthanam" title="Permanent link">&para;</a></h1>
+<h2 id="11-sutrasthanam">1.1 SUTRASTHANAM<a class="headerlink" href="#11-sutrasthanam" title="Permanent link">&para;</a></h2>
+<p>Well, we* shall now describe the origin of the Science of Medicine, as disclosed by the holy Dhanvantari to his disciple Sushruta. (Vedotpattimadhyayam).</p>
+<p>Once upon a time, when the holy Dhanvantari, the greatest of the mighty celestials, incarnated in the form of Divodasa, the king of Kasi, was blissfully seated, in his hermitage, surrounded by a concourse of holy Rishis ; Aupadhenava, Vaitarana, Aurabhra, Paushkalavata, Karavirya, Gopura-rakshita, Sushruta and others addressed him as follows :—“O Sire, it grieves us much to find men, though otherwise well befriended<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">1</a></sup> by their kin and relations, falling a prey to diseases, mental, physical, traumatic, or natural, and piteously wailing in agony like utterly friendless creatures on earth ; and we supplicate thee, O Lord, to illumine our minds with the truths of the Eternal Ayurveda (Medical Science) so that we may faithfully discharge the duties allotted tous in life, and alleviate the sufferings of humanity at large. Bliss in this life and hereafter, is in the gift of this eternal Ayurveda, and for this, O Lord, we have _made bold to approach thee as thy humble disciples.” To them, “thus replied the holy Dhanvantari:—“Welcome to all of you to this blissful hermitage. All of you are worthy of the honour of true pupilship or tutelage.”</p>
+<p>The Ayurveda (which forms the subject of our present discourse), originally formed one of the sub-sections of the Atharva Veda; and even before the creation of mankind, the self-begotten Brahma strung it together into a hundred thousand couplets (Shlokas), divided into a thousand chapters. But ‘then he thought of the small duration of human life on earth, and the failing character of human memory, ‘and found it prudent to divide the whole of the Ayurveda into eight different branches such as, the Salyva- Tantram, the Salakya-Tantram, the Kaya-Chikitsd, the Bhuta-Vidyd, the Kauméar-Bhritya, the Agada-Tantram, the Raséyana-Tantram and the Vdjeekarana-Tantram. Now about the characteristic features of each of these branches of the Science of the Ayurveda :—</p>
+<p>The Salya-Tantram‘—tThe scope of this branch of Medical Science is to remove (from an ulcer) any extraneous substance such as, fragments of hay, particles of stone, dust, iron or bone ; splinters, nails, hair, clotted blood, or condensed pus (as the case may be, or to draw out of the uterus a dead foetus, or to bring about safe parturitions in cases of false presentation, and to deal with the principle and mode of using and handling surgical instruments in general, and with the application of fire (cautery) and alkaline (caustic) substances, together with the diagnosis and treatment of ulcers.</p>
+<p>The Shalavkya-Tantramj—embraces as its object the treatment of those diseases which are restricted tothe upward (lit :—region above the clavicles) fissures or cavities of the body, such asthe ears, the eyes, the cavity of the mouth, the nostrils, etc.</p>
+<p>The Kaya-Chikitsaw (General diseases &#36;— treats of diseases, which, instead of being simply<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">2</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">3</a></sup> restricted to any specific organ, or to any particular part of the body, affect the entire system, as Fever, Dysentery, Haemoptysis, Insanity, Hysteria, Leprosy, unnatural discharges from the urethra, etc.</p>
+<p>The Bhuta-Vidygw :Demoniacal diseases}— lays down incantations and modes of exorcising evil spirits and making offerings to the gods, demons, Gandharvas, Yakshas, Rakshas, etc. for cures of diseases originating from their malignant influences.</p>
+<p>The Kauma@ra-Bhritya ‘Management of children)—deals with the nursing and healthy bringing up of infants, with purification and_ bettering of mothers’ milk, found deficient in any of its characteristic traits, and also with cures for diseases peculiar to infant life and due to the use of vitiated mother’s milk or to the influences of malignant stars and spirits.</p>
+<p>The Agada-Tantram ‘Toxicology)—deals with bites from snakes, spiders and venomous worms, and their characteristic symptoms and antidotes. It has also for its object the elimination of poison whether animal, v egetable, or chemical (resulting from incompatible combinations) from the system of a man, overwhelmed with its effects.</p>
+<p>The Raswyana-Tantram (Science of Rejuvenation }—has for its specific object the prolongation of human life,/and the invigoration of memory and the vital organg of man. It deals with recipes which enable a man) to retain his manhood or youthful vigour up to a good old age, and which generally serve to make the human system invulnerable to disease and decay. 3</p>
+<p>The Vajeekarana~Tantram (Science of Aphrodisiacs;—treats of measures by which the semen of a man naturally scanty or deficient in quality becomes shorn of its defects; or is purified, if deranged by the vitiated humow 4 of the body (such as wind, etc. ; oris invigorated vi increased in quantity (if pure and healthy); or acquires its healthy and normal consistence (if thinned and dateebted by indiscretions of youth’, [In short, it deals with things which increase the pleasures of youth and make a man doubly endearing to a woman]. } a Pa</p>
+<p>Thus the entire science ‘of the Ayurveda is classified into the eight preceding branches. Now tell me, which of them is to be taught and to which of you ? Said the disciples :—“Instruct «ds all, O Lord, in the science of surgery (Shalya ) «ind let that be the chief subject of our study.” T, which replied the holy Dhanvantari :—-“Be so.” Then the disciples again said :---“We are all of one mind in the matter, O Lord, that Sushru'ta shall be our spokesman and ask you questions conformab]</p>
+<p>tentively hear what yc sy will purpose, All of us will at be pleased to discourse to</p>
+<p>Sushruta, (and that wilt ‘save you the trouble of teachinf{ US individually]”. To which replied the venerable so ge--Be it so. Now listen, Sushruta, my dear child</p>
+<p>The object or utility of the</p>
+<p>. . : nr. iscusscience which forms the sjtbject of our present dis i &gt; two distinct sub-heads such sion, may be grouped unde two distinct su ‘ as (1) the cure of diseaseg/Persons, and (2) the preservation of health in those wfito are not afflicted with any sort of bodily i</p>
+<p>The etymological mneming of the term “Ay</p>
+<p>‘ i am “Ayurveda” may be interpret td to denote either a science in the knowledge of which! life exists, or which helps a man to enjoy a longer duftration of life.</p>
+<p>The primary position of surgery :— [As regards tinte and impo ‘ance among the other allied Pa &lt;3 c branches of the Science of mekidicine}. Hear me discourse on the Science of Surgery (S ialya-Tantram) whicl the oldest of all the other brai iches of the Science of Medicine (Ayurveda) and is furt| her corroborated by the four classes of testimonies, WE, neerception, Inference, Analogy and Scriptural Truth¢ tk (Agamas). The primary position of this branch of the Ayurveda, (as regards its time or origin), may b re inferred from the. fact that Surgery lends her aid ma f-terially towards the healing up of traumatic ulcers.” The second reason for such an inference may be deduced from the replacement of the severed head of Yajna. It is told that the god Rudra, severed the head of the God of Sacrifice (Yajna). Whereupon the gods approached the celestial Ashvins, and addressed them as follows :—“You twins, O lords, who are to be the greatest of us all, connect the head of Yajna with his decapitated trunk.” To them, replied the divine Ashvins :—-“ We shall do, O lords, as you command us to do.” Then the celestials propitiated the god Indra in order that a portion of the oblations offered in the course of a sacrifice, might be allotted to those heavenly twins. The Ashvins reunited the severed head of Yajna to his body as prayed for. {Hence this branch of the Ayurveda (Shalyanga) is the oldest of all its subdivisions].</p>
+<p>The primary importance of . fhe. Shalyam :—All hold this Tantram to be most important of all the other branches of th Ayurveda, inasmuch as instantaneous actions can be produced with the help of such appliances as,<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">4</a></sup> surgical operations, external applications of alkalis, cauterisation, etc., and secondly inasmuch as it contains all that can be found in the other branches of the science of medicine as well, with the superior advantage of producing instantaneous effects by means of surgical instruments and appliances. Hence it is the highest in value of all the medical Tantras. It is eternal and a source of infinite piety, imparts fame and opens the gates of Heaven to its votaries, prolongs the duration of human existence on earth, and helps men in successfully fulfilling their missions, and earning a decent competence, in life.</p>
+<p>Gradual extension of the Ayurvedic Knowledge :—Bramha was the first to inculcate the principles of the holy Ayurveda. Prajapati learned the science from him. The Ashyins learned it from Prajépati and imparted the knowledge to</p>
+<p>“eewho has favoured me (Dhanvantari) with an than brane:. “Gre knowledge thereof. I, for the good of mankind, am ready to impart it to those who seek it on earth.</p>
+<p>The King of Kasi gives a brief ac~ count of himself in verse:—I am the supreme and original god manifest in the form of Dhanvantari. It is Iwho warded off death, disease and decay from the celestials. Formerly I was an inmate of the region of heaven, now I am incarnated on earth ‘ith the view to teach the Science of Surgery with its allied branches of study to men.</p>
+<p>In the present science (Ayurveda), the Purusha (self-onscious organic individual) is described as the resultant { the combination of the soul and the five primary iaterial principles. All medical acts (such as, surgical perations, administration of medicinal remedies and yplications of alkaline substances, or cauterisation, c.), are restricted to the Purnsha alone.’</p>
+<p>Why is itso ? The answer is, simply because the ated world is composed of two distinct classes, as the mobile and the immobile.t| These two h®Ss in their turn, are further sub-divided for the orders of the science of medicine into the two the worhPeys (hot) and Saumya (cold). Hence though charg Somposed of five material principles, (hot) and Sar, evised by the twofold virtues, Agneya</p>
+<p>(cold).t</p>
+<p>\~ It aay be question Such a query may be sye, why they should he confined to the Purusha? alone is the receptacle of pally met by the statement that the Purasha Self or Ego, “th and disease in contradistinction to the</p>
+<p>The vegetable wor “en 7 ty possessed of locomotio”, S'Y tothe latter category, while animals,<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">5</a></sup></p>
+<p>Further classification of the mob and the immobile :--The animated world 5 be divided into four subdivisions, such as the Sve (beings born of terrestrial or organic heat or persp tion), the Andaja ( egg-bornor oviparous ), the Udbhi, (vegetable) and the Jarayuja (placental or Viviparou:, The Purusha or the subjective personality (man) is th greatest of them all, because all other forms of life ar made to minister to his wants on Earth.</p>
+<p>Disease :--Its Definition :—The Purus (man) is the receptacle of any particular disease, and t which proves a source of torment or pain to him, is de minated asa disease.” There are four different 1 of disease such as, Traumatic or of extraneous. (Agantuka), Bodily (Sharira), Mental (AfAnasa)</p>
+<p>and Natural (Svabhavika). A disease due to an ®Peancors uaa blow or hurt is called Agantuka. Dise 3 due 10 irregularities in food or drink, or in jdntal to a deranged state of the blood, or of hee "<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">6</a></sup> ‘included within the category of mental (Ménasa) distempers ; whereas hunger, thirst, decrepitude, imbecility, death, sleep, etc. are called the natural (Svébhavika) derangements of the body. The Mind and the Body are the seats of the abovesaid distempers according as they are restricted to either of them, or affect both of them in unison. ~</p>
+<p>Samshodhanam (Cleansing), and Samshamanam {Pacification of the deranged or agitated bodily humours giving rise to the disease’, and the regimen of diet and conduct are the four factors which should be duly employed in order to successfully cope with a disease.t</p>
+<p>Food is the principal factor which materially contributes to the strength, complexion and vitality (Ojah) of animated beings. Food consists of six different tastes<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">7</a></sup> (Rasa) [which cannot exist independently of the subs- ‘ tances] in which they are inherent. These substances which are called the Oshadhis may be divided into two classes such as the mobile and the immobile. The immobile Oshadhis in their turn, admit of being grouped under four sub-heads such as, the Vanaspatis, the Vrikshas, the Virudhas and the Oshadhis proper.</p>
+<p>Those trees which bear fruit without blossoming are called the Vanaspatis ‘such as, the Plaksha and the Oudumvura). Those that bear both fruits and flowers are called the Vrikshas. Shrubs and creepers that trail on the ground are called Virudhas, whereas those plants which die with the tipening of their fruits, are called Oshadhis proper ‘such as cereals’.</p>
+<p>The mobile Oshadhis or animals are divided into four classes such as the viviparous, the oviparous, the sweat-begotten, and those that are born of decomposed vegetable matter. Man and other mammals belong to the first group ; birds, snakes, and reptiles belong to the second ; ants, worms, etc. belong to thethird ; while frogs and Indragopas belong to the fourth. For medicinal purposes, bark, leaves, flowers, fruits, roots, bulbs, the expressed juice, and milky or resinous secretions of plants, etc.* are obtained from the vegetable world. The<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">8</a></sup> skin, nails, wool, blood, flesh, fat, marrow, bones, are procured from the animal world.</p>
+<p>Metals and minerals such as gold, silver, gems, and Manahshila (Realgar), as well as pearls, clay and Kapdlas (bones), etc. should be included in the list of the earthy substances. °</p>
+<p>Gale, windfall, sunshine, shade, moonshine, darkness, heat, cold, rain, day, night, fortnight, month, seasons, and solstices, etc. should be deemed as the works of eternal time, which, by virtue of their natural effects, contribute to the accumulation, augmentation, pacification or diminution of the deranged bodily humours (such as, wind, etc.. ject :-—Physicians should look upon these four factors of (food, conduct, earth and time’, as the accumulators, ageravators and pacifiers of the deranged bodily humours and of the diseases resulting therefrom in man. Diseases due to causes which are extraneous to the body may affect the mind or the body. When it would affect the body in the shape of any traumatic disease (such as an inflammation due to a blow ora sword cut), it should<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">9</a></sup> pleasurable sounds, touch, sights, taste or smell where thé mind would be found to be the seat of the distemper.</p>
+<p>Thus I have briefly dealt with the Purusha, Disease,, Medicine, Appliances and the Specific Time. The term Purusha should be interpreted to include within its meaning the combination of its five material components, and all things resulting therefrom, such as the limbs and members of the body, as well as the skin, the flesh, the blood, the veins and the nerves, etc. The term Disease signifies all distempers incidental to the several or combined actions of the three deranged bodily humours and blood. The term Medicine signifies drugs and their virtues, tastes, potency, inherent efficacy ‘Prabhava and reactionary properties ,Vipaka’. Appliances (kriva denotes such processes as, surgical operations, injections, emulsive measures, lubrications, etc. The term Time signifies all opportune moments for medical appliances. ject :—The primary principle of the Science of medicine has thus been briefly stated and will be fully dealt with in the following one hundred and twenty chapters distributed among the five main sub-divisions or Sthdnas of the present work. These hundred and twenty chapters will be found to be elaborately discussed according to the specific import or significance of their denominations under the sub-heads of Sutra-Sthanam (Definitive Aphorisms or Fundamental principles’, Nidénam (Etiology, Shdarira-Sthinam (Anatomy and Physiology’, Chikits4-Sthanam (Therapeutics) and Kalpa-Sthanam (Toxicology&gt;. Subjects other than the preceding ones will be discussed in the closing chapters of the book by way of an Appendix (Uttara-Tantram). ject :--The man who reads this Eternal Science of Medicine (Ayurveda-Shastram) discoursed by the self-origined Brahma and propagated by the King of Kasi, becomes noted for his piety, is honoured by the kings on earth, and attains to the region of Indra (the lord<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">10</a></sup> by repeating the Sva4ha Mantra, and the disciple should be made to do the same. *</p>
+<p>A Brahmana preceptor is competent to initiate a student belonging to any of the three twice-born castes. A Kshatriya preceptor can initiate a student of the Kshatriya or the Vaishya caste, while a Vaishya preceptor can initiate a student of his own caste alone. A Shudra student of good character and parentage may be initiated into the mysteries of the Ayurveda by omitting the Mantras enjoined to be recited on such an occasion.</p>
+<p>Then having thrice circumambulated the sacrificial fire, and having invoked the firegod to bear testimony to the fact, the preceptor should address the initiated disciple as follows:—“Thou shalt renounce lust, anger, ereed, ignorance, vanity, egotistic feelings, envy, harshness, niggardliness, falsehood, idleness, nay all acts that soil the good name of a man. In proper season thou shalt pair thy nails and clip thy hair and put on the sacred cloth, dyed brownish yellow, live the life of a truthful, self-controlled anchorite and be obedient and respectful towards thy preceptor. In sleep, in rest, or while moving about—while at meals or in study, and in all acts<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">11</a></sup> thou shalt be guided by my directions. Thou shalt do what is pleasant and beneficial to me, otherwise thou shalt incur sin and all thy study and knowledge shall fail to bear their wished for fruit, and thou shalt gain no fame. If I, on the other hand, treat thee unjustly even with thy perfect obedience and in full conformity to the terms agreed upon, may I incur equal sin with thee, and may all my knowledge prove futile, and’ never have any scope of work or display. Thou shalt help with thy professional skill and knowledge, the Brahmanas, thy elders, preceptors and friends, the indigent, the honest, the anchorites, the helpless and those who shall come to thee (from a distance}, or those who shall live close by, as well as thy relations and kinsmen [to the best of thy knowledge and ability], and thou shalt give them medicine [without charging for it any remuneration whatever], and God will bless thee for that. Thou shalt not treat medicinally a professional hunter, a fowler, a habitual sinner, or him who has been degraded in life; and even by so doing thou shalt acquire friends, fame, piety, wealth and all wished for objects in life and thy knowledge shall gain publicity.”</p>
+<p>Prohibited periods of the study of the Ayurveda:—The day of the new moon, the eighth day of the moon’s wane, the fourteenth day of the dark fortnight, as well as the corresponding days in the bright one, the day of the full moon, and the meetings of day and night such as (morning and evening) are occasions when the stud} of the Ayurveda is prohibited. Similarly, a clap of thunder heard at an improper season (months of Pousha, Phéalguna and Chaitra), or a flash of lightning occurring at a time when such phenomena are naturally rare, or an evil befalling one’s country, relations, or king, should be deemed as_ occasions prohibiting the study of the Ayurveda. Moreover, one should not read it in a cremation ground, nor while riding (an elephant, horse, or any) conveyance, nor in a.battle-field, nor in a place of execution. A festival or the appearance of inauspicious omens, and the days of the fortnight usually avoided by the Brahmanas in studying the Vedas, as well as an unclean state of the body, should be regarded as occasions prohibiting the study of the Ayurveda.<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">12</a></sup></p>
+<p>CHAPTER ill. Now we shall discuss the chapter which deals with</p>
+<p><em>Scan pages 92–109 of the <a href="https://archive.org/details/in.ernet.dli.2015.63713">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p92-1">
+<p>The present work which originally formed the subject of a discourse by the holy sage Dhanvantari to his disciple Sushruta, has been compiled in its present form by the venerable Nagarjuna, and is accordingly designated as the Sushruta Samhita.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Any foreign matter, lodged in a human organism and proving painful to it, is called a Shalya.</p>
+<p>{ The name is derived from the Sanskrit term Shalak4, a probe or a rod, the use and application of the instrument being primarily included within the scope of this branch of the Ayurveda.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>The term Kéya literally signifies the vital heat or fire which runs through the entire system, and hence the Kéya-chikits4 deals with diseases which may gradually invade the root-principles of a living human organism.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Ulcers incidental to blows and sword-cats had to be dressed and attended to in the wars between the gods and the demons, long before the appearance of any physical or idiopathic maladies such as, fever, etc. and Surgery contributed all that was demanded of her towards the healing up of those ulcers. Hence this branch of the Avurveda is the oldest of all the allied branches of the healing art.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>Ie may be argued here, sin e "he former. of the five fundamental material “Sevthing in the universe is composed ur and sky (ether) }, it ig not conn ntest of earth, water, fire (heat), possessed of the twofotd attribute ee</p>
+<p>‘o assert that the universe is</p>
+<p>Agneya (cold or Watery), alone..</p>
+<p>Bar [Skt.] oe" hot or fiery) and Saumya</p>
+<p>; Ul Since fire (heat) or . -</p>
+<p>Ss in the universe in ioe . “ awvater (cold) predominates diy humows acting either singly or in concert catted Sharia. Excessive anger, eri ar; £3 ‘ ef, fear - en Sor, [Skt.] + iCall, ; yndency, en); misery, pride, greed, lust are . a “ nalice, etc. [Skt.] rse.r, [Skt.] other fundamental material princip Jaan [Skt.] classify all ay woas on sp ta GREen under the head af hot o1 cool, a Ot [Skt.] rape ; 2 tie wd factor bei [Skt.] Verent. Hence world [Skt.] i ree actor being nc, gtiste VT) is possessed of thf, . n ve twofold virtues of [Skt.] and cool. “A dis YO Cofined as something which afflicts the Purest&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>sease may be , ‘ sha self-consci ity F ve " fons personality » OF those things or incidents which combine i iw ms m ushaare usually interpreted to connote that meaning..&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>The Selfor the Jeevétmé of a person 1s above all human conceins and, as such, can never be affected by any disease,</p>
+<p>Cleansing (Samshodhanam) is of two hinds, vz. External and Internal. Eternal purification consists in employing such measures 15 surgical operations, cauterisation of the affected part or organ, external use of alkaline preparations and medicated plasters, the internal one including such measures as exhibition of purgatives and emetics, application of intestinal enemas (Asth4panam) and Dblood-letting. Diet comprises four different factors such as, food, drink, lambative, etc., which, for the purposes of the Ayurveda, are again grouped under three different heads, such as the pacifier of the deranged bodily humours (Dosha-prashamanam), therapeutical (Vyddhi-prashamanam) and health-giving (Svastha-Vrittikara). Achfra (conduct) appertains to thiee different factors, such as the body, the speech, and the mental acts. The abovesaid measures, duly employed, me potent enough to combat all sorts of bodily distempers, if the special exigencies of each case are carefully taken into consideration.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>The use of oi] expressed out of drugs and seeds, as well as of their ashes or alkaline preparations are likewise indicated. be treated medicinally like the rest of the physical maladies, while the remedy should consist in the enjoyment of&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>Oxide of Iron, sand, yellow sulphurate of arsenic (Orpiment), salt, Gairika (ferruginous earth), Ras4njdna (antimony) should be regarded as appertaining to the class of earthy substances.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>of the celestials) after death.</p>
+<p>Thus ends the first chapter of the Sutia-Sth4nam in’ the Sushruta Samhit4 which deals with the origin of the Ayurveda.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>The libations should be offered as [Skt.] Sv4hé {oebeisance)} to Brahmi, Sv&amp;h4 to Prajfpati (the lord of the created beings), Svah4 to Ashyins, Svéh4to India, Sv4hé to Dhanvantari, Sv4h4 to Bharadvéja, and Svh4 to Atreya,&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>Thus ends the second chapter of the Satasth4nam in the Sushiata Sambhité which treats ofthe formal initiation of a student into the Ayurveda.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="chapter-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHAPTER III">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHAPTER III
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
