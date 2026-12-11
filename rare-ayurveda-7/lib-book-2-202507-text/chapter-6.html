@@ -1,0 +1,1185 @@
+
+<!doctype html>
+<html lang="ml" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-book-2-202507-text/chapter-6.html">
+<link rel="prev" href="chapter-5.html">
+<link rel="next" href="chapter-7.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Chikilsakramakalpavalli (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ചികിത്സാക്രമകല്പവല്ലി
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+വിഷയം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ചികിസാക്രമംപ്രാല്പ്പ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ചികിത്സാക്രപ്പെല്പവല്പി
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. സപ്തുവിംശസ്ത ഖകം—-അശ്മന്ത്രധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-6.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ഏകോനത്രിംശസ്ത ബകം—മേഭോരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. അഥ ത്രിംശസ്തബകഃ / ഉദരാധികാരഃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. തിംശസ്തമ്പകം—ഉദരാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. എകതിംശസ്ത ബകം—ശോഥാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ദചാത്രിശസ്തബകം—വൃദ്ധ്വധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ത്രയത്രിംശസ്ത ബകം—ഗളഗണ്ഡാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. .ചതുസ്ത്രിംശസ്തബകം–-അര്ബു ഭാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. പഞ്ചത്രിംശസ്ത ബകം—ഗ്ലീപദാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ഷട് ത്രിംശസ്ത ബകം––വിദ്രവ്വധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. സപൂത്രിംശസ്ത ബകം–പ്രണാധങ്കാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. സപ്പയിംശസ്ത്ര ബകം–-വിംനാനികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. അഷ്ടത്രിംശസ്ത ബകം—ംഗ്രദ്ദാധികുംരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. ഏകോനചത്വാരിംസ്റ്റബ്കം — ഉപദംശാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ചതപാരിംശസ്തബകം—തപഗ് ദോഷാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. പയ്പാര്വംരസ് ബകം – - യിസ് ദോഷാധിക്കാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. ഏകചത്വാരിംശസ്ത ബകം– പിസമപ്പാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ത്രിചത്വാരിംശസ്ത ബക്പം–-ക്പിര്രദേഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ചന്തത്ത്രപാരിംശസ്തമാകം–- മുഖരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. പഞ്ച പത്പാർശാസ്ക ബകം–-കണ്ണരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ഷട് ചത്വാരിംശസ്തബകം–നാസാരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. സപ്പചത്വാറിംശസ്തബകം—നേത്രഹോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. ങ്ങളു ചത്വാരിംശന്നുംജകം —ശ്വദാശോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. എകോനപഞ്ചാശസ്ത ബകം—സ്ത്രീരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. പഞ്ചാശത്തമസ്തബകം –– യോനിവ്വാപദധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. ഏകപഞ്ഞാശസ്ത ബകം—-വൊവഭർാഗായികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ഏകപഞ്ചാശസ്ത ബകം—- ബാഖരോഗാധികാറ്റം
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം</p>
+<p>ചിതിസാക്രമംല്ലവല്ലി</p>
+<p>കഫം പിത്തം, വായ, ഇവ ദോഷങ്ങളം ശൂക്രം, അംബം, ആയുർവേദശാസ്ത്രഗുരുമും രണ്ടമ്മമാരുടെ മദ്ധ്വത്തിൽ സ്ഥി തന്നം പല ശാസ്ത്രകലകളിൽ നിപുണന്ദം സ്ഥാത്ഥവേദപുതനം മാജ്ജ്, വസാ, ചോരവെള്ളം, മാംസം രസം, ഔജസ്സ് ഇവ ദൂഷ്യ ആയ അച്ഛനെ വന്ദിച്ചു് അദ്ദേഹത്തിൻെറ പുതനായ കാശിനാള് ങങളം ആകന്നും മുൻപറഞ്ഞ ദോഷങ്ങഠം ശുക്ലാലികളായ ദുഷ്യ ഥൻ വൈദ്യന്മാരുടെ സന്തോഷത്തിനായി പ്രമോറരോഗത്തി അളെ ദുഷിപ്പിച്ചിട്ടാണു് എല്ലാ പ്രമേഹങ്ങളേയും ൻെറ നിദാനം ലക്ഷണം ചികിത്സ മുതലായവയെ പറയാൻ ലേറ്റ്നത്.</p>
+<p>പ്രമേഹങ്ങളുടെ സാദ്ധ്വാസാഭ്ധ്വവിഭാഗങ്ങൾ. പിക്കുന്നു.</p>
+<p>ദോഷോ യദാ വസ്തിഗമൂത്രസംസ്ഥഃ</p>
+<p>പ്രമേഹനിദാനം.</p>
+<p>സംദൂഷ്വ മൂത്രം കുരുതേ പ്രമേഹാൻ ഭിപാ നിശ്രാസ്വാ യാ ദധിനിഖിലദുശ്ധാനി ഭജരോ</p>
+<p>തേഷചാശു സാദ്ധ്വാ ദശ യേ കഫോത്ഥാ ജലം വാ ഗ്രാമീണം പലമപി തഥാനൂപമസകൃൽ</p>
+<p>പിത്തോദ്ഭവാ യേ ചലൂ കൃഛര്റകരഃ ഷറാ. നവാന്നം പാനീരം ഗുഡസഹിതമന്വച്ച കഫക്ടൽ</p>
+<p>തഥാസ്പസാദ്ധ്വാശ്ചത്രരോപി വാത- പ്രമോറസ്തസ്പാശു പ്രവേതി ച വാ വിംശതിവിധം.</p>
+<p>പ്രഭൂതമേഹാ ഭിഷജോ പദന്തി പകലുറക്കം, വളരെനേരം ഒരിടത്തിരിക്കുക; തൈത്, പാൽ</p>
+<p>സമക്രിയതചം വിഷമക്രിയതപം ഇവ അധികം ഉപയോഗിക്കുക, ഗ്രാമത്തിലുള്ള വെള്ളം അധികം</p>
+<p>മഹാത്ത്വയതും ഹി യതോടത്ര നിത്വം. കുടിക്കും; ആനുപദേശത്തിലുള്ള ജന്തുക്കളുടെ മാംസം ഉപയോഗി</p>
+<p>വാതാദിദോഷങ്ങൾ വസ്തിയിൽ ഗരിച്ചു മുത്രത്തിൽ സ്ഥിത ക്കും, പൂതിയ നെല്ലിൻെറ ചോറുണ്ണുകും; ശക്തരകലക്കിക്കുടിക്കുകും;</p>
+<p>മായിട്ടു മൃത്രത്തേ ദുഷിപ്പിച്ചു. പ്രമേഹരോഗങ്ങളെ ഉണ്ടാക്കന്നു. ഇവയും മററു. കുഹുകൃത്തുകളായ വസ്തുക്കളും പ്രമേഹരോഗത്തി</p>
+<p>അവയിൽ കഫോത്ഭവങ്ങളായ പത്തു പ്രമേഹങ്ങുറം സാദ്ധ്വങ്ങളം ൻെറ കാരണങ്ങളാണും. ഈ പ്രമേഹംതന്നെ ഇരുപതുവിധത്തിൽ</p>
+<p>പിത്തോത്ഭവങ്ങളായ ആറുപ്രമേററങ്ങറം കൃചര് റസാഭഗ്ഗങ്ങളും വാ ഉണ്ടാകും.</p>
+<p>തോത്ഭവങ്ങളായ പെമ്രേഹനങ്ങറം അസാഭഗ്വങ്ങളം ആകന്നം. ക</p>
+<p>പ്രമേറ്റത്തിൻെറ സംപ്രാപ്ലി.</p>
+<p>ഷപ്രമേഹത്തിൻെറ ചികിത്സകഠാക്കു വൈഷമ്യമില്ല. പിത്തപ്ര തടാ മേദോ മാംസം തന്മജമ്മപിലം ഭക്ഷദമപി ച</p>
+<p>മോറത്തിന്റെ ചികിത്സകഠംക്ക വൈവാശ്വമുണ്ട്. വാതോത്തവ കഫോ വസ്തിപ്രാച്ചോ സകലമപി സംഭൂഷ്വ കുതതേ</p>
+<p>ങ്ങളായ പ്രമേഹങ്ങറം എല്ലാധാതുക്കളേയും അതിക്രമിച്ചുണ്ടാക ഉദീണ്ണൈസ്താനണ്ടൈലെ ച ബറ്റാപിത്തം ച സക്ഷാൻ</p>
+<p>ന്നേവയാകയാൽ അതു ചികിത്സിച്ചാൽ ഭേദമാകുന്നതല്ല. പ്രമേഹാൻ വാക്ടപ്പു നിചിലതനുധാതുംശ്വ പവനഃ.</p>
+<p>ശേചതം പീതം രക്തകം വാ ഹരിദ്ചാ</p>
+<p>കഫം ശരീരത്തില 🔄 മേദസ്സിനേയും മാംസത്തേയും ക്ലേദ ത്തേയും എല്ലാം ഭബിപ്പ ച്ചിട്ട് വസ്തിയിൽ പ്രാപിച്ച് പ്രമേഹ</p>
+<p>കൃണ്ണം പഞ്ചമം പഞ്ചഭ്രതാൽ ത്തേ ഉണ്ടാക്കുന്നു. ഉണ്ണന്യത്തളെക്കൊണ്ട് കോചിച്ചിരിക്കുന്നു.</p>
+<p>ജാതേ ദേവേ ദോഷസംഘോപി തദ്വൽ പിത്തവും മേദസ്സ മുതലായവയെ ദുഷിപ്പിച്ച് വസ്തിയിൽ പ്രാപി</p>
+<p>രേവതം ഫീതം കർബുരാളാശ്വ വണ്ണാം. ച്ച് പ്രമേഹത്ത് ഉണ്ടാക്കുന്ന. ദോഷങ്ങാം ക്ഷയിക്ഷമ്പോറം സ</p>
+<p>നാനാവണ്ണാ വണ്ണയോഗാൽ ഭ്രപന്തി കല ധാത്രക്കളെയും അകപ്പിക്കയും ഭൂഷിപ്പിക്കയും ചെയ്യിട്ട് വ</p>
+<p>തസ്മാന്മേഹാ വിംശതിർന്നാമത്രപെഃ. സ്റ്റിയേ ആശ്രയിച്ച് വായു പ്രമേഹങ്ങളെ ഉണ്ടാക്കുന്നു.</p>
+<p>പഞ്ചഭ്രതം നിമിത്തം ഉണ്ടായ ദേഹന്തിൽ, ദോഷങ്ങറ്റാക്കം</p>
+<p>പോളുപ്പം മഞ്ഞയും ആയ നിറങ്ങുറം ഉണ്ടാകും. അതു നിമിത്തം മൂ</p>
+<p>പ്രമേഹങ്ങളുടെ ദോഷദ്ദുഷ്ട്വസംഗ്രഹം.</p>
+<p>തുവും വെളുത്തും മഞ്ഞച്ഛം രക്തനിറത്തിലും പച്ചനിറത്തിലും കറു</p>
+<p>ശുക്രാംബൂമജ്ജാ സവസാ ലസീകാ</p>
+<p>ത്തു നിറത്തിലൂം സ്രവിക്കും. ഇങ്ങനെ പല നിറത്തിൽ മൃത്രങ്ങറം</p>
+<p>മാംസം രസൌജാംസി തഥാ പ്രഭൂഷ്യ</p>
+<p>ഗ്യേഷ്ടാ ച പിത്തം തു തഥാ ച വായും</p>
+<p>സ്പ്രിക്കനിമിത്തംഇരുപതു വിധത്തിൽപ്രമേഹങ്ങാം ഉണ്ടാകുന്നു.</p>
+<p>കുയ്യ്വ: പ്രമേഹാനബിലാൻ യഥാസചം.</p>
+<p>അംബാവിംശസ്ത ബകം--- പ്രമേഹാധികാരം</p>
+<p>പ്പിത്പംസാക്രമംജിവല്ലി</p>
+<p>തെവര ഇവയും കയ്പരസത്തിലുള്ള ശാകങ്ങറാം, ജാംഗലങ്ങളായ പ</p>
+<p>പൂവ്രൂപം.</p>
+<p>ക്ഷികളുടെയും മഗങ്ങളുടേയും മാംസങ്ങറം ഇവയും മേററരോഗി</p>
+<p>ദന്താടികാ യത്ര മലേന യൂക്കാ</p>
+<p>ക്ക് പത്ഥ്വങ്ങളാണം. പാൽ, നെയ്യ്, വെണ്ണ, തൈത, മദ്വം,</p>
+<p>ഭാഹോ ഭവേൽ പാണിപദോസ്ത തദചൽ</p>
+<p>പ്പൂളിയുള്ള സാധനങ്ങറം, ശക്തം, ആനുപമാംസങ്ങറം കരിനു'</p>
+<p>ചേൽ സ്നിഗ് ലതാ യത്ര തനൌ്സതർഷ:</p>
+<p>പിട്ട മുതലായവ, മോരു ഇവ മേഹരോഗിക്യ അപത്വുങ്ങളാണു്.</p>
+<p>ശചാസം പ്രമേഹസ്വ ച പൂവ്തുപം.</p>
+<p>പ്രമോറ ചികിത്സ. പല്ല്, കണ്ണ്, ചെവി മുതലായ സ്ഥലങ്ങളിൽ അഴക്ഷപററ</p>
+<p>അമ്വത ഇടിച്ചുപിഴിഞ്ഞ നീരെടുത്ത ഭരനംകുട്ടി സേവി ക; കൈകാറുകളിൽ ഹുട്ടണ്ടാക്കു; ദേവാത്തിന സ്നിഗ്ദ്ധത ഉണ്ടാ</p>
+<p>ഭരപ്പകാരം തന്നെ ശൂദ്ധിചെയ്ത കൊടുവേലിക്കിഴങ്ങിൻെറ യിരിക്കുക; തണ്ണീർദാഹാം ശചാസം ഇവ പ്രമേഹത്തിന്റെ പൂപ്</p>
+<p>ക്കുക</p>
+<p>പോടി നെല്ലിക്ക, കല്ക്കം, ശുദ്ധിചെയ്ത ഉതക്കിൻപൊടി ഇവ ത്രപങ്ങളാണം”.</p>
+<p>ഓരോന്നും, തേനിൽ സേവിക്കുക. ഇങ്ങനെ അഞ്ചു യോഗങ്ങൾം,</p>
+<p>പ്രമേഹലക്ഷണം.</p>
+<p>‘ഇപിടെ കാണിക്കപ്പെട്ടം വീമ്മസ്രാവഃ ശോഷകാർശ്വേടങ്കുകേഷു</p>
+<p>ചന്ദപ്പഭാവടി.. മുതേ തദ്വദ്വാ പ്രഭ്രതാവിലത്വം</p>
+<p>ചന്ദപ്രഭോഗ്രാഖനഭൂമിനിംബ- നോ പാ സ്ഥാസ്ഥ്വം സപ്ഗാതേഷ്യ യത്ര</p>
+<p>ദാപ്പീപിഷാഭാരുനിശാഗ്നിച്ചണ്ണാഃ തത്സമ്പ്രോക്തം മേഹരോഗസ്വ രൂപം.</p>
+<p>തിപ്പത്തപഗേഖാതിഫലാവിസംഗം ശുക്ലം സ്രവിക്കം, ശരീരം ചടയ്കുക, മുത്രം അധികമായും ക</p>
+<p>ദ റിപാദികൃണ്ണാവസുസ ന്റെപ്പാണ് കം. ലഞ്ഞിയും പോപപം, ശതീരങ്ങളിൽ എറ്റ്രാഭാഗത്തും സംസ്ഥമ</p>
+<p>ദചിക്ഷാരകതിലവണത്രികട്ടനി ടങ്ക- ഇല്ലാതാകുക ഇവ പ്രമേഹരോഗത്തിൻെറ ലക്ഷണമാണു്.</p>
+<p>മാത്രാണി സവാണി പൃഥക് പ്വഥക് സ്റ്റഃ</p>
+<p>പ്രമേഹത്തിൽ പച്ചുമായിട്ടുള്ളവ.</p>
+<p>കഷ്ടപയം ഫാപി ഉതം ച ലോഹം ശ്വാമാഡമീകോശവകാം കലത്ഥാ</p>
+<p>ത്വക്ക്ഷീരികായാശ്ച പലേന വൈദ്വം. ഗോധ്യമകോദ്രാലചണാം പുരാണാം</p>
+<p>പലദചയം ചാപി ശിലാജതുനാം സവ്വാന്നമുല്ഗാ വരധാന്വഷഷ്പ്വഃ</p>
+<p>കഷാഷകം ഗുല് ഗുലുമത്ര വൈളും പ്രമേഹിനാം പത്ത്യമലം പ്രദിഷ്യം.</p>
+<p>കണാംഘിനീരൈശ്ച സിതാപല്ലന തിക്കാനി ശാകാനി ച ജാംഗലാ യേ</p>
+<p>ടക്കോന്മിതൈശ്ചാപി വടീം വിധായ. പത്തിണോ യേ ച ഉഗാസ്ലംഗൈവ</p>
+<p>ചന്ദപ്രൈഷോഖിലമേഹറാന്ദ്രി പത്യാശ്ച മേഹേ പരിവർജ്ജനീയാ</p>
+<p>രോഗാനശേഷാനശിത്വ നിഹന്തി ദുഗ് ലാജ്വമസ്ഥാ ദധിമദ്വകാമ്ലാഃ.</p>
+<p>പാതപ്രഭ്രതാനഖിലാംസ്ല ഫൈവ ഗ്രഡാന്തപമാംദസക്ഷപിഷ്ടാന്നതക്രാ</p>
+<p>വീയ്യസ്വ ദോഷാൻ രുധിരപ്പഭ്രതാൻ. ന ചൈവാത്ര യോഗ്വാ പിശേഷേണ മേഹേ</p>
+<p>മേഹാംശ്വ വിംശതിവിധാനപി ചാഷ്ടകൃഷ്ട്രാൻ ഗ്രഡ്യ ച്വാ സെശ്ചാത്ര സവത്ര പേയം</p>
+<p>പേടാശ്മരീം ത്രിദശമുത്രഗദാംശ്ച തദപൽ പ്രമേഹാപഹം സേവിതം മാക്ഷികേണ.</p>
+<p>ഹവാ</p>
+<p>സ്ത്രീണാം രജോശ്രിതസമസ്കരോദിരോഗാൻ തഥാഗ്ന്വാ രജോ പാ ശിവായാസ്തംഥൈവ</p>
+<p>ഹന്വാദചടീ സകലവൈളനാം വദന്തി. ശിലാജത്വലം ലോററജം പഞ്ചയോഗാ:.</p>
+<p>പാണ്ഡുംച കാസരുധിരപ്രഭവാൻ വികാരാൻ ചാമ, തുവാ, വരക, മുതിര, കോതമ്പു, വരി, ചണം പയറ്റ്</p>
+<p>ശ്വാസാംസ്തഥാ പ്ലഷണവ്യദ്ധിവോൻ വികാരാൻ എല്ലാത്താത്തിലുള്ള പഴകിയ ധാന്യങ്ങളുടെ അരി, ചെറുപയറുള്</p>
+<p>അഷ്ടാവിംശസ്ത ബകം— പ്രമേഹാധികാരം</p>
+<p>പ്രബദ്ധാനപി വിംശതിപ്പമേഷം 3-</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി</p>
+<p>സിയത്ത ഹന്തി യവേന നിത്വമേവം</p>
+<p>അപി മൂലകമുദ്ഗ യോശ്ച യൂഷം ഫലിക്കം കാമിലകാഗ്നിമാന്ദേ ഹ്വുരോചകം വാതജരോഗസംാലാൻ.</p>
+<p>മഥിതേനാപി സമം ച പത്യുമത്ര</p>
+<p>രസ ഏഷ ധരാതലപ്രസിലോ പിത്തോദ് പോൻ വാ കഫജാൻ നിഹന്തി</p>
+<p>പരവങ് ഗേശചരനാമ സന്ദ്രരീയം.</p>
+<p>സംരാദ്ധ്യ ശംഭം ശശിനാ പ്രലബ്ധാ</p>
+<p>ശുദ്ധിചെയ്ത രസഭസ്മവും വംഗഭസ്മവും സമമായി എടുത്ത് പ</p>
+<p>തഹൈവ് ദക്ഷ പ്രതിശാപിതോട്ടപി</p>
+<p>തനിൽ കഴച്ച് സേവിക്ക്; എത്ര ശക്തിയുള്ള ഇരുപതുവിധം</p>
+<p>ചന്ദ്രഃ ക്ഷയാൽ പൂണ്ണകലോ ബഭ്രവ.</p>
+<p>പ്പമേഹങ്ങളും വേഗത്തിൽ ശമിക്കും. ഈ രസം സേവിക്കുമ്പോറാ കാർകോകിലരി വയമ്പ മുത്തങ്ങാക്കിഴങ്ങം പുത്തരിച്ചുണ്ടവേള് രു മരമഞ്ഞാറം അതിവിടയം ദേവതാരം മഞ്ഞാറം കൊടുവേലിക്കി</p>
+<p>യവത്തിൻെറ് ചോറാണ് ഉണ്ണണ്ടത്.</p>
+<p>പ്രചറുപയററിൻെറയും രസ്വും, പാടനീക്കി വെള്ളംചേക്കാതെ ഴങ്ങു തിപ്പലി തികോല്പക്കൊന്ന ഇലവങ്കം ഏലത്തരി ത്രിഫല വി</p>
+<p>കലക്കിപ്പ)ടുത്ത മോരും പത്ഥ്വമാണു്; ഈ രസത്തിനു് വംഗേശചര ഴാലരി അത്തിത്തിപ്പലി പച്ചില സ്വണ്ണമാക്കീരക്കല്ല്</p>
+<p>രസം എന്നാണു് പേർ. ഇതു വളരെ പ്രസിദ്ധമായ ഒരു രസ ത്വർച്ചിലക്കാരം ഇന്ത്രുപ്പ് വിളയുറ്പ് കടലുറ്റ്പ് ചുക്കു മുളക തിള് പ്പലി ഇവ പ്രത്യേകം മുക്കാൽ കഴഞ്ഞുവീതം, ഇലിചെയ്ത ഇതി ഡിൻഭസും കഴഞ്ഞു്ന്റ. കുവാറ്റെ പലംല്ം. കലുദം പലം വം</p>
+<p>മാണര്.</p>
+<p>കമ്പാനത്തോഗങ്ങുറം. ശുദ്ധിചെയ്യ ഗല്ഗദുകഴഞ്ചു് റരം. 'പഞ്ചസ്റര പലം ക</p>
+<p>ത്രിഫലാരജനീവിശാലികാ- എല്ലാംകൂടി പൊടിച്ചു യോജിപ്പിച്ചു് കാട്ടുതിപ്പലിക്കഷായത്തിൽ</p>
+<p>ഫനജക്വാഥമലം നിശാംശകഃ അപ്പേ മുക്കാൽകഴഞ്ഞ് പ്രമാണത്തിൽ ഗുളികയുങ്ങട്ടി ഉണക്കി യു ക്തമായ അനുപാനത്തിൽ സേവിക്കുക; (യോഗരത്നാകരത്തിൽ</p>
+<p>കറിനാണിലക്കോസംഭവേ</p>
+<p>0.01</p>
+<p>പരിപീതഃ ശമയേച്ച താംസ്കുടാ. സ്ലൂസ്ലി ഉറ്റെത്തം തല്പുളം നിന്നത് മന്ത്രം ചെയിയോ യോ</p>
+<p>രൂറിഫല മഞ്ഞാറം കാട്ടുവെള്ള രിവേത മുത്തങ്ങാക്കിഴങ്ങു ഇവ നിലോ സേവിക്കയും; കോത്, തൈരിൻവെള്ളം, പുശുവിൻനെ</p>
+<p>കഷായംവച്ചു് മഞ്ഞപ്പൊടിയും തേനും മേന്ഥൊടിചേഷ്ത്ര സേവി യ്യൂ്, തേൻ ഇവ ഏതെങ്കിലും മാത്രയനസരിച്ചു് അനുപാനമായി ないという സേവിക്കയുംവേണം എന്നുംകാണുന്നു )സകല മേഗ്ഗങ്ങളുംശമിക്കം.</p>
+<p>ക്കും സകല് മോറാങ്ങളും ശമിക്കും. ഇതുകടാതെ വാതരോഗങ്ങൾം, ശുക്രദാഷം, രക്തോദ് ഭവങ്ങളാ</p>
+<p>വേറൊരു യോഗം. യ രോഗങ്ങൾം, ഇരുപതുവിധത്തിലുള്ള പ്രമേഹങ്ങൾം, എട്ടുവിധ</p>
+<p>ത്രികടുകത്രിഹ്ഥലാസഹിതം സമം മുള്ള മൂത്രകുന്നും നാലുവിധത്തിലുള്ള അശ്മരി, പതിമ്മൂന്നു</p>
+<p>പുരമലം ലല്ല ഗോക്ഷുരസംശ്രത്തെ വിധമുള്ള മുതരോഗങ്ങരം, സ്ത്രീകാക്കു രജസ്സ് സ്ംബന്ധിച്ചുണ്ടാ</p>
+<p>അ:ഥ ജലൈരശിതോ ഗുഡിഷിപ്പതം കന്ന സകല് രോഗങ്ങൾ, യോനിരോഗങ്ങൾ, പാണ്ഡ്, ചുമ,</p>
+<p>സകലമേഹാറമന്തു യഥാബലം. രക്കവികാരങ്ങറാം, ശ്വാസങ്ങറാം, അണ്ഡവുദ്ധി, ഫവീമകം, കാമ</p>
+<p>ചൂക്കു മുളക തിപ്പലി തിഫല ഇവ സമം എല്ലാംകൂടിയിട ല, അഗ്നിമാന്ദ്വം, അരോചകം, വാതപിത്തകഫോഅവങ്ങളായ</p>
+<p>ത്തോളവും ഗുല് ഗുല്ല ഇവ പൊടിച്ച് ഞെരിഞ്ഞിൽ് കഷായംവ സകല രോഗങ്ങറം, ഇവയും ശമിക്കും. ഈ വടി ശംഭിപ്രസാദ്</p>
+<p>ച്ചു് അതിൽ അരച്ചു ഗുളികയാക്കി ഉണക്കി ഖെലഗനുസരിച്ചു് സേ ത്താൽ ചന്ദനം ലഭിച്ചിട്ടുള്ളതാകുന്നു. ഈ വടിയുടെ പ്രഭാവ ത്താൽ ചന്ദ്രൻ ദക്ഷശാപംനിമിത്തം ഉണ്ടായ ക്ഷയം നശിച്ചു</p>
+<p>പിക്കു; സകല മേഹങ്ങളും ശമിക്കും. പൂണ്ണകലനാമി തീരുകയും ചെയ്തിട്ടുംട്ട്.</p>
+<p>ത്രികടുകാദിപൂരഃ ഖലു സേവിതോ</p>
+<p>ഹ്വാപരിഹാര നേലം ച യഥാത ചി</p>
+<p>വംഗേശപരരസം.</p>
+<p>രസഭസ്തസമം ച വാദ്ദ്യസ്ത</p>
+<p>മധുനാ ലോറവിധാനതോടപി ലീഢം</p>
+<p>ജന്നോവിംശസ്തബകം—പ്രമേഹാധികാരം</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി</p>
+<p>ഇഞ്ജിനീരിൽ കല്യൂണ്ടംചേത്ത സേവിക്കു; രക്തപിത്തം, പ്ര</p>
+<p>മേഹത്താൽ ഉണ്ടാകുന്ന കുരുക്കാറം, ഇവ ശംപിക്കം. ഭജ്ധഭോജഗഭോഹത്ജാനിലം</p>
+<p>0.00 പിജയതേട്ടചിലവാതഗദാനപി.</p>
+<p>കാമിനീമദവിഗുനനരസം. പവനശോണിതമൂത്രഗദാനലം</p>
+<p>ശിപാശിപസ്സചണ്ണവിശൂലേബീജാ- പ്രദരവ്വന്ദമഥോ ഭഗലിംഗജാൻ</p>
+<p>ന്വാദായ തല്വാനി ശിവാശിവാല്രാം അഖിലസംയമപത്ഥ്വവിവജ്ജിതോ</p>
+<p>വിമദ്ദ്യ ചാഷ്ടാപദബ്ദ്ദരൈലെ- വിരന്ദരേ ച തന്നെ മകരലപ്പും.</p>
+<p>02-0-</p>
+<p>രസോ ഭവേദചാരവഗ്ലവിലാസഃ. മുൻപറഞ്ഞ ത്രികടുകാദിഗുളിക തമ്പി അനുസരിച്ചു. സേവിള്</p>
+<p>സസിയോ2പ്വശ്വയഃ ചലു വല്ലയുഗോ ച്ചാൽ പ്രമേഹരോഗങ്ങളെ ശമിപ്പികുന്നതുകൂടാതെ അഇ് വാത്</p>
+<p>ററരതേട്ടപിലമേററഗണം ബറ്ററ്റധാ രോഗം, വാതരക്തം, മൂത്രാംവാതം, പ്രടരം, യോനിയിലും ലിംഗി</p>
+<p>ശതധാ സുരതം പ്രബലാസു സമം ത്തിലും ഉണ്ടാകുന്ന രോഗങ്ങറാം, ഇവയേയും ശമിപ്പിക്കും. ശരീരം</p>
+<p>Omega_{-}Omega_{-} കാമസട്ടശമായിത്തീരും. ഇതു സേവിക്കുന്നതിനു് വിശേഷിച്ചു</p>
+<p>കുരുതേട്ടവിരതം ച നരേണ യഥാം</p>
+<p>ശുദ്ധിചെയ്ത ഗന്ധകം രസം ഇവ സമം, ഇവ രണ്ടും കൂടി പത്തുമൊന്നും അവശ്വമില്ല.</p>
+<p>യിടത്തോളവം ശുലിചെയ്ത ഉമ്മത്തിൻകത എല്ലാംകൂടി പൊടി</p>
+<p>ച്ച് ഉമ്മത്തിൻകതവിൻെറ്റ് എണ്ണയിൽ അരച്ച് ഗുളികയാക്കി പി</p>
+<p>രസം.</p>
+<p>ചാലരിപ്രമാണം പഞ്ചസാരചേത്ത് സേവിക്ക്, എല്ലാ പ്രമേദാ പലേപ സമാദായ വിശുദ്ധസുത-</p>
+<p>ങ്ങളം ശമിക്കും. വളരെ സ്ത്രീകളുമായി രമിക്കുന്നതിന്നുള്ള സാമ കഷം ച രക്തസ്വ ഘടോദ് ഭവസ്വ</p>
+<p>്ത്വിവും ഉണ്ടാകം. ഈ രസത്തിനു് വാരവധുവിലാസം പ്വന്ന പ്രസൂനനീരേണ് ച സപ്തവാരാൻ</p>
+<p>2.05 വാശാരസേനാപി ചതാവദേവ.</p>
+<p>പേർ.</p>
+<p>വംഗേശ്വാരസം. ട്ടവാരസേനാപി ച തള്വദേവ പാരാൻ വിമദ്ദ്വാപ്വഥ ടങ്കണം ച</p>
+<p>സേപംഗഖഹേതിഭിസ്റ്റുമം തു</p>
+<p>ഒചിനിഷ്ണമാത്രം ഖദിരസ്വ സാരം</p>
+<p>ജത് ചാശ്മപ്പഭവം മധുപയുക്കം</p>
+<p>കഷപ്രമാണഞ്ച ശിവോ ചന്ദ്രം.</p>
+<p>സിതയാഖിലമേററനാശനായ</p>
+<p>ഖല്ല മാഷദചയസമ്മിതം നിഷേവേൽ.</p>
+<p>m omega</p>
+<p>തുപ്പും പുനശ്ചന്ദനവാരിണാപി</p>
+<p>സമദ്ദി കുയ്യാച്ചു ഹരേണ തുല്വാം</p>
+<p>ശുദ്ധിചെയ്ത സെം വംഗം അഭ്രം ഇവ സമം എല്ലാംകൂടിയി</p>
+<p>ടത്തോളവും കന്മദം ഇവ പൊടിച്ചു നോജിപ്പിച്ചു തേനം പഞ്ച</p>
+<p>ഛായാവിശൂഷ്ണാം ച വടീം പ്രഭജ്വ</p>
+<p>സാരയും ചേത്ത് രണ്ട് ഉഴന്നിൻപ്പമാണംവിതം സേവിക്കും;</p>
+<p>മേഹാൻ ജയേദാർദ്രകനീരഖണ്ഡെം.</p>
+<p>എല്ലാമേഹങ്ങളം ശമിക്കം.</p>
+<p>സരക്കപിത്തം പിടകാംശ്വ ഹന്വാൽ</p>
+<p>പ്രമേഹമാൻ പാതരലം മനുഷ്യം.</p>
+<p>ജലമേറ്റലക്ഷണവും ചികിത്സയം. കൂലിചെയ്ത മസം മൂന്നുകഴഞ്ചു” എടുത്ത് അമ്മിക്കല്ലിൽ</p>
+<p>അമ്മം സിതം ശീതളമാബുവച്ച ച്ച് ചുവന്ന അക്ത്തിയുടെ പുവിൻെറനീരിലും, ആടലോടകത്തിൽ</p>
+<p>നിർഗന്ധകം പിച്ചുിലമാവിദം ചേൽ കഷായത്തിലും കറുകയുടെ നീരിലും പ്രത്യേകം എഴ്ളിവസംവ</p>
+<p>മേഹത്വലം കട് ഫലലോള്യപത്വാ- തം അരച്ഛ് ചൊൻകാരം കൾ കഴഞ്ഞു്, കരിങ്ങാലിക്കാതൽ നം</p>
+<p>ക്വാഥം പിബേദൈച ജലമേററവാൻ യഃ. ഴഞ്ഞു", "രസത്തിനു സമം കർപ്പുരം, എല്ലാം പൊടിച്ചുചേത്ത്</p>
+<p>ന്തിക്കലമായും വെളുത്തും തണപ്പോടുകടിയും വെള്ളംപോ ചന്ദനച്ചാറിൽ അാച്ച് ഉരുട്ടി ഗളികയാക്കി നിഴലിലുണക്ക്</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി</p>
+<p>അഷ്പാവിംശസ്തബകം--പ്രമേഹാധികാരം മെയും മണമില്ലാതെയും വഴവുമുപാട്ടപ്പടിയും - കറേശ്ശമ്പങ്ങിയും</p>
+<p>പേറൊരുയോഗം, മൂത്രംപോകന്നത് ജഖമേഹമാണ്.</p>
+<p>ശാരമസംശ്വതനീരം കഷ്ഗഡേന</p>
+<p>സാന്ദ്രം കന്തതി മേഹം പീതമനേന.</p>
+<p>തച്ചികിത്സാ.</p>
+<p>നൂർ കമ്പിരംവേത് പാച്ചോററിഞ്ഞാലി കട്ടക്ക ഇവ കഷായം</p>
+<p>ചെറുപയറ്റ് കഷായംവച്ച മന്തകഴഞ്ഞു ശക്രമയം ചേച്ച് വച്ച് സേവിക്കെ; മവരമാറം ശമിക്കം.</p>
+<p>സവിക്ക; സാന്ദ്രമേഹം ശമിക്കം.</p>
+<p>സുരാമേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>കഷായം.</p>
+<p>യടി പാരിജാതജടാശ്യതം</p>
+<p>ഉപര്വന്തരമോഘനം സൂരാമേഹ അലം തഥാ</p>
+<p>ധവചന്ദനാജ്ജനസാഖജം</p>
+<p>സമം പാത്ഥതതത്വക് ച സമോദീ പുജലം തഥാ</p>
+<p>ജഖമോറിനാ പരിസേവിതം</p>
+<p>സക്ഷംപ്പവിശാലയാ ശുതം ക്ഷൌദ്രയുതം നരഃ</p>
+<p>ജലക്ഷഹനാശകരം ത്വലം.</p>
+<p>നഹംസര</p>
+<p>ശ്രതം തഥാ നിംബജലം ഗ്രഡൌത്യയുതം പിബേൽ. 🛛 രം മുരുക്കിൻവേര് അമ ചന്ദനം നീർമരുതിൻതൊലി</p>
+<p>പാല</p>
+<p>മുകളിൽ തെളിഞ്ഞും അടിയിൽ ഊറലോട്ടക്കടിയും ഇരിഷ</p>
+<p>ഇവ കഷായംവെച്ച് സേവിക്കു; നിൻതൊലി</p>
+<p>ജലമേഹം</p>
+<p>ന്നതു സുരാമേഹമാണു്. ശമിക്കും.</p>
+<p>തച്ചികിത്സ.</p>
+<p>ഇക്ഷ മേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>നീർമത്തിൻതൊലി, ഇരുവേലി ശുഭധിചെയ്യ കങ്കുട്ടം കാട്ട</p>
+<p>രങീക്ഷു തല്പം മധുരം രസേന</p>
+<p>വെള്ളരിവേരു ഇവ കഷായംവച്ച് അറിയാൽ തേൻ മേമ്പൊടി</p>
+<p>തസ്വൈവ മേറ്റത്വപി ചേക്ഷമേഹീ</p>
+<p>ചേത്തു സേവിക്കയോ; വേപ്പിൻതൊലി കഷായംവച്ച്, ശക്ത</p>
+<p>യവാംബവീരാസവിഡംഗപാറാ-</p>
+<p>മേമ്പൊടിചേത്ത് സേവിക്കുതോ ചെയ്യാൽ സുരാമേററം 🕫</p>
+<p>കുവാനം ഗ്രഡേനാപി പിബേജ്ജയായാഃ.</p>
+<p>മിക്കം. കരിമ്പിൻനീരുപോലെ മഗുരരസത്തിൽ മുത്രിക്കുന്നത് ഇക്ഷ്</p>
+<p>പിഷ്മേഹലക്ഷണവും ചിരിത്സയും. മേഹമാണ്.</p>
+<p>സംഎപ്പരോമാ ഖല്യ പിഷമേദാറ</p>
+<p>തച്ചികിത്സ.</p>
+<p>മേഹത്വലം പിഷസമം സിതം ച കൊടിത്തുവവേരു കോവക്കിഴങ്ങു വിഴാലരി പാടക്കിഴങ്ങ്</p>
+<p>ദാപീവിഡംഗൈർധവഖാദിരത്വക് കട്ടക്കാ ഇവ കഷായംവച്ച് ശക്രം മേറ്റമ്പാടിചേത്ത സേവി</p>
+<p>ശ്രതം പിബേന്മാക്ഷികസംപ്രയ്യക്തം. ക്കുക; ഇക്ഷുമേററം ശമിക്കം.</p>
+<p>അരി അരച്ചകലക്കിയതുപോലെ കൊഴുത്തും വെളത്തനിറ</p>
+<p>സാന്ദ്രമേഹം ലക്ഷണവും ചികിത്സയും.</p>
+<p>ത്തിലും രോമാഞ്ചത്തോടുകൂടി മുതിക്കുന്നത്ര് പിഷ്യമേഹമാണ്.</p>
+<p>സാന്ദ്രം ഭവേൽ പുഉപ്പിതം ച സാന്ദ-</p>
+<p>തച്ചികിത്സ.</p>
+<p>മേഹേ ന്ല സമ്മുത്രിതമാശു തത</p>
+<p>കരമഞ്ഞതൊലി വിഴാലരി ഞമ കരിങ്ങാലിത്തൊലി ഇവ</p>
+<p>നിശാദചയം ജന്തഹരൈന്തതന്</p>
+<p>കഷായംവച്ച് തേൻ മേമ്പൊടിചേത്ത് സേവിക്കു പിഷമേഹം</p>
+<p>സംകചാശ്വ നീരൈമ്മധുനാ നിഷേവേൽ.</p>
+<p>നപ്</p>
+<p>്ശമിക്കം. മുത്രം ഒരു രാത്രിമുഴ്വൻ വച്ച്പിരുന്നാൽ കൊഴക്കുന്നത്</p>
+<p>അന്വയോഗം. ന്ദ്രമേഹത്തിൻെറ ലക്ഷണമാണും.</p>
+<p>പത്ഥ്വാകചാഥഃ പീത്ഃ ത്വരിതം കഷ്ഗ്രഡേന</p>
+<p>തച്ചികിത്സ.</p>
+<p>ശമയതി മേവാം പൈഷം പ്രബലമനേന. മഞ്ഞാറ്റം മരമഞ്ഞത്തോലി വിഴാലരി തകരം ഇവ കഷായം</p>
+<p>കട്ടുക്ക കഷായാവച്ചു അതിൽ മുന്നുകഴഞ്ഞു ശക്തം കലക്കി ചച്ച് തേൻചേത്തു സേവിക്ക; സാന്ദരേഹം ശമിക്കം.</p>
+<p>സേവിക്ക; വളരെ ശക്തിയുള്ള പിഷ്മേഹറും ശമിക്കം.</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി</p>
+<p>അഷ്ടാവിംശസ്തബകം—പ്രമേഹാധികാരം</p>
+<p>ശൂഷ്പരോവക്ഷണവും തച്ചികിത്സയും.</p>
+<p>സേവിക്കയോ ചെയ്ലാൽ അത്വഗ്രമായ സികതാമേഹം ശ</p>
+<p>ശുക്ലോപമം ശുക്ലയുതം തു ശുപ്പ-</p>
+<p>മിക്കും.</p>
+<p>മേഹീ പ്രമേഹത്വഥവാ പിബേൽ സഃ</p>
+<p>ശീതമേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>ക്വാധം രജാചന്ദനദേവദാര്ത-</p>
+<p>യം ശീതമേഹീ ബഹുശീതവീയ്യം</p>
+<p>ശൂതം തഥാവാഗ്രരുന്നാ മഗ്ഗുകൈം.</p>
+<p>avm_</p>
+<p>മേഹത്വലം വൈ മധുരം വിശേഷാൽ ശുക്പത്തിൻെറ നിറത്തിലോ ശുക്ലം കലന്നോ മുത്രം ഒഴിക്കു</p>
+<p>സ ചവ്വുമൂവായുതകണ്ടകാരീ - ന്നതു് ശുക്കമേഹമാണു്. കൊട്ടം ചന്ദനം ദേവദാരം ഇവ ക</p>
+<p>ക്വാഥം പിബേൽ ക്ഷൌദ്രയുതം പ്രഭാതേ. ഷായംവച്ചോ അകിലും ഇരിപ്പക്കാതലും കൂടി കമ്പായംവച്ചോ സേ.</p>
+<p>ശീതവീയ്യമായം മധുരരസത്തിലും വളരെ മുത്രം പോകന്ന വിച്ചാൽ ശൂക്ലമേഹം ശമക്കം.</p>
+<p>ഇ് ശീതമേഹമാണ്. കാട്ടമുളകിൻവേരു പെരുങ്കുരുന്നത്തും ക</p>
+<p>അന്വയോഗം.</p>
+<p>ണ്ടകാരിച്ചുണ്ട ഇവ കമ്പായം വച്ചു” അതിരാവിലെ തേൻ ഭരബൊം</p>
+<p>ദ്വവാമൂവാസമംഗാകശജവരജലാ-</p>
+<p>ടിചേത്ത്്സേവിക്കേ; ശീതമേഹ്ം ശമിക്കം.</p>
+<p>കാശജാദന്തിനീഭിഃ</p>
+<p>പേറൊന്ത്.</p>
+<p>പീതഃ ക്അപ്പോ നിതാന്തം പ്രബദഗദംറമം</p>
+<p>രസോ ഭൈരവാനന്ദസംഭേഞ്ഞാ കചിഗ്രങ്ങോ</p>
+<p>ശാലൂലീവല്ലലേന</p>
+<p>ഗ്രഡേനാശു പീതോ വിശേഷേണ നിത്വം</p>
+<p>നിയ്യ്പ്പാം ശുക്ലമേഹേ ഗദദളനപഞെ-</p>
+<p>ടുതം ശീതമോറാപകഷം പ്രകന്മാൽ</p>
+<p>ബെച്ചുഭ്രപൈന്നിരുക്തോ</p>
+<p>പ്രകാമം തു പത്വ്യാശിനാ മാനവേന.</p>
+<p>ຜາດ</p>
+<p>ഫന്തി പ്രായസ്ത്രിഭിവൈ തിദശരിപുഗ്രരോ-</p>
+<p>ഭൈരവാനന്ദം എന്ന രസം രണ്ടു കുന്നിയിടവീതം ശക്രര</p>
+<p>ന്നാമത്രല്വം പ്രമേഹം.</p>
+<p>പരം</p>
+<p>യിൽ ന ത്വവും സേവി ച്ചാൽ നിശ്ചയമായും ശീതമേഹം ശമിക്കും. ചെറുകറുകവേത പെരുങ്കതമ്പവേരു മഞ്ചട്ടിച്ഛൊട്ടി ფადე</p>
+<p>ഈ രസം സേവിക്കുമ്പോഠം പഝ്യമായി ഭക്ഷണം കഴിക്കണം. വേരു അററ്റുടർഭവേരു നാഗദന്തിവേരു മുള്ളെ ലവിൻതൊലി ഇവ</p>
+<p>പാഠാവിഡംഗാജ്ജനവല്ലലാനാം കഷായംവച്ച സേവിക്കും; ശുക്കമേഹം ശമിക്കും.</p>
+<p>ക്വാഥാനുപാനം മധുനാ പ്രകുയ്യാൽ</p>
+<p>സികതാമോറലക്ഷണറും .ചികിത്സയും.</p>
+<p>ളക്തചാഥവാനന്ദരസം വിശേഷാ-</p>
+<p>മുത്രേണ മേഹീ സികതാനത്രപം</p>
+<p>ണെന്താജ്വമാപ്പോതി ച തീതമേഹീ.</p>
+<p>മലാംശ്വ മേടപ്പട്ടതീംശ്വ തയ</p>
+<p>ഭൈരവാനന്ദരസം സേവിച്ച കഴിഞ്ഞതിനശേഷം, പാട</p>
+<p>മോറത്വലം ദാരുനിശാഗ്നിമന്ഥ-</p>
+<p>ക്കിഴങ്ങ വിഴാലരി നീർമത്തിൻതൊലി ഇവ കഷായംവച്ച് തേൻ</p>
+<p>പാഠാശിവാക്ഷീപ്പമിതം ഫലാനാം.</p>
+<p>മേമ്പൊടിചേത്ത കടിച്ചാൽ ശീതമേററം നിശ്ചയമായം ശ</p>
+<p>ക്വാഥഃ പ്രമേഹം സികതാഖ്വമുഗ്രം</p>
+<p>മിക്കും.</p>
+<p>നാശം നയേത്തത്ര നകാപി ശങ്കാ</p>
+<p>ലാലാമേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>യദ്വാഗ്നിനീരം സഗുഡം ശൂതം ച</p>
+<p>ലാലാതന്തുയുതം തു മേഹതി മുറ്റാർമ്മൂത്രം തഥാ പിച്ചുിലം</p>
+<p>തഥാഗുണം വൈട്ട്വനുപാ വദന്തി.</p>
+<p>രംസ</p>
+<p>ലാലാമേഹഗദാതുരോ നഖശിവാസപ്പച്ചു ദാഗ്നിശൃതം മേദസ്സുതുടങ്ങിയ മലങ്ങഠം മണൽതരിക്കു തുല്യമായി മൂത്രിക്കു</p>
+<p>സക്ഷൌദ്രം പരിസേവ്വ പാചനമലം പ്രായഃ പരം ദീപനം ന്നത് സിക്താമേഹമാണ്. ദേവതാരം മഞ്ഞാറം മുഞ്ഞവേരു പാ</p>
+<p>ല്രാലാമേഹാഹരഞ്ച സൌഖ്വമതുലം നൈരുജ്വലക്ഷും ഭേജത്. തര ടക്കിഴങ്ങു ത്രിഫലത്തോ്ടു ഇവ കഷായംവച്ചു സേവിക്കയോ കൊ</p>
+<p>ആലുപാകിയും പഴപ്പോടുകൂടിയും മൂയം പോകുന്നതു് ലാലാ ട്ടവേലിക്കിഴങ്ങു കഷായം വച്ചു് അതിൽശ ക്രെ അനുപാനം ചേ</p>
+<p>മേഹത്തിൻെറ ലക്ഷണമാണ്. പൂലിച്ചവടി നാകണം ) കട്ടക്കാ</p>
+<p>അഷാവിംശസ്സ് മ്പകം — പ്രമേഹാധ കാരം is c</p>
+<p>പികിത്സാക്രമകല്പവല്ലി</p>
+<p>നെല്ലിക്കാത്തോട്ട പടവലം വേപ്പിൻടൊവി ഇവ കഷായം</p>
+<p>ലാല് പെച്ച് അതിൽ ഉരുക്കിൻസ്റ്റേപുമിട്ടു പച്ചിരുന്നു് തേൻ ശ്രമന്പൊടിം ത്തോടു ഏഴിലന്വാലത്തൊലി കൊടുവേലിക്കിഴങ്ങു ഇവ കഷായു വച്ചു അറിയാൽ തേൻ മേമ്പൊടിച്ചേത്തു സേവിക്ക;</p>
+<p>്പേത്ത സേവിക്കും; ക്ഷാരമേഹം ശമിക്കും.</p>
+<p>ഇത് പാചനവും ദീപനവുമാഞ്. മേഹം ശമിക്കും.</p>
+<p>നളദചന്ദനലോദ്ധ്വസമം ഭിഷഗ്-</p>
+<p>വിജയവല്ലലസംശ്വതമത്ര റൈപ</p>
+<p>രസം</p>
+<p>മുതാഭ്രസൂതവംഗക്ഷൈസ്സമൈസ്സിഭിസ്ത തൈ-</p>
+<p>സമധു നിത്വമലം പരിപായയേദ്'-</p>
+<p>മ്മഹാദിനിംബബീജജ്ം രജസ്സ്മം ച പേഷിതം</p>
+<p>ബഹുളദ്ദസ്തരഭസ്തകമേഹിനേ.</p>
+<p>രാമച്ചും ചന്ദനം പാച്ചോററിത്തൊലി നീർമരുതിൻതൊലി</p>
+<p>സമാക്ഷികം ച മാഷമാത്രമക്ഷതം തു ഭക്ഷിതം</p>
+<p>ഇവ കഷായംവച്ച് അറിയാൽ തേൻ മേമ്പൊടിചേത്ത്ര സേവി.</p>
+<p>പിനാശയേച്ച തം തു മേഹമുദ്ധതം ഭിഷങ് മതം.</p>
+<p>ക്കും വളരെ വദ്ധിച്ചതും ദുസ്തരവും ആയ ക്ഷാരമേഹം ശമിക്കും. ശോധിതവും മാരിതവും ആയ അഭ്രം, രസം, വംഗം, ഇവ സമാംശം, ഇവ എല്ലാംകൂടിയിടത്തോളവും വലിയ വേപ്പിന്റെ</p>
+<p>നീലമേഹലക്ഷണവും ചികിത്സയും. അരി, എല്ലാംകടി പൊടിച്ച് അര ച്ച് തേനും ചേത്ത് തെ ഉഴ</p>
+<p>നീലാഭമുത്രം യദി നീലമേഹേ ന്നിൻ പ്രമാണം സേവിക്കുക്. അതിക്ഠോരമായ പ്രമേഹവം ശ്</p>
+<p>വിമുതയേന്നുതമലം മനുഷ്വാഃ</p>
+<p>ധാതീഫലാണ്ണേന വിഭാവ്വ ധാതീ- മിക്ഷം</p>
+<p>അന്വയോഗം.</p>
+<p>ന്ന നി</p>
+<p>ചൂണ്ണം തു തത്തുല്വമതാര്യസൂതൊ.</p>
+<p>മധുനാ രജനീ സേവ്വാ തന്തുയുതേന</p>
+<p>സംഭാവ്വ സച്ഛൈവ ദിനാകി ഖലേച</p>
+<p>മേറേറനാധികപീഡാ യസ്വ ച തേന.</p>
+<p>മാഷോന നിത്തം തഭധരിശങ്കരാഖ്യം ലാലാമേററത്താൽ വളരെ ഉപദ്രവമുള്ളവൻ മഞ്ഞാറം പൊപ്</p>
+<p>ഭൂഞ്ജീത നിത്വം ചലു നീലമേഹ- ടിച്ചു് തേനിൽ കുഴച്ചു സേവിച്ചാൽ അവന്നു് അതുകൊണ്ടുള്</p>
+<p>പ്രശാന്തയേ പദ്ഥ്വാതോ വിശേഷാൽ. . ഉപ്പറ്റവം ശമിക്കം.</p>
+<p>നീലനിറത്തിൽ മൂത്രം പോകുന്നത്, നീലപേഹമാണ്.</p>
+<p>ക്ഷാരമേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>നെല്ലിക്കാത്തോടിന്നു സമം ശോധിതവും മാരിതവും ആയ അഭ്രവും.</p>
+<p>റ്റസവും ചേത്ത് എഴുദിവസം നെല്ലിക്കാനീരിൽ അമ്മിക്കല്പിൽ</p>
+<p>ഗഡരാഗരസനീരസന്റംഗെദ</p>
+<p>അച്ച് ഉഴന്നിൻ പ്രമാണം ഗുളികയുരുട്ടി ഉണക്കിവച്ചിരുന്ന് നി</p>
+<p>ക്ഷാരകസ്വ ച സമൈയ്യദി മേഹീ</p>
+<p>ത്വവം സേവിക്കും. നീലമേഹ്ം ശമിക്കം. പത്ഥ്യമായ ആഹാരമേ</p>
+<p>ക്ഷാരമേഹമപി മേഹതി തത്ര</p>
+<p>ഞ്ഞുശീരശിശിരാപപിലോയം-</p>
+<p>കഴിക്കാവു.</p>
+<p>0.03</p>
+<p>വീര്പല്ല പശ്രത്തെമ്മധുനാസഃ.</p>
+<p>അന്ദ്വയോഗം.</p>
+<p>മുത്രത്തിനു് ക്ഷാരത്തിൻെറ മണവും നിറവും രസവും സ്ത്രീ</p>
+<p>മഹാനിംബബീജാനി വാ പൂവവച്ച വം ഉണ്ടായിരുന്നാൽ അതു് ക്ഷാരമേഹമാണു്. അതിന്നു് രാമുള്ള</p>
+<p>സധാന്വാളഫവ്വേന നിത്വം പിഞ്ചൽ സം ചന്ദനം പാച്ചോററിഞ്ഞാലി നീർമരുതിൻതൊലി ഇവ കഷായ്</p>
+<p>ഭവേന്നീലമേഹേന മുക്തോ നിതാന്തം പച്ച് തേൻ മേമ്പൊടിചേത്തു സേവിക്കണം.</p>
+<p>പ്രഭക്തോ ഭവേൽ പത്ഥ്വശാലീ മനുഷ്യഃ.</p>
+<p>Oai</p>
+<p>്പപലിയ വേപ്പിൻെറ അരിയും അതിനുസമം ശോധിതവും മാ</p>
+<p>ഞന്നുയോഗം.</p>
+<p>മിതവുമായ അഭ്രവം രസവം ചേത്ത് വേപ്പിൻതൊലിക്കഷായ</p>
+<p>അമലകലകനിംബൈഃ സംഗ്രതം ക്വാഥമേകം</p>
+<p>പിബതി ഖലു നരോ യോ ലോഹഭസ്മാവഗാഡം</p>
+<p>ത്തിൽ ഏഴുദിവസം അാച്ച് ഉഴുന്നിൻപ്രമാണം ഗുളികയുരുട്ടി ഉണ</p>
+<p>ക്രിവച്ചിരുന്നു് പത്വ്യമായി സേവിക്കും; നീലമേഹം ശമിക്കം.</p>
+<p>മധുയുതമപി സദ്വഃ ക്ഷാരമേഹീ വിശേഷാ-</p>
+<p>ളുടി ഭവതി വിരോഗഃ സപ്പസൌപ്പൊന്ന കുലം.</p>
+<p>അഷ്പാവിംശസ്ത ബകം—പ്രമേഹാധികാരം</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി</p>
+<p>മാഞ്ജിപ്പുമേഹലക്ഷണവും .ചി.കിത്സയും.</p>
+<p>കാലമോറലക്ഷണവും ചികിത്സയും.</p>
+<p>കാലാഭമുത്രം പലു കാലമേഹീ</p>
+<p>മാഞ്ജിഷ്ഠനീരേണ ച വിസ്രവീയ്യം</p>
+<p>മാഞ്ജിപ്പികേ മേഹതി തത്ര മേഹീ</p>
+<p>സമ്മുത്രയേൽ തതു പിബേൽ കഷായം</p>
+<p>ലോള്യാള്ളനോശീരകചന്ദനാനാം</p>
+<p>മുസ്കാഭയാ മുപുകവുകപപ്പണ്തരം</p>
+<p>സക്ഷൌദ്രകം ഹൈമവതീം ഫനം വാ.</p>
+<p>മധുപ്രയുമരും ച ശുരും പിബേൽ സം. മഷിപോലെ കുറുത്ത നിറത്തിൽ മൂത്രം പോകുന്നത്ക് കാലമേ 🖁</p>
+<p>മഞ്ചട്ടിപ്പൊടി കചക്കിയ വെള്ളത്തിന്റെ നിറത്തിൽ ദൃർഗ്ഗ ഫമാണു്. അതിന്നു് പാച്ചോററിത്തൊലി, നീർമരുതിൻതൊലി,</p>
+<p>സ്ത്തോട്ടകടി മുത്രം ഒഴിക്കുന്നതും മാഞ്ചിപ്പമേഹമാപര്. അതി രാമച്ചം, രക്തചന്ദനം ഇവ കഷായംവച്ച് ആറിയാൽ തേൻ മേ</p>
+<p>ന്ത് മൃത്തങ്ങ കട്ടക്ക വെൺപാതിരി ഇവ കഷായംവച്ച് ആറിയാൽ നൊടിചേത്ത സേവിക്കയോ; കട്ടക്കയും്മുത്തങ്ങയുംക്ടി കഷാ]</p>
+<p>തേൻ മേമ്പൊടിചേത്ത സേവിക്കണം. യംവച്ച തേൻ മേമ്പൊടിചേത്തു സേവിക്കയോ ചെയ്യണം.</p>
+<p>ധാതക്വാദി.</p>
+<p>ധാതകിപുഷ്യനുപദ്രഫലാനാം</p>
+<p>ഉശീരാമലക്വോദ കഷായസ്കപൈവ</p>
+<p>ലോദ്ധ്യയുതം യദി സംസ്തതമംബ് -</p>
+<p>സമം മാക്ഷികേണാഥ കാലപ്രമേഹേ.</p>
+<p>മാക്ഷികസാക്ഷികമാഗ്രനിപീതം മാമച്ചുവും നെല്ലിക്കാത്തോടുംകൂടി കമ്പായംവച്ചു” ആറിയാൽ</p>
+<p>തേരുണമേഹനരം പ്രഥിതം ച. തേൻ മേമ്പൊടിചേത്തു സേവിക്കാം; കാലമേഹം ശമിക്കം.</p>
+<p>താതിരിപ്പപ്പ് കൊന്നക്കായുടെ ഉള്ളിലെ പശ പാച്ചോററി</p>
+<p>ഫാരിദ്രമേറ്റവക്ഷണവും ചികിത്സയും.</p>
+<p>്ത്തൊലി ഇവ ക്ഷായംവച്ചു് ആറിയാൽ തേൻ മേന്വൊടിചേത്ത</p>
+<p>ഫാരിഭ്രമേഹീ കട്ടകം ഹരിദ്രാ-</p>
+<p>സേവിക്കും; മാഞ്ജിപ്പുമേററം ശമിക്കം.</p>
+<p>നിഭം ദഹൻ മുത്രയതേ നിര്നന്തം</p>
+<p>രക്തമേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>ലോള്യേണ പാ ധാതകിചന്ദനാനാം</p>
+<p>പിസ്രമുണ്ണമഥവാ പടുരമ്ത-</p>
+<p>സബാലകാനാം മധുനാ ശുതം സഃ.</p>
+<p>സന്നിഭം ച യദി മോറതി മേഹീ എരിവോടും ചൂടോടുംകൂടി മഞ്ഞാറാവെള്ളത്തിൻെറ നിറ</p>
+<p>ബാലവത്സരസമാള്ള ചിബേദ്ധാ ത്തിൽ മുത്രമൊഴിക്കുന്നത്ക് റൊരിദ്രമേഹമാണ്. അതിന്ന് പാച്ചോ</p>
+<p>ബീജകാപുശ്വത്തമംബു പിബോദ്വാ.</p>
+<p>20.20 ററിത്തൊലിമാത്രം കബായംവച്ചു തേൻ മേമ്പൊടിചേത്ത്ര സേവി ക്കയോ രാതിരിപ്പവു ചന്ദനം ഇതവേലി ഇവ കഷായംവച്ച</p>
+<p>ഭൂർഗ്ഗസത്തോടും ചൂടോടും ഉപ്പുരസം കലന്നും കെന്നെറരുടി</p>
+<p>ലും മുത്രമൊഴിക്കുന്നത്ക് രക്തമോറമാണ്ം. അതിന്ത്, കരിങ്ങാലി തേൻ മേമ്പൊടിച്ചേത്ത സേവിക്കയോ ചെയ്യണം.</p>
+<p>ക്കാതലോ വേങ്ങക്കാതലോ കഷായംവച്ചു സേവിക്കണം.</p>
+<p>മറെറാത യോഗം (പടോഖാദി.)</p>
+<p>വസാമേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>പടോലനിംബാമലകാളതാനാം</p>
+<p>പസാമേഹയുക്കോ പസാമിശ്രമേപം</p>
+<p>കഷായകം ക്ഷൌദ്രയുതം മനുഷ്യൂം</p>
+<p>വസാഭം പ്രമേഹത്വഥോ തത്ര നിത്വം</p>
+<p>ഫാരിദ്രമേഹീ ഖല്യ പത്ഥ്വഭോജീ</p>
+<p>പിബേൽ പ്രഭാതേ രജനീം പ്രമേഹേ.</p>
+<p>പിബോദഗ്നിമന്ഥാകഷായം തഥാ വാ</p>
+<p>ന്നവ</p>
+<p>തഥാ പാടലായാശ്ശുതം മാക്ഷികേണ. പടപലം വേപ്പിൻതൊലി നെല്ലിക്കാത്തോട്ട് അദ്ദത്ത ഇവ</p>
+<p>ന്ന നാ കഷായംവച്ചു തേൻ മേമ്പൊടിചേത്ത് സേവിച്ചാൽ ഹാരിദ്രമേ</p>
+<p>വസ (നെയ്പല) കലൻരം വസയുടെ നിറത്തിലും</p>
+<p>0 Oo നം ശമിക്കം. പത്ഥ്വാഹാരങ്ങറാമാത്രമേ ഉപയോഗിക്കാവു. പ്ര</p>
+<p>പോകന്നത് വസാമേഹമാണ്. അതിന്ന് മുഞ്ഞവേരോ പാരി ഭാതത്തിൽ മഞ്ഞാം പൊടിച്ചും വെള്ളത്തിൽ കലക്കി സേവിക്കും</p>
+<p>രിയുടെ വേരോ കഷായംവച്ച് ആറിയാൽ തേൻ മേമ്പൊടിച്ചേ, ന്നതും ഹാരിദ്രമേഹത്തിനു നല്പരാണും.</p>
+<p>ത്തു കൊടുക്കണം.</p>
+<p>ഫികിത്സാക്രമകല്ലവല്ലി</p>
+<p>തച്ചികിത്സ.</p>
+<p>മജ്ജാമേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>ശോധിതവും മാരിതവും ആയ രസം നാഗം ഇവ സമം, മജ്ജാനിഭം മജ്ജസമേതമത്ര</p>
+<p>രണ്ടംകടിയിടത്തോളവും നീർമതതിൻതൊലി ഇവ പൊടിച്ച് മജ്ജാപ്രമേഹേ യദി മേഹതീത്ഥം</p>
+<p>മങ്ങിവസം മുഴുവന്ദം (ന്നാ നാഴിക) ഇലവിൻപേരിൻെറ്റ് കഷ്ഠ കാശ്മയ്യഖർജ്ബരകതിന്ദം പ്പിന്നാ-</p>
+<p>യത്തിൽ അരച്ച് ഉഴുന്നിൻപ്രമാണം ഗുളിക ഉരുട്ടി ഇലവിൻകഷാം ഹരീതകീകചാഥമഗുൻ പിബേൽ സഃ.</p>
+<p>സറെ</p>
+<p>യത്തിൽ അരച്ച് തേൻചേത്ത സേവിക്കും;</p>
+<p>ക്ഷാദ്രമേഹം മജ്ജയുടെ ന്രിറത്തിലും മജ്ജ കലൻംം മൃത്രം ഒഴിക്കുന്നത്.</p>
+<p>ശമിക്കും. മുൻപറഞ്ഞ രസത്തിന്റെ പേത് ക്ഷൌദ്രമേഹാന്തക ക്ളജാപമേഹമാണു’. കമ്പിഗംവേര ചിററീന്തലിൻവേര പന</p>
+<p>സെം എന്നാണു്. ഇതുകടാതെ ത്രഫവ കഷായംവച്ച് തേൻ ച്ചിക്കാ ചിററമുത്ര കടുംബെവ കമ്പാനംവച്ചു് അറിയാൽ തേൻ</p>
+<p>ചേത്തു സേവിക്കുന്നതും ക്ഷൌദ്രമേഹത്തിനു വിശേഷമാണു". മേന്പൊടിചേത്ത സേവിക്കം; മജ്ജാപ്രമേഹം ശമിക്കം.</p>
+<p>ഹസ്റ്റിമേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>പേറൊന്ന്.</p>
+<p>മുത്രം വേഗവിവജ്ജിതം ത്വജതി യോ ഫസ്കീവ മത്തോ യദി ഛിന്നാഗ്നിനീരേണ തഥൈവ പാഠാ-</p>
+<p>ബലം വാ സലസീകമത്ര ബുറുധാ ഹസ്തിപ്രമേഹി ജനഃ തിക്താമതൈഃ കൌടജഹിംഗുചൂണ്ണം</p>
+<p>പാഠാശൈലജന്തു ച കിംശുകമഥോ മൂപ്പാ തഥ്രാ തിന്ദുകം മജ്ജാപ്രമേഹീ നിതരാം നിഷേവേൽ</p>
+<p>ളുസ്പര്ഗം ച കപിത്ഥകം ച സകലേഷേപകസ്വ നീരം പിബേൽ. കാലേ യഥോക്തേ തു തഥോക്തഭോജീ.</p>
+<p>സപ്പ്</p>
+<p>ഹസ്തിമേഹം ഉള്ളവൻ മടിച്ചു ആനയേറ്റ്വോലെ പേഗമി ചിററമുതു കൊടുവേലിക്കിഴങ്ങു. ഇവ കഷായംവച്ഛ് അതിൽ</p>
+<p>ല്ലാതെയും തടവോടുകടിയും ചോരടവള്ളം കലന്നം മൂത്രം ഒഴി പാടക്കിഴങ്ങു പൂത്തരിച്ചുണ്ടവേരു കടകപ്പാലയരി കായം ഇവ</p>
+<p>ക്കം. പാടക്കിഴങ്ങ് കല്മദം ഇവ രണ്ടുംകൂടി കഷായംവച്ചം, മുങ പൊടിച്ച മേമ്പൊടി ചേത്ത് സേവിക്കം; മജ്ജാപ്മേഹാം</p>
+<p>ക്കിൻതൊലി പെരുംകുരുമ്പവേരു് പനച്ചിക്കാ കൊടിത്തുവവേരു ഈ കഷായം കാലവും പത്ഥ്വവും അനുസരിച്ചു സേവി ശമിക്കം.</p>
+<p>വിളാർമരത്തിൻെറ കായ് ഇവയോരോന്നം വെറ്റ്വേറെ കഷാം</p>
+<p>യംവച്ചു സേവിക്കുക; ററസ്തിമേഹം ശമിക്കം. ഇങ്ങനെ ആറു ക്കണം.</p>
+<p>ക്ഷൌദ്രമേഹലക്ഷണവും ചികിത്സയും.</p>
+<p>യോഗങ്ങുറ്റം. രക്തം കഷായം മധുരം തഥാപി</p>
+<p>മധുമേഹലക്ഷണവും ഫികിത്സയും. ക്ഷൌദ്രപ്പ്മേറോ യദി മോറതീഹ</p>
+<p>ളപേക്ഷിതാ വിംശതിരേവ മേഹാ സൂതം കൃതം നാഗമഹോ കൃതം ച</p>
+<p>മധുപ്രമേഹത്വമലം പ്രയാതി തപഗള്ളനസ്വാപി സമം സമസ്തം.</p>
+<p>ന്നൻ</p>
+<p>അസാദ്ധ്വതാം യാന്തി പിപീവികാഭിർ- സമ്മർദ്ദയൻ ശാല്മലികാംശ്രിതോചൈർ.</p>
+<p>ജഗ് ധും യടി സ്വാന്മധുവൽ പ്രകാമം. ദിനം വടീം മാഷമിതം ച തസ്വ ക്വാഥേന വൈ ശാല്മലിമ്ലലകാനാം</p>
+<p>തന്മേഹിനാമന്ത്വദശാ മധുത്വ-</p>
+<p>മാപന്നമത്വർവിജയായ തസ്വ സമാക്ഷികം മാക്ഷികമേഹരോഗേ.</p>
+<p>ഗോകണ്ടകം പഞ്ച സമസ്തകാംഗ- ക്ഷെട്രമോറാന്തരംശ്വായം</p>
+<p>ശതം തു സംകുട്ടപ്പ പചോജ്ജലേ തൽ.</p>
+<p>ຄູດູມ ത്രിഫലാ വാ സമാക്ഷികാ</p>
+<p>തത്തോയശേഷേണ ചതുത്ഥകേന ക്ഷൌദ്രമേഹറ്ററാരാവേതൌ</p>
+<p>ഭാഗേന ഒള്വാദഥവാ സിതായാഃ യോഗൌ സേവ്വും വിശേഷതഃ. -</p>
+<p>പലാനി പഞ്ചാശദഥോ പദ്ധനി രക്തനിറത്തിലും ചവർറ്റുരസവും മധുരരസവും കലന്നം മു</p>
+<p>തദചൽ ഹി സംപാചിതസാല്യകാലേ. ത്രം പോകുന്നത് കൊഴുമാണ്.</p>
+<p>അഷ്ടാവിംശസ്തബകം—പ്രമേഹാധികാരം</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി</p>
+<p>സാ ശോഥവൽ പകചതമാ പ്രണേന</p>
+<p>ചികിത്തകെസ്തുല്വമലം ചികിത്ത്വാ ശുളണ്ണീകണാ നാഗദളോഷണാനാ-</p>
+<p>പ്രശസ്വതേ കചാഥമലം തു ബസ്ത- മേലാതപ പാത്രാപുസബീജമജ്ജാ</p>
+<p>മൃത്രം ചതീക്ഷ്ണം പരിശോധനം ച</p>
+<p>ಂಗು കോശേന ജാത്രാശ്ച കക്ഷബ് ഭവൈശ്ച</p>
+<p>വക്കുകം പൊങ്ങിയും നടുവു് കഴിഞ്ഞും ശരാവത്തിന്റെ ബീജൈശ്ചതുർഭിസ്സ്പിലാംശ്വപിപ്പാൻ.</p>
+<p>സെര</p>
+<p>ആകൃതിയിൽ ഉണ്ടാകുന്ന കുരുവിനു് ശരാവിക എന്നുപെർ. ഇത്ര് പടാഷ്ക്രം വംശജ്യോ നധാതാഃ</p>
+<p>്ലേങ്ടാകുന്നതു് പ്രമേഹം വരുമ്പോഠം അതിനെ ചികിത്സിച്ചു ശമി സംമിക്രു ടഞ്ജിത യഥാപ്രമാണം</p>
+<p>പ്പിക്കായ്കയാലാണ്. ഈ ശരാവിക പഴക്കാതിരിക്ഷമ്പോഗ്ഗനീ</p>
+<p>പ്രായഃ പലം ഫാമൃതകല്പമാശു</p>
+<p>ഭിനു പറഞ്ഞിരിക്കുന്ന ചികിത്സയും, പഴുത്താൽ വ്രണത്തിനുള്ള</p>
+<p>മൂത്രേടതിഭാഹം ച വിബന്ധമേഹാൻ.</p>
+<p>പികിത്സയും ചെയ്യണം. കഷായവും ആട്ടിൻ മൃത്രവും നല്പതാ ശൂക്ലാശൂരീം മേഹഗണാംശ്ച സവാൻ</p>
+<p>ഞ. തീക്ഷ് ണവിരേ ചനവും പ്രയോഗിക്കാം.</p>
+<p>വീയ്യസ്വ ദോഷാൻ മധുലോഹിതാദീൻ</p>
+<p>കച്ചുപികാലക്ഷണവും ചികിസെയും.</p>
+<p>ഗുഞ്ഞാംബ്രിദുശ്ദേഗന തഥ്ഥൈവ കേപി</p>
+<p>പീതേന ഫന്വുമ്മധുമേഹമുഗ്രം.</p>
+<p>യാ ക്രമ്മത്രവും ചെറു കളുംപ് സാ ഇരുപതുവിധത്തിപ്പുള്ള പ്രമോറങ്ങളും ചികിത്സിക്കാരെയിരു</p>
+<p>ദാഹാനചിതാ വീരവചാകരംബൊം.</p>
+<p>010 ന്നാൽ മധുമേഹമായിത്തീരും. തേനിൻെറ ചുററും ഉറുമ്പുവനു</p>
+<p>കചാഥീക്ലത്തെ പീതതമൈർവിശേഷാ- ചേരുന്നതുപോലെ മൃത്രം ഒഴിക്കുന്ന സ്ഥലത്തും ഉറുമ്പുകഠം അട്ട്</p>
+<p>ദചാ ധാവയേന്നിംബനു തിംശപാഭിഃ ത്തതടങ്ങം. ഈ സ്ഥിതിയിൽ ആയ പ്രമേററം അസാദ്ധ്വമാക്</p>
+<p>കക്സെനീരേണ ഭിഷഗ് വിശേഷാ- യാൽ കണ്ണവിനെത്തന്നെ ചെയ്യും. പ്രാധിവും ആ മഗുദ്ധേററത്തിനു</p>
+<p>ദചിനാശനായാശു ച കംഭികായാഃ.</p>
+<p>مے رہ ള്ള ചികിത്സയെ അടുത്തുതന്നെ കാണിക്കുന്നു.</p>
+<p>തുമയുടെ അക്തിയിൽ ചൂടോടുകൂടി ഉണ്ടാകുന്ന കുരുവിന്നു്</p>
+<p>കച്ചപി എന്നപേർ. കണവീരം (അരളി) വയനു കടമ്പിൻതൊ</p>
+<p>. ഗോഷുരപഞ്ചാംഗാമൃതാവലേഹം. 📍</p>
+<p>ലി, ഇവ കഷായം വെച്ഛ സേവിക്കയും, വേറ്റപ്പിൻതൊവി ഇതപു ആറുപലം ഞെരിഞ്ഞിൽ എലയോട്ടം കായോട്ടം വേരോട്ടം</p>
+<p>ളിൻതൊലി പന്തമരത്തിൻറ വേരിവെത്തെലി പാതിരിയുടെ കൂടി എടുത്ത ചതച്ചു് ന.റ. ഇടങ്ങഴി വെള്ളത്തിൽ പചിച്ചു്</p>
+<p>വേത.(അല്ലെങ്കിൽ ചെറുഷമിഴിൻെറ വേരായാവും മതി) ഇവ ക നാലൊന്നാക്കി തഠപ്ലം പഞ്ചസാരചേത്ത് പചിച്ച് പാകമാക് മ്പോഠം ചൂക്കു തിപ്പലി നാഗപ്പറു പ ക്രില് നല്ലമുള്കു എലത്തരിച്ചഇലവർന്ദം കത്തിരിക്കായുടെ അരിയുടെമള്ളു ജാതിക്ക നീർമത്തിൻ</p>
+<p>ഷായംവച്ച് വണഞ്ഞ ശോധനചെയ്യുകയും ചെയ്യാൽ കച്ചുപി</p>
+<p>എന്ന കുത് ശമിക്കും. കായുടെ അരി ഇവ ഓരോപലം വീതം (ഈ രണ്ടു പലം എന്നു’</p>
+<p>ജാലിനീലക്ഷണവും ചികിത്സയും. ഭാവപ്പകാശത്തിൽ കാണുന്നു.) പൊടിച്ചുചേത്ത് എട്ടുപലം ക്ല</p>
+<p>സിരാജാലജാ ജാലിനീ തീവ്രദാഹാ വാറും ചേത്ത യോജിപ്പിച്ച് ഒരുപലം വീതം സേവിക്ക; ഈ</p>
+<p>ഭവേൽ പാകമായാതി ചേത്തത്ര വൈദ്യം ലേഹം അമൃതിനു തുല്യമാണും. മുത്ര ചൂട്ട് മുത്രത്തടവും, ശുക്ലാഗ്മരി,</p>
+<p>വിശേഷേണ വാ ധാവയേദചകുപ്പമാണൈഃ സകല പ്രമോറങ്ങരം, കൂക്രദോഷം, മധുമേഹം, രക്തമേഹം ഇവ</p>
+<p>കദംബാള്ളനതചഗ് യുതൈസ്റ്റിന്ദുകീനാം</p>
+<p>010- യും ശമിക്കും. കുന്നിയുടെവേരു അരച്ച് പാലിൽ കുടിച്ചാൽ മധു</p>
+<p>കഷായൈ: പ്രപാകേടനവേദം പ്രസിച്ചു മേഹം ശമിക്കം എന്ന ചിലർ പറയുന്നു.</p>
+<p>തതോ ധാവയേത്തന തേനൈവ ഭ്രയഃ</p>
+<p>വിപൂയാ വിശുഷ്യത്വലം ജാലിന്ന് സാ</p>
+<p>മേറ്റപിടകങ്ങ് (ശരാവിക.)</p>
+<p>പ്രഭൂതാ തു മേഹാന്തനാഡീഷ്യ യാ വാ.</p>
+<p>പനം</p>
+<p>അന്തോന്നതാ ഫാപി ശരാവികാലേ</p>
+<p>ശരാവികാനിമ് നവിശേഷമുജ്വാ</p>
+<p>മസൂരികാ എന്നു പേർ. രാമച്ഛമോ താമരവളയമോ കാവിമണ്ണോ</p>
+<p>നാനുകപ്പുല്ലോ പാലിൽ അരച്ചു തേച്ചാൽ മസൂരിക ശമിക്കം.</p>
+<p>ചികിത്ഥാതമകളിവല്ലി ഞരമ്പിൻകൂട്ടത്താൽ ചുററിയും വലിയ ചൂടോടുകൂടിയും ഇരി</p>
+<p>സഷ്പികാലക്ഷണവും ചികിത്സയും. ക്കുന്നതു് ജാലിനി എന്ന കുത്പാണും. അതു് നല്ലവണ്ണം പഴത്തും</p>
+<p>യാ ഗൌരസപ്പപനിഭാ കില സാപ്പപി സാ പൊട്ടിയാൽ കടമ്പിൻതൊവി നീർമരുതിൻതൊവി പനച്ചിയുടെ</p>
+<p>ഹൈയ്യംഗവീനപരിലേപിത ഏവ സള്വഃ കായു്, ഇവ കഷായംവ ല്ല് തേച്ചുകഴകണം. ഇങ്ങനെ പല്ലാ</p>
+<p>ശീതാംബുനാ വ്രജതി നാശമലം ച സേകാ- വശ്വം തേച്ചുകഴക്കാൽ നാഡിയ ൽ പ്രവേശിച്ച ജാലിനിക്ടി</p>
+<p>ച്ചൂീഘം പ്രമേഹപിടകാ കില സാപ്പപീ ഇ.</p>
+<p>010</p>
+<p>വെൺകടുകിൻെറ ആകൃതിയിൽ കുരുക്കാം ഉണ്ടാകുന്നതു് സ യും പലം ഇല്ലാതാമി ഉണങ്ങിപ്പോകും.</p>
+<p>പിനതരുടെ ഖക്ഷണം.</p>
+<p>പ്പപിയാണു്. വെണ്ണനെയ്യു തേച്ചു</p>
+<p>അന്നാശരുങ്കാരഭാനത് ക്കാ</p>
+<p>കുകിക്കളഞ്ഞാൽ സ്പ്പിക് ശമിക്കം.</p>
+<p>യളി പ്രേഗ്ഗാപ്പിദമോടപി വാ കചചിച്ച</p>
+<p>വേറൊരു ലേപനം.</p>
+<p>പിടകാ മഹതീ ഭവേത്തു നീലാ</p>
+<p>പപ്പങ്ങ്</p>
+<p>നിചുളാള്ള്ളനപത്രലേപനാദചാ.</p>
+<p>പിനതാ സാ ചു കത്ഥ്വതേ മുനീങ്ങെം.</p>
+<p>പ്രതിഹന്വാച്ച തംഥെവ സപ്പപീം ട്രാക കുഴിഞ്ഞും വേദനതോടും നുവവോടും കൂടിയും പുറത്തോ വി</p>
+<p>ഇരിക്കുന്ന 🆓</p>
+<p>അഥവാ പരിപാചിതാപി സേയം യററത്തോ ഉണ്ടാകുന്നതും വലുതായും നീലനിറത്തിലും</p>
+<p>0101</p>
+<p>സചയമേവാശൂ വിനശ്വതി ധ്രവം സാ. തും അയ കുതവാണും വിനതാ എന്നു പറയുന്നതും.</p>
+<p>നീർക്കടമ്പ്, നീർമതത് ഇവയുടെ ഇവ അരംച്ചു തേക്കുറത്തോ</p>
+<p>ഇവയുടെ തൊലി കഷായംവച്ചു് ധാരചെയ്തയോ ചെയ്യാൽ സഷ a gladon.</p>
+<p>പടോലനിംബാഗ്നിഭചൈശ്വ പഞ്ഞെം-</p>
+<p>നിഷേചയേൽ കാഞ്ജികഭംഗനീരെ?</p>
+<p>പുത്രിണീലക്ഷണവും .ചികിത്സയും.</p>
+<p>്പിക ശമിക്കും.</p>
+<p>പടവലം വേപ്പില കൊടുപ്പലിയില ഇവയുടെ നീരോ കരി</p>
+<p>മഹത്വല്പിതാ പാ.ചിതാ പുത്രിണീ സാ ന്തുമ്പയുടെ നീരോക്കാണ്ട് ധാരചെയ്കാൽ വിനത്എന്ന കൽച്ച്</p>
+<p>ചികിത്സ്വോഷ്ണനീരേണ മേഘാമുപത്തെഃ</p>
+<p>പ്രപിഷ്ട്ടൈ? പ്രലിഗപ്പെസ്തഗാ ധാതിപത്തെ-</p>
+<p>സ്തുഥൈവാശു ഗായതികാവതലേബെം.</p>
+<p>രേഖജിലക്ഷണാും ചികിത്സയും.</p>
+<p>വലുതായും ചെറുതായും ഇരിക്കുന്ന കുങ്ങകളൊൽ വ്യാറപിച്ചി ശ്രമിക്കും.</p>
+<p>രക്താചിതാ സ് ഫോടയുതാടതിതീപ്രാ</p>
+<p>രിക്കുന്നത് പുതിണി എന്ന് പിടകയാണ്. മുത്തങ്ങാക്കിഴങ്ങ്</p>
+<p>പ്പ®ം</p>
+<p>ഖ്യാതാ തരോടന്നാപുലങ്ങി ച തസ്വാം.</p>
+<p>പുളിയില് ഇവയോ നെല്ലിയില കരിങ്ങാലിനുല ഇവയോ ഭാരച്ചു ഷഷ്ട്ടീ ചന്ദനയം പ്രവാന്ത്ര പ്രവാന്ത്രം പ്രവേഗം പ്രവേഗം പ്രവേഗം പ്രവേഗം പ്രവേഗം പ്രവേഗം പ്രവേഗം പ്രവേഗം പ്രവേഗം പ ല്ലിപ്പോ യാതി വിനാശമാം ക തതശ്ചാന്വാം മസ്മരീം ബ്രുവേ</p>
+<p>തേച്ചാൽ പൂത്രിക ശമിക്കം. സംസ്ഥാനാ യദി ചേനുസ്തസദശീ തസ്വാമുശീരം തഥാ</p>
+<p>വിദാരികാലക്ഷണവും ചികിത്സയും. എഷ്ടം ഗോപയസാ ഇണാള്ലഥവാ വൈ ഗൈരികം കത്തുണം.</p>
+<p>വിദാരികാകന്ദനിഭാ പിദാരീ ajm</p>
+<p>ഭവേച്ച സാ പ്രസ്എടനാച്ച തസ്വാമ</p>
+<p>രക്തത്താൽ വ്വാപിച്ചും പൊള്ള ലോടുകൂടിയും അതികിനു</p>
+<p>സംസേചദനം വൈ മഹിഷീമലേന മായും ഇരിക്കുന്ന ക്രുവിന്ന് അലജി എന്ന് പോർ. അവര വെൺ</p>
+<p>കുയ്യാച്ചു യാവൽ പരിപച്ചതേ സാ.</p>
+<p>കൊട്ടം ഇരുട്ടിമധുരം ഇവ പാലിലര്</p>
+<p>തതസൂ തസ്വാം തിഫലാം വിചൂർണ്യ ചന്ദനം രക്തചന്ദനം</p>
+<p>സംപ്പ്രയേൽ കാണ്ടികവാമിണൈവ് ച്ചു തേച്ചാൽ അലജി ശരിക്കും.</p>
+<p>മസൂരികാലക്ഷണവും ചികിത്സയം.</p>
+<p>ചണംപമ്പറിൻെറ ആകൃതിയിൽ പുറപ്പെടുന്ന കുതവിന്</p>
+<p>അഷ്ടാവിംശസ്തബകം—പ്രമേഹാധികാരം</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി</p>
+<p>മൂർഛാവിസപ്പുജ്വരകാസമരർദ്ദി-</p>
+<p>പ്രക്ഷാളയേന്നാശമുപൈതിശീഘ്രം</p>
+<p>ശപാസൈഃ പ്രമേഹേ യദുപഴുതോട്ടറ്റൊും</p>
+<p>പനഃ പനഃ ക്ഷാളനതഃ പ്രകാമം.</p>
+<p>സ ദൃശ്ചികിരേസ്വാ മധുമേററതാം യോ പാൽമുതക്കിൻകിഴങ്ങിൻെറ ആച്ചതിയിൽ ഉണ്ടാകന്ന a) 1 (l)</p>
+<p>യാതശ്ച സവേ പിടകാസമേതാഃ. പിന്ന് വിദാരിക എന്നു പേർം, അതു പഴുക്കുന്നതുവരെ കന്നിൻ 🛓</p>
+<p>യേ വീഗ്ഗദോഷാഃ കലജാശ്ച യേ തൈ- ചാണകംകൊണ്ട് സേചദിപ്പിക്കണം. പഴുത്തു പൊട്ടിയാൽ കാടി യിൽ ത്രിഫല പൊടിച്ചിട്ട് അതുകൊണ്ട് കടെക്കുടെ കഴക്ണം. 💐</p>
+<p>ഷ്ഠമാലയം ഗന്തുമലം പ്രവൃത്താദ</p>
+<p>തേ വൈദ്വഭ്രപൊഖിലാശ്ച ഹേയാ ഈ പ്രയോഗംകൊണ്ട് വിദാരിക നശിക്ഷം.</p>
+<p>യഗോത്ഥിഭിഃ കമ്മുമേഹഭാജഃ.</p>
+<p>വിഭധിലക്ഷണവും ചികിത്സയും.</p>
+<p>പിടകാഃ കില മൂഡ്നി പായുഗാ</p>
+<p>ലക്ഷണൈർവിഭ്രധേസ്സംപ്രയുക്താ തതഃ</p>
+<p>കിം ച പാകാധികാ നാത്ര ഭേദോ ലവഃ</p>
+<p>യദി പ്വാഷന്യ 5പി ച മമ്മസംഭവാഃ</p>
+<p>ജലാധീശവൃശ്നീഭവൈഃ ശേചതമുലൈഃ</p>
+<p>കൃശവഹ്നിതനോരുപശ്രതാദ</p>
+<p>കഷായം നിപീതം വിനാശായ രസ്വാഃ.</p>
+<p>പര്വിതസ്ത ച്രാജ്വതമാസ്തന്ഥൈവ സവാഃ. വിദ്രധിയുടെ ലക്ഷണങ്ങളോടുകൂടി ഉണ്ടാകുന്ന കുരുക്കുറ്റംകും</p>
+<p>കഫപ്പമേഹോപദ്രവങ്ങറം. പിദ്രധി എന്നു പേർ. ഇതിന്നും വിദ്രധിയെപ്പോലെ പഴുപ്പം എ ല്ലാം ഉണ്ടായിരിക്ഷം. നീർമരുതിൻതൊലി തമിഴാമപേര് വെ</p>
+<p>ദരാനമില്ലായ്ക്ക; അത്വി ചാർദ്ദി, നിര്ര, ചും, പീനസം ഇ</p>
+<p>വ കഫമേഹത്തിൻെറ ഉപഭ്രവങ്ങളാണ്’. ( ഉടകമേഹംമുതൽ ലാ ജെരിക്കിൻവേത ഇവ കഷായംവച്ചു സേവിച്ചാൽ വിദ്രധി എ</p>
+<p>ബാമേഹംപരെയുള്ള പത്തു മേഹങ്ങറം കഫമേഹങ്ങളാണു്. ) ന്ന പിടക ശമിക്കം.</p>
+<p>പിത്തമേഹോപദ്രവങ്ങാം.</p>
+<p>പ്രമേഹോപദ്രവങ്ങാറം.</p>
+<p>വിംഗത്തിലും വസ്സിയിലും കത്തിനോവും, ജപരം റ്റുഷണം</p>
+<p>അപാകോടതചിശ്മരർദ്ദിന്ന് ദ്രാതികാസാ-</p>
+<p>സ്തഥാ പീനസഃ ഗ്ലേഷ്ടമേഫേ ഭപന്തി</p>
+<p>ങ്ങളിൽ വെണ്ടുകീറിനോവുക; തണ്ണീർദാഹം, മോഹാലസ്വം, തല</p>
+<p>ഭവേന്മേഹനേ ചാപി വസ്തൌ ച തോദോ</p>
+<p>കറക്കം, മലം അയഞ്ഞുപോക്കം; ഇവ പിത്തമേഹത്തിന്റെ ഉപദ rd 72:</p>
+<p>ജ്പരോ ദാരണം മുഷ്കയോസ്തപ്പമൂർച്ചും.</p>
+<p>വങ്ങളാണും. (നീലമേഹം മുതൽ രക്തമേഹംവരെ സ മേഹങ്ങറം</p>
+<p>ട്രമോ വിഡ് വിഭേദശ്ച പിത്തോത്തരേ ട്രപി</p>
+<p>പിത്തമേറ്റങ്ങളാണു്. )</p>
+<p>പ്രമേനേ2ന വായോദ്, വേ എമ്പന്നുജ്ജം-</p>
+<p>പാതമേദേവാപദ്രവങ്ങറം.</p>
+<p>ഉദാവത്തരോഗാഗ്രഹോ പോലതാഃ സ്തു-</p>
+<p>ഉഭാവത്തം, വിറയൽ, നെഞ്ചിനുപിടിത്തം, ലോലതചം,</p>
+<p>സ്തഥാ ശോഷുളുലാനി കാസോ വിനിദാഃ.</p>
+<p>പത്ത</p>
+<p>രോഷം, ശൂലം, ചൂമ, ഉറക്കമില്ലായ്ക; ശ്വസം ഇവ വാതമേഹ</p>
+<p>അമീ ശ്വാസപൂവാ പ്രമേഹേ ഭവന്തി</p>
+<p>ഉപദ്രവങ്ങളാഞ്'. (വസാമേററം,</p>
+<p>ചഊജമേഹം,</p>
+<p>ത്തിൻെറ</p>
+<p>ക്ഷൌഭ്രമേഹം, ഫസ്സിമേഹം ഇവനാലും വാതപ്രമേഹങ്ങളാ</p>
+<p>യഫോപരവാ വാ യഥാസചം ച തേഷാം</p>
+<p>ഞ്.) തണ്ണീർദാഹം മോഹം, മദം, മമ്മരോധം, ജ്വരം, ഇക്കിരം,</p>
+<p>തഥാ തഷമോഹൌ മദോ മമ്മരോധോ</p>
+<p>വിസർപ്പം, ഇവയും പിടകങ്ങളിൽ ഉണ്ടാകന്ന ഉപദ്രവങ്ങളാണം.</p>
+<p>ജ്ചരശ്ചാഥ ഹിക്കാ വിസർപ്പശ്ച തേഷാം.</p>
+<p>പ്രമേഹങ്ങളുടെ അസാദ്ധ്വത്വം.</p>
+<p>പിടകാസു വേ തുപര്രവാസൈ -</p>
+<p>രപി യൂക്തോടനുതമൈവിശേഷതശ്ച</p>
+<p>മൂൻപറഞ്ഞ ഉപദ്രവങ്ങളോടും മററു വിശിഷ്ടോപഭ്രവങ്ങളോ</p>
+<p>അപി ഗാഢനിപീഡിതസ്ത സോട്ടപി</p>
+<p>ളംകൂടിയവനും, മൂത്രഗതിയാൽ അധികം പീഡിതനും ആയ പ്രമേ</p>
+<p>യമരാജസ്പി ഗുന്നം തിയാസ്ക്രവേ.</p>
+<p><em>Scan pages 30–41 of the <a href="https://archive.org/details/book-2_202507">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-5.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. സപ്തുവിംശസ്ത ഖകം—-അശ്മന്ത്രധികാരം">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. സപ്തുവിംശസ്ത ഖകം—-അശ്മന്ത്രധികാരം
+</div>
+</div>
+</a>
+<a href="chapter-7.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. ഏകോനത്രിംശസ്ത ബകം—മേഭോരോഗാധികാരം">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. ഏകോനത്രിംശസ്ത ബകം—മേഭോരോഗാധികാരം
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

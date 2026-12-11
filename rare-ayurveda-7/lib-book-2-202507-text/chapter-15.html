@@ -1,0 +1,814 @@
+
+<!doctype html>
+<html lang="ml" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-book-2-202507-text/chapter-15.html">
+<link rel="prev" href="chapter-14.html">
+<link rel="next" href="chapter-16.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. ഷട് ത്രിംശസ്ത ബകം––വിദ്രവ്വധികാരം - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. ഷട് ത്രിംശസ്ത ബകം––വിദ്രവ്വധികാരം
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Chikilsakramakalpavalli (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+ചികിത്സാക്രമകല്പവല്ലി
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+വിഷയം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ചികിസാക്രമംപ്രാല്പ്പ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. ചികിത്സാക്രപ്പെല്പവല്പി
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. സപ്തുവിംശസ്ത ഖകം—-അശ്മന്ത്രധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. അഷ്ടാവിംശസ്ത ബകം—പ്രമേഹാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ഏകോനത്രിംശസ്ത ബകം—മേഭോരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. അഥ ത്രിംശസ്തബകഃ / ഉദരാധികാരഃ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. തിംശസ്തമ്പകം—ഉദരാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. എകതിംശസ്ത ബകം—ശോഥാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ദചാത്രിശസ്തബകം—വൃദ്ധ്വധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ത്രയത്രിംശസ്ത ബകം—ഗളഗണ്ഡാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. .ചതുസ്ത്രിംശസ്തബകം–-അര്ബു ഭാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. പഞ്ചത്രിംശസ്ത ബകം—ഗ്ലീപദാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. ഷട് ത്രിംശസ്ത ബകം––വിദ്രവ്വധികാരം
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-15.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. ഷട് ത്രിംശസ്ത ബകം––വിദ്രവ്വധികാരം
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 ഷട് ത്രിംശസ്ത ബകം----വിദ്രവ്വധികാരം
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. സപൂത്രിംശസ്ത ബകം–പ്രണാധങ്കാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. സപ്പയിംശസ്ത്ര ബകം–-വിംനാനികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. അഷ്ടത്രിംശസ്ത ബകം—ംഗ്രദ്ദാധികുംരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. ഏകോനചത്വാരിംസ്റ്റബ്കം — ഉപദംശാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ചതപാരിംശസ്തബകം—തപഗ് ദോഷാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. പയ്പാര്വംരസ് ബകം – - യിസ് ദോഷാധിക്കാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. ഏകചത്വാരിംശസ്ത ബകം– പിസമപ്പാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ത്രിചത്വാരിംശസ്ത ബക്പം–-ക്പിര്രദേഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. ചന്തത്ത്രപാരിംശസ്തമാകം–- മുഖരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. പഞ്ച പത്പാർശാസ്ക ബകം–-കണ്ണരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. ഷട് ചത്വാരിംശസ്തബകം–നാസാരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-27.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. സപ്പചത്വാറിംശസ്തബകം—നേത്രഹോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-28.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. ങ്ങളു ചത്വാരിംശന്നുംജകം —ശ്വദാശോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-29.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. എകോനപഞ്ചാശസ്ത ബകം—സ്ത്രീരോഗാധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-30.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. പഞ്ചാശത്തമസ്തബകം –– യോനിവ്വാപദധികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-31.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. ഏകപഞ്ഞാശസ്ത ബകം—-വൊവഭർാഗായികാരം
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-32.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. ഏകപഞ്ചാശസ്ത ബകം—- ബാഖരോഗാധികാറ്റം
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 ഷട് ത്രിംശസ്ത ബകം----വിദ്രവ്വധികാരം
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-">Chapter 12: ഷട് ത്രിംശസ്ത ബകം----വിദ്രവ്വധികാരം<a class="headerlink" href="#chapter-12-" title="Permanent link">&para;</a></h1>
+<h2 id="121-">12.1 ഷട് ത്രിംശസ്ത ബകം----വിദ്രവ്വധികാരം<a class="headerlink" href="#121-" title="Permanent link">&para;</a></h2>
+<p>ഷട് ത്രിംശസ്ത ബകം----വിദ്രവ്വധികാരം</p>
+<p>165.</p>
+<p>പാതപിര്ദധി.</p>
+<p>കുരുന്നോട്ടത് പോ വിഷമോ ഭൃശാത്ത-</p>
+<p>അഥ ധൌതതരൈസ്ലംഖെകവ പാ</p>
+<p>ശ്ചിത്യോത്ഥിതോ വാപി വിചിത്രപാകീ</p>
+<p>നവനീതൈരപി ലേപയേദ്'ധുവം.</p>
+<p>ഫന്ന</p>
+<p>വാതോദ് പോ പിദ്രധിരേപതയ്ര</p>
+<p>അരായാൽ, പോറൽ, അത്തി, ഇത്തി, കല്പാൽ, ഇവയുടെ</p>
+<p>വാതഘുഭ്രതൌഷധിതൈലഹവ്വൈം.</p>
+<p>തൊലി നെയ്യിൽ അരച്ഛതേക്കയോ, വളരെപ്രാവശ്വം അവത്തി</p>
+<p>ലിമ്പേട്വസാഭിശ്ച സുഖോഷ്ണയോഗൈഃ</p>
+<p>ച്ചനെയ്യ് തേക്കുമയോ പെണ്ണനെയ്യ് തേക്കുകയോ ചെയ്യു. വിദ്രധി</p>
+<p>പേയം ച ദിങ്മുലപുനർനവാണാം</p>
+<p>ശമിക്കും.</p>
+<p>ശ്രീദേവദാവ്യാരഭയാപുരാഭ്യാ-</p>
+<p>കഫവിദ്രധി.</p>
+<p>മേരണ്ഡതൈലേന പ വാതജാതേ.</p>
+<p>ഫന്.</p>
+<p>ശീതശ്ശരാവപ്രതിമോട്ടതിപാണ്ഡു-</p>
+<p>സ്റ്റിഗ്ലോട്ടപ്പിഡോടപി ചിരോത്ഥിതശ്ച കറുത്തോ ചുവന്നനിറത്തിലോ സമമല്ലാതെയോ ഇരിക്കം, വ</p>
+<p>ചിരപ്രപാകീ കഫവിദ്രധിശ്ച ളരെ വേദന, വിചിത്രമായ ഉത്ഭവം, വിചിത്രമായ പഴുപ്പ്, ഇവ</p>
+<p>മാസാച്ചികിത്ത്വസ്സനുപീതശുക്ഷം. പാതവിദ്രധിയുടെ ലക്ഷണമാണു്. അതിന്നു് പാതഹരങ്ങളായ ഔഷധികഠാകൊണ്ട് ഉണ്ടാക്കിയ തൈലം, നെയ്യ്, പസ, (നെയ്പ</p>
+<p>തണുത്തും വലുതായിട്ടം വെളുത്തും സ്റ്റിദ്ധമായും വേദനകും ല) ഇവ ചെറുചൂടെ പുരട്ടക, ദശമുലം തമിഴാമവേത്,</p>
+<p>റഞ്ഞും, ഇരിക്കുന്നത്ര് കഹവിദ്രധിയാണു്. ഇത്ര് വല്ലിക്കുന്നതിനും</p>
+<p>എവള</p>
+<p>പഴക്കുന്നതിനും വളരെക്കാലം വേണ്ടിവരും. അപ്പമായും മഞ്ഞനിറ ത്തിൻവേത്, ദേവതാരം, കടുക്ക, ഗുഗ്രമു ഇവ പൊടിച്ച്</p>
+<p>ത്തിലോ വെളത്തനിറത്തിലോ ഇരിക്കുന്നതും ആയ വിദ്രധികാരം ഒ -ണക്കെണ്ണയിൽ സേവിക്കു; വാതവിര്ദധി ശമിക്കം.</p>
+<p>രു മാസം കഴിഞ്ഞിട്ട് ചികിത്സിച്ചാൽ മതിയാകം</p>
+<p>പിത്തവിദ്രധി.</p>
+<p>തച്ചികിത്സ.</p>
+<p>ഔദ്യബരാഭോ ജപരദാഹയുക്തഃ</p>
+<p>ഇഷ്ടകാഭിരഥവാ സികതാഭിർ-</p>
+<p>ശ്വാവോടയണ്ട ക്ഷിപ്പഭവപ്രപാകീ</p>
+<p>ഗോമയേന തുഷയാ ഗവി നീരൊം</p>
+<p>പിത്തോദ്ഭവോ വിദ്രധിരേവ തത്ര</p>
+<p>പേഷിതാഭിരലമേകതമാഭിഃ</p>
+<p>ത്രിപ്പച്ചിവാമാക്ഷികമാശു ഖാദേൽ.</p>
+<p>സ്വേദയച്ചു കഹവിദ്രധിമാശ്ര. അത്തിപ്പഴംപോലെയും ജചരം, ചൂട്ട്,ഇവയോട്ടക്കടിയും ഇരി</p>
+<p>ഇഷ്ടികപ്പൊടി, മണൽ, ചാണകം, ഉമി ഇവയെല്പാംപ്പടി ക്കുന്നതും കരുവാളിച്ചോ ചുവദന്നാ ഇരിക്കുന്നതും വേഗത്തിൽ പഴ</p>
+<p>ഗോമൂത്രത്തിൽ ഇട്ട് തിളപ്പിച്ചു് വിമർപ്പിക്കക; കഫറ്പിര്ധി ശ .കുന്നതും ആയ വിഗ്രധി പിഞ്ഞമുമാണു്. ഇതിന്നു്, ത്രികോല്പക്കൊന്ന</p>
+<p>ചിക്ഷം. കട്ടക്കു ഇവ പൊടിച്ച് തേനിൽ സേവിക്കണം.</p>
+<p>കുഷായം.</p>
+<p>പരുണത്രിഫലാദശമ്മലശ്രതം</p>
+<p>കഷായം.</p>
+<p>ബഹുപത്രസമം പുരമുത്രയുതം</p>
+<p>ത്രിപ്പൽകലുംയുക്കം ഫലാനാം ത്രയസ്ത</p>
+<p>കഹ്മവിദ്രധിനാശകരം വിദിതം</p>
+<p>കഷായം പിബേദ്വിശ്രധൌ പിത്തജാതേ.</p>
+<p>വരചൈദ്വഗണൈൽദിതം പിബതം.</p>
+<p>ത്രികോല്പക്കൊന്ന അരച്ച് ത്രിഫലക്കഷായത്തിൽ</p>
+<p>കലക്കി</p>
+<p>നീർമരുതിൻതൊലി, ത്രിഫല, ദശമുവം, മുതങ്ങതൊലി, ംസേപിക്കു; പിത്തവിദ്രധി ശമിക്കം.</p>
+<p>.ഇവ ചതച്ച് ഗോമൂത്രം ചേത്തു കഷായംവച്ച് ഗുറ്റലു മേമ്പൊടി:</p>
+<p>ലേപനം.</p>
+<p>ചേത്ത സേവിക്കും; കഫവിദ്രധി ശമിക്കം.</p>
+<p>ഫ്പതകല്ലപിതപഞ്ചവല് ക്കലൈ-</p>
+<p>ആമവിദ്രധി.</p>
+<p>രഥവാ ഗവ്വപ്പുതൈസ്സഹസ്രധാ</p>
+<p>ദോഷാപ്രവൃത്ത്വസചപ്പാദ്വാ യത്ര സാമം ച തം വദേൽ</p>
+<p>ഗോധ്മമ്മപമുദ് ഗാഭിർഷ്യതപിഷ്ടൈവിലേപൗൽ.</p>
+<p>ഷ്ട് ത്രിംശസ്ത ബകം—വിദ്രധ്വധികാരം</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി 166</p>
+<p>167</p>
+<p>രക്തജ്മായ വിരുധി. ദോഷം വെളിക്കു പ്രവത്തിക്കാതിരിക്കും, ഉറക്കം ഇല്ലാതിരി ക്കുക; ഇത്ര പഴക്കാത്ത വിദ്രധിയുടെ വക്ഷണമാണ്. ഗോതന്മു്,</p>
+<p>ക്ലണ്ട്രൈസ് ഫോൈം സംവതസ്കീവ്രദാഹം</p>
+<p>ശ്വാവസ്ത ദചത്തീപ്രപീഡാസ്മേതഃ യവം, ചെറുപയറ്റ്, ഇവ അരച്ച നെയ്യിൽ ചാലിച്ചതേക്കും; അ പക_വിദ്രധി ശമിക്കം.</p>
+<p>രക്തോദ്ഭ്രതോ വിദ്രധിഃ പിത്തവദ്വാ</p>
+<p>വൈള്യസ്തുഭചർ സം.ചികിത്ത്യസ്ത തസ്മാൽ.</p>
+<p>തച്ചികിത്സ.</p>
+<p>. കറുത്ത പൊള്ളപ്പകറാ, കഠിനമായ ചൂട്ട്, കരുവാളിച്ചനിറം,</p>
+<p>സവേസവാരൈം കൃശരാഭിരാമ-</p>
+<p>വലിയവേദന, പിത്തവിദ്രധിയുടെ വക്ഷണം കാണക ഇവ രക്ത</p>
+<p>സമുദ്ഭവം വിദ്രധിമാശു വൈദ്വഃ</p>
+<p>വിദ്രധിയുടെ ലക്ഷണമാണു്. ഇതിനാ പിത്തവിദ്രധിക്കു വിധിച്ച</p>
+<p>തഥാ പയോഭിഃ കില പായസൈർവാ</p>
+<p>വിശേഷതഃ സേചദ്വ വിരിക്തയേച്ചു.</p>
+<p>ചികിത്സചെയ്യണം.</p>
+<p>ആര്യന്തരവില്ലപ്പി. നണ്ണിറച്ചിയോട്ടപ്പടിയ എറ്റംഭച്ചാറുകൊണ്ടോ; പാലുകൊ</p>
+<p>അസാത്ത്വഗുപ്പന്നറിരുന്നും ണ്ടൊ; പായസംകൊണ്ടോ സോദിപ്പിച്ചു വിരേചിച്ചാൽ ആമജ</p>
+<p>ശാകാപ്പദ്ദേണ്ട്രൊന്നെ സംഭവാംതാൽ മായ പിദ്രധി ശരിക്കം.</p>
+<p>ദോഷാ വിദാഹീനി മലാവി ഗരപാ</p>
+<p>സന്നിപാതജമായ പിദ്രധി.</p>
+<p>ചിരാച്ചിതാ വിദ്രധിമന്തരോപ നാനാപണ്ണങ്ങാകരോട്ടതിവിഷമഃ സ്രാവശ്ച ഫാടാലകഃ</p>
+<p>കുയ്യ്യ വല്ലീകനിഭം ഇദ്ദേ . പ പാകം യാതി തഥൈവ യസ്ത വിഷമഃ കാലാ ച്ച ദോഷത്രമൈഃ</p>
+<p>വസ്കർമ്മുഖേ വാപി തബെറവ നാളെം സംഭൂതം ചെല്പ വിദ്രധിം ഗദ്ഹരൈയ്യോഗൈർഭുതം നാശയേ-</p>
+<p>കുറ്റെ സമാ വംക്ഷണ സേവാല് റ്റുകം. ന്നാനാദോഷനികായനാശനപരോ പ്വദ്ധോ ഭിഷഗ്ഭ്രപതിഃ ൨൨</p>
+<p>യുഗ്മേപി പ്ലീഹ്നി പ്രധിക്കം വ സംഘം പലനിറം ഉണ്ടായിരിക്കും; വേദനു പൊങ്ങിയും താണം ഇ</p>
+<p>Omega, Omega</p>
+<p>എട്ടുപ്പഫോ ക്ലോമ്നി കുടക്കാ ക്രെ രിക്കുക; അല്പമായും മഞ്ഞനിറത്തിലും വെളുത്തം ചലം ഒഴുകുക;</p>
+<p>ബാഹ്വക്രമവ്വാധിചികിംസിക്കവി അററം ഉയന്നിരിക്കക; ചിലപ്പോറം പഴക്കയും ചിലപ്പോറം പഴു</p>
+<p>കയ്യാച്ച തൽസ്ഥാനവിശേഷദിംഗം ക്കാതിരിക്കയും ചെയ്യുക; ഇത്ത് തിഭോഷകോപത്താൽ ഉണ്ടായ</p>
+<p>മത്ര ബ്രവേ യേന വിനിശ്വത്ത്യം സ്വ. വിദ്രധിയുടെ ലക്ഷണമാണു്. ഇതിനെ ത്രിദോഷകോപശമന ങ്ങളായ ഔഷധങ്ങറ്റകൊണ്ട് ചികിത്സിക്കണം.</p>
+<p>ഗ്രദേ വായുരോധസ്ത വന്നെം . ച ക്രചര്റം</p>
+<p>ഭവേന്മത്രതോ നാഭിന്റെ ചാതിഹിക്കാ</p>
+<p>തുഗന്തുകവിദ്രധി.</p>
+<p>ഭവേച്ചേത്തു കുക്ഷെം പ സാദടാപവായും ത്തൈസ്റ്റെ മദാവൈരഭിഹത്തരേ പത്യ്യഹീനക്ഷതേ ചേ-</p>
+<p>പ്രകുപ്പോച്ചു വൈ വംക്ഷണേ ചേത്തഭാനീം ദ്വായും സംസ്ഥം ക്ഷതജമസകൃൽ പിത്തദ്ദനം കരോതി.</p>
+<p>വപ്പ</p>
+<p>കടീപപപ്പുയോർവൈ ഗ്രഹോ വിദ്രഡൌ വാ എണ്ണാ ഭാനോ ജനം അന്വ ഖദാ ജാതര്മേറ്റായ്ക്കോ2ഡെം</p>
+<p>തനാ റ്റിഞ്ഞോം പാഗ്രവഗങ്ങാ ചെല്പം ഘ്വാതോ പൈ വിദ്രധിഗദ അഫ്രോ പിത്തവൽ സംചികിത്സും.</p>
+<p>ഭവേൽ പ്ലീഹ്നി ചോച്ചുപാസരോധോ നരസ്വ തടി, മൺകട്ട മുതലായവകൊണ്ടോ ആയുധംകൊണ്ടോ മുറി</p>
+<p>പകാമന്ത്ര സപ്രാംഗകേ ദുർഗ്രാറശ്ച. വേററതിനുശേഷം അപത്ഥ്വം അചരിക്കയാൽ വായം, ആ മുറി</p>
+<p>എദി പ്രോത്ഥിതഃ കാസകാരീ ച തദചൽ - വിൽ ഇരുന്നു് പലപ്രാവശ്വം രക്തത്തേയും പിത്തത്തേയും ഇളക്കം.</p>
+<p>ഭവേൽ ക്ലോമ്നി ജാതേ തു തോയം പിബേച്ച ഞ രോഗിക്ക് തണ്ണീർദാഹം, ജചരം, ചൂട്ട് ഇവയുണ്ടായിരിക്കയും</p>
+<p>ഭവേദചിദ്രയൌ നാഭിതശ്വോദ്ധ്വജാതേ ചെയ്യം. ഇതാണു് ആഗന്തുകവിദ്രധി. ഇതിന്നു് പിത്തവിദ്രധിക്ക്</p>
+<p>പികാരസ്ത്രതിശ്ചോർദ്ധചതോട്രധസ്ത ജാതേ... പറഞ്ഞിരിക്കുന്ന ചികിത്സകരം ചെയ്യണം.</p>
+<p>ഷട് ത്രിംശസ്തബകം—പിദ്രധ്വധികാരം</p>
+<p>169</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി 168</p>
+<p>ശുതന്തു നീരേശജപല്യംലാനാ-</p>
+<p>അധസ്കാൽ സ്രവേണാഭിഷ്കോർദ്ധചം തഥാചാ-</p>
+<p>മന്തഃസ്ഥിതം വിദ്രധിമാശു ഹന്തീ.</p>
+<p>പ്പാധസ്കാൽ പ്രവേന്മാറ്റയുഗ് മേന സള്വഃ.</p>
+<p>കാസീസം (അന്നഭേദി) കന്മദം നീർമതതിൻതൊലി ഇവ ശീലിച്ചിട്ടില്ലാത്തതും ഗുരുവും ആയ അന്നം ഭക്ഷിക്കും; വി</p>
+<p>കഷായംവച്ച ഇന്തപ്പം കായാും മനവാടിചേത്ത സേവിക്കുക. തധാന്നങ്ങറം ഭക്ഷിക്കം; ഉണങ്ങിയചീര, പൂളിയുള്ള സാധന</p>
+<p>അന്തർവിദ്രധി ശരിക്കം. ങ്ങറം, ഇവ ഭക്ഷിക്കം; ഈ കാരണങ്ങളാൽ ദോവങ്ങറം കോപി ച്ച വിദാഹികളായ മലങ്ങളിൽ പ്രാപിച്ച് വല്ിച്ച പുററുപോലെം</p>
+<p>പിദ്രധിയില്പണ്ടാകന്ന ഉപദ്രവങ്ങും. അന്തർവിദ്രധിയെ ഉണ്ടാക്കുന്നു. ഇതു ഗുദം, വസ്തിമുഖം, നാഭി,</p>
+<p>.എല് മാനം മൂത്രകൃശ്രം വരനമപി തഥാ തഷ്പ്പിക്കാജചരാള്വാം വയറ്റ്, ഒടിവുകരം, പ്പക്കകരം (പ്രധാനമായ മാംസപിണ്ഡങ്ങറം</p>
+<p>'ര്വാസം കാസോ വിദാനം പ്രഭവത് സനസാ പാകതാ ചാസ്വ പ്പീറ്റ യക്യത്ത് ഈ രക്താശയങ്ങറാം,എടയം, ക്ലോമം(രക്തക്കുഴൽ)</p>
+<p>ജന്തോം ഈ സ്ഥാനങ്ങളിൽ ഉണ്ടാകം. ഇതിന്ന ബാഹ്വവിദ്രധിയുടെ ല</p>
+<p>ബെട്ട്വൈം പ്ലാതാ ഭവന്തി പ്രബലതരഗദാ വിദ്രധേവിഷ്ണഭ്രതാ- ക്ഷണങ്ങളം ഉണ്ടായിരിക്കും. സ്ഥാനഭേദംകൊണ്ട് വിദ്രധിക്കു ല</p>
+<p>സൈസ്റ്റ്റ്റ്റൈപ്രേവ യുക്തോ ഭവതി യദി തദോപട്ടതോട്ടസാവ ക്ഷണങ്ങളം ഭിന്നിച്ചിരിക്കും. അതിനെത്തന്നെ കാണിക്കുന്നു. വിദ്ര</p>
+<p>സാദ്ധ്വ:. ന_ന_ ധി, ഗ്ലദത്തിലായാൽ പായുരോധമുണ്ടാകും. പസ്കിയിലായാൽ</p>
+<p>പയറുവീപ്പ് മുത്രകൃഷ്ടം ചരർദ്ദി തണ്ണീർദാഹം ഇക്കിറ്റം മൂത്രം പണിപ്പെട്ടപോകം. നാഭിയിപ്പണ്ടായാൽ വളരെ ഇക്കിറ്റം</p>
+<p>ജ്വരം ശ്വാസം പ്പമ വിഭാഹം പെട്ടന്നപഴ്ക്കായ ഇവ വിദ്രധി ഉണ്ടാകും. വയററിൽ ആയാൽ പൊട്ടകയും വായു കോപിക്കയും</p>
+<p>യിലുണ്ടാകുന്ന ഉപദ്രവങ്ങളാണു്. ഈ എല്ലാ ഉപദ്രവങ്ങളോടുംകൂ ചെയ്യം. ടെികളിലായാൽ അരയ്ക്കം പുറത്തും പിടിത്തം ഉണ്ടാകം.</p>
+<p>ടിയ വിദ്രധി അസാദ്ധ്വമാണു്. പ്പക്കകളിലായാൽ പാർശചഭാഗങ്ങറം ചുരുങ്ങും. പ്പീഹയിലായാൽ ഉച്ചുപാസത്തിനു് തടവുണ്ടാകും. എദയത്തിലായാൽ അംഗങ്ങറം</p>
+<p>വിദ്രധിയുടെ സാദ്ധ്വാസാദ്ധ്വത്വം. തോറും വേദനയും ചുമയും ഉണ്ടാകും. ക്ലോമത്തിൽ ഉണ്ടായാൽ</p>
+<p>അധഃസ്രതോ വിദ്രധിരേപ സാദ്ധ്വോ കൂടക്കുടെ വെള്ളംകുടിക്കും. നാഭിയുടെ മേൽഭാഗത്ത്</p>
+<p>ഉണ്ടായു</p>
+<p>ഭവേദസാബ്വോദ്ധ്വമുപേസ്ത്രശ്ച വിദ്രധിപൊട്ടിയാൽ മേൽഭാഗത്തുടെ ചലംവരും. നാഭിയുടെ ൽ</p>
+<p>എന്നാഭിവസൂച്ചദ്ഭവമേവ ഹിത്പാ ധോഭാഗത്തു് ഉണ്ടായ വിദ്രധിപൊട്ടിയാൽ താഴക്കുടെ ചലംവരും</p>
+<p>ഹ്വറ്റ്വേഷ് ബാഹ്വസ്ര തിരപ്പസാല്വാ.</p>
+<p>02-0- നാഭിയിൽ ഉണ്ടായ വിദ്രധിപൊട്ടിയാൽ മേൽഭാഗത്തുടെയും താ</p>
+<p>യക്കതി പ്ലീഫ്നി ച ക്ലോമ്നി ജാതോ ഹ്വന്വത്ര വിദ്രധിഃ ഴക്കുടെയും ചലംവരും.</p>
+<p>തത്ര തത്രാശു ശസ്ത്രേണ കുയ്യാൽ ബാഹ്വസ്രതിം ബുധഃ</p>
+<p>തച്ചികിത്സ.</p>
+<p>സാദ്ധ°മാനം ബദ്ധമുത്രം ബഹുപ്പതരത്തും ഫരർദ്ദിപ്പിക്കാതൃഷാത്തം</p>
+<p>പാഠാമുലം തണ്ഡുലാംബൂപ്രപീതം</p>
+<p>ത്വക്തചാ സമ്പഗ് ഭിഷഗ് വാ ജയതി ച നിതരാം പഞ്ചകം വിദ്ര-</p>
+<p>അന്തർജാതം വിദ്രധ് ം ക്ഷൌദ്രയക്തം</p>
+<p>(ധീനാം</p>
+<p>ഹന്തി പ്രായോ നാന്വഥാ യോഗവിദ്ഭി-</p>
+<p>ര്ചാസാപ്യം സന്നിപാതപ്രഭവമപി തഥാ ചാമജം ശോഫയുക്തം</p>
+<p>സ്റ്റപ്പെത്ക്കം ക്വാഥമേതൽ പ്രസിദ്ധം.</p>
+<p>ത്വാജ്വം രോഗം വിശേഷാടപി വരഭിഷജാം സമ്മതം സവതായി. പാടക്കിഴങ്ങ് അരിക്കാടിയിൽ അരച്ഛകലക്കി കുടിക്കുക. അ ന്തർവിദ്രധി ശമിക്കം ഇതിനു മററ്റ ചി.ചിത്സ കാണുന്നില്ല.</p>
+<p>നാഭിക്കു താഴെ ഉണ്ടാകുന്നതും ചീഴ്പോട്ട് ഴെകുന്നതും ആ</p>
+<p>യ വിദ്രധി സാദ്ധ്വമാകുന്നു. നാഭിയുടെ മുകളിൽ ഉണ്ടാകുന്നത്തം ക്വാഥം എല്ലാ വെദ്യന്മാരും സമ്മതിച്ചിട്ടുള്ളതാണു്.</p>
+<p>മേൽപോട്ട് ഒഴുകുന്നതും ആയ വിദ്രധി അസാദ്ധ്വമാണും എദയം</p>
+<p>രുന്യതോഗം.</p>
+<p>നാഭി വസ്കി ഈ സ്ഥാനങ്ങളിലല്ലാതെ യക്ടത്ത്ക് പ്ലീഹ ക്ലോമം മു</p>
+<p>സഹിംഗ്രകാസീസശിലാജതുനാം</p>
+<p>തലായ മറ്റുസ്ഥാനങ്ങളിൽ ഉണ്ടാകന്ന വിദ്രധി പുറത്തു പൊട്ടി</p>
+<p>സസൈന്ധവാനാം ച രജസ്സമേതം</p>
+<p>171</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി</p>
+<p>സപ്പതിംശസ്ത ബകം----പ്രബാധികാരം 170 യാൽ അസാഭ്ധ്വമാണു്. മററു സ്ഥാനങ്ങളിൽ ഉണ്ടാകുന്ന വിദ്രധി</p>
+<p>പ്രണപ്പറിത്രവം. ശസ്ര്രംകൊണ്ട് കിറിക്കുയണം. വയറുവീപ്പ് മുതത്തിനതടവു് വള</p>
+<p>ഭവേദേകഭേശസ്ഥിതോ യത്ര ശോഫോ രെ വേദന ഫരർദ്ദി ഇക്കിറ്റം തണ്ണീർദാഹം ഇവയുള്ള വിദ്രധിയും</p>
+<p>പ്രണാനാം ഭവേൽ പൂവ്രുപസ്ത തത്ര അസാദ്ധ്വമാണു്. അഞ്ചുവിദ്രധികഠം സാദ്ധ്വങ്ങളാണും. ശ്വാസം</p>
+<p>സശോഥം സപിണ്ഡം ഭവേത്ത് യത്തു ്ളള്ള തും സന്നിപാതജം ആമജം ഇവയും ശോഫമുള്ള തും ആയ</p>
+<p>ത്രമതം ച വൈട്ടൈർപ്രണസ്വ സിത്രപം. വിദ്രധി വിശേഷിച്ചം ത്വാജ്യമാണം“.</p>
+<p>ദേഹത്തിൽ എവിടെ പ്യാങ്കിലും ഒരിടത്തു നീത് ഉണ്ടായാൽ</p>
+<p>അത്ര് പ്രണത്തിൻെറ പൂവ്യപ്രമാണ്. നീത് ഉരുണ്ടുകൂടി കിടക്ക</p>
+<p>പിദ്രധി പിട്ടമാറിയാലുള്ള ലക്ഷണങ്ങറം.</p>
+<p>ന്നതും പ്രണത്തിൻെറ ലക്ഷണമാണു’.</p>
+<p>അശേഷസ്ത്രതേ ശോഥഹീനേ പ്രണേച</p>
+<p>പ്രണത്തിൽ പരുവ്വായവം.</p>
+<p>വിസമ്മർദ്ദിതേ നീങ്ഷതാം ഭവേച്ച</p>
+<p>നാത്രയ്ക്കം ച ശ്വോത്തരം ച ബന്ഥധാജീണ്ണം ച ശാഘ്വോദനം</p>
+<p>അകണ്ഡുത്വമേവ സ്ഫുടം വിദ്രധേശ്ച</p>
+<p>നോണ്ണ്ം സ്തിദ്ധമഥോ ടത്ര ജാംഗലപലൈർവാസ് തുകജീവന്ത</p>
+<p>നിപ്പത്തിസ്കദാ വൈള്യയുട്ടൈ പ്രദിഷ്ടാ. പഴുപ്പ് പ്രണത്തിലുള്ള നീത് ഇവ ഇല്ലാതാകക, അമത്തി</p>
+<p>വാത്താകൈശ്വ പടോവമൂലകഭറൈവഗ്ഗാലൈശ്വ കാർവേപ്പന്നൈ- യാൽ വേദന തോന്നാതിരിക്കും ചൊറിച്ചിൽ ഇല്ലാതാകക; ഇവ</p>
+<p>സ്തചദചദ്രാഡിമജൈന്നിഷേണകഭവൈ- വിദ്രധി വിട്ടമാറിയാലുള്ള ലക്ഷണങ്ങളാണ്ം.</p>
+<p>മ്മൂദ് ഗാരസൈ സൈന്ധവൈം. ഇങ്ങനെ ചികിത്സാക്രമകല്പവല്ലിയിൽ വിദ്രധ്വധികാരം</p>
+<p>അന്വൈമ്മോവരവാദിഭിർപ്രണഹമരെർഭക്ഷ്വെ-</p>
+<p>ശ്ച കാലോദ് ഒവൈം</p>
+<p>എന്ന ന_ന-ാം സ്തബകം കഴിഞ്ഞു.</p>
+<p>സദ്യോ വൈള്യവരഃ സമം ച വ്രണിനേ ദള്യാ</p>
+<p>പ്രണാരോപണം</p>
+<p>ത്വക്തപാമ്പം ദധിശാകമേവമധവാ കച്ചീരം</p>
+<p>അഥ സപൂത്രിംശസ്തബകഃ</p>
+<p>ച ഗുപ്നനകം</p>
+<p>ത്രയാസാച്ചുപയ്പൂർദിവാ ച ശൗനം ത്രാദ്യം</p>
+<p>പ്രണാധികാരഃ.</p>
+<p>സമാ മൈഗ്രനം.</p>
+<p>പഴകിയ ചെന്നെല്ലിൻചോറു് അതുസ്ലമറ്റ്രാതെയും ദ്രപത്തോ</p>
+<p>ട്ടുളുടാതെയും സ്റ്റിഗ് ലേമായും ഭക്ഷിക്കും;് ജാംഗലമാംസം വസ്ത</p>
+<p>പ്രണനിദാനം.</p>
+<p>ച്ചീര തണ്ടൻഫീര തക്കാരിവഴുതിനങ്ങ പടവലങ്ങ മുള്ളതിയില( മു ദുഹ്മാംബുഭോജനനിഷേപണക്കോട്ടതികോപാൽ</p>
+<p>ലവരിയുടെ ഇല )കയ്പൻപടവലം മാതളനാരങ്ങ ചെറുപയറിൻചാ സാരാശനാദഥ തഥാ നിയതം ച ശോഥാൽ</p>
+<p>റ്റ് ഇന്തുപ്പ് ചെറുചീര തുടങ്ങിയ, പ്രണാറരങ്ങളായ ഭക്ഷ്യങ്ങരം രക്തസ്വ) വാ പരിവിദ്ദഷണതോ നരാണാം</p>
+<p>ഇവയെല്ലാം പ്രണരോഗിക്ക് പത്ഥ്വമാണു്. മരപ്പളി തൈത് ഇല</p>
+<p>ക്കറി പാൽ ഗ്രതത്വമുള്ള ചോറ്റ് ഇവയും അയാംസത്താൽ നീത ദുഷ്ടപ്പണപ്പവേകാരണമുക്തമാള്ലൈം.</p>
+<p>ണ്ടാവാനിടയുള്ള തുകൊണ്ട് ആയാസവും, പകലുറക്കം, മൈഗുനം ദുഷ്ടമായ വെള്ളം ഭക്ഷണം ഇവ ഉപയോഗിക്കു;</p>
+<p>പളരെ</p>
+<p>ഇവയും പ്രണരോഗിക്ക് അപത്ഥ്യമാണു്. കോപിക്കും കട്ടിയുള്ള സാധനം ഭക്ഷിക്കുക നിത്വമായി</p>
+<p>നീത് ഉണ്ടായിരിക്കുക; രക്തം ദുഷിക്കും, ഇവ ദുഷ്ടവ്യണങ്ങാം ഉണ്ടാക്</p>
+<p>ദിവാസചാപാൽ ഭവേദ്രാഗഃ</p>
+<p>ശോഥശ്ചായാസതോ ഭവേൽ ന്നതിനുള്ള കാരണങ്ങളാണം”.</p>
+<p>നാന് തിനാവന് ബുയാകന്നാനാനും</p>
+<p>110</p>
+<p>ചികിത്സാക്രമകല്പവല്ലി 172</p>
+<p>ക്ഷംബകശേചതകതിന്ദുകാനാം</p>
+<p>ലോധ്രടുനന്ദീഭുസുബാദരാണാം. മൈഗുനാച്ച പ്രണീ സദ്വഃ</p>
+<p>പ്ലക്ഷസ്വത്രഷ്ട്രീമധുയപ്പികാനാം സൂഷ്യജസ്വ ഗ്രഹം പ്രജേൽ.</p>
+<p>ഭല്ലാതബ്രഹ്മശ്നുപല്പവാനാം പകലുറങ്ങിയാൽ പ്രണത്തിനു ചുവപ്പം ആയാസത്താൽ നീ</p>
+<p>സ്പ്രോധകാദേർഗ്ഗണ എഡ് ഉക്കോ രും, ഉണ്ടാകും. ചൈപ്പനത്താൽ വ്യണരോഗി പെട്ടെന്ന് മരിക്കാ</p>
+<p>0 مے</p>
+<p>പ്രണ്വസ്സ ഭാഹഘുഭഗോത്ഥരോഗേ. അതിനാൽ ഇവയെല്ലാം പ്രണരോഗി</p>
+<p>ഉപേക്ഷി</p>
+<p>പേരാൽ അത്തി ഇത്തി അരയാൽ തൊവൽരണ്ടും, ആററുവ നരം മതി.</p>
+<p>ഞ്ചി കടമ്പു് വെൺകടമ്പു് പനച്ചി പാച്ചോററി ചിററരയാലു് ക്കണം. ബന്ധനാപ്രണശുദ്ധിഃ സ്വാ-</p>
+<p>ലന്ത വാളൻപൂളി ഇവയുടെ തൊലി ഇരട്ടിമധുരം ചേക്തെ പ്ലാ</p>
+<p>ശിൻതളിങ് ഇവ ന്യഗ്രോധാദിഗണമാണും. ഇത് പ്രണത്തിന ന്മൂദുതചം ചോപഗച്ചുതി</p>
+<p>ഹിതവും പൂടിനെക്കുളയുന്നതും യോനിയിൽ ഉണ്ടാകുന്ന രോഗ രോഹത്വപി പ്രണസ്സദ്വ- സൂസ്മാൽ പൂവ്ം ച ബന്ധയേൽ.</p>
+<p>ത്തിനും എകുന്നും ഈ ഗണത്തിന്റെ മരുന്നുകാറം ചത</p>
+<p>ച്ചിട്ട് കമ്പായംവച്ച് സേവിക്കയും ധാരതൊഴക്കുകയും ചെയ്യാം. പ്രണം കെടുന്നതുകൊണ്ട് പ്രണശുദ്ധിയും മുദുത്വവും ഉണ്ടാ</p>
+<p>ഞ്ഞകടാതെ ഇവ പൊടിയായും കല്യമാന്തി എണ്ണകാച്ചിയും മററും പ്രഹം ഉണങ്ങായും ചെയ്യും. അതിനാൽ അദ്ദ്യമായി വ്ര കുറ.</p>
+<p>പലവിധത്തിലും ഉപയോഗിക്കാം. ണം മൂടിക്കെട്ടിവയ്കുണം.</p>
+<p>പ്രണാവസ്ഥാ (അമപ്രണലക്ഷണം.)</p>
+<p>പ്രണം കെട്ടാനുള്ളവിധി.</p>
+<p>മന്ദോഷ്ണതാല്പത്വമഥാത്ര ശോഥേ നുഗ്രോധകാദേമ്മുദ്ദിശ്ച പഞ്ഞെ-</p>
+<p>കാഠിന്വുമേവ തചചി വണ്ണസാമ്വം രാച്ചുറ്റ്റു പൂറ്റും ച പ്രണം പ്രബദ്ധ്ന്വാൽ</p>
+<p>ക്ജശ്ച മാന്ദ്വം ഖലു തത്ര ചേദ്വോ നിബന്ധനാദ്ഭഗ്നവിചൂണ്ണിതാനി</p>
+<p>എാമപ്പണാനാമിതി സാധചവസ്ഥാം</p>
+<p>مے مے സംവിച്ചൂിദാന്വാശു പ്രണാനി യാനി. 👘 🍙</p>
+<p>ചൂട്ട്, നീത് ഇവ കുറഞ്ഞിരിക്കും; കുറിനത, തൊലിക്കു ഇ പ്രണം അഭ്യമായിത്തന്നെ പേരാൽ മുതലായവയുടെ മുദുപത്ര</p>
+<p>ല്യമായ നിനം വേദന കുറഞ്ഞിരിക്കുക; ഇവ പഴക്കാത്ത നീരിൻെറ</p>
+<p>പ്രണ ങ്ങറാംകൊണ്ട് മൂടിചൊട്ടബം. ഇങ്ങനെ</p>
+<p>കെട്ടിയാൽ</p>
+<p>ലക്ഷണമാണു്.</p>
+<p>ആയി</p>
+<p>ഭൂർമ്മാംസങ്ങാം നശിച്ച് സമനിരപ്പിൽ ങ്ങളിലുള്ള</p>
+<p>പച്ചമാനപ്രണശോഥലക്ഷണം. ത്തീരും.</p>
+<p>കൃശാനുനേവ പ്രതിദഹ്യതേ യഃ</p>
+<p>രോഹന്തി ചരിന്നാന്വപി സഭ്യ ഏവ</p>
+<p>ക്ഷാരേണ യദ്വൽ പരിതപ്പതേ ച</p>
+<p>സ്റ്റായുപ്പപ്പത്താനി സിരാഹതാനി</p>
+<p>പിപീലികാഭിർബന്റഭിയ്യഥൈവ</p>
+<p>അകോ നിബ്ഡ്നീത ഭിഷഗ് പ്രണം പ്രാക</p>
+<p>സംഭശ്വതേ ഛിദ്വത ഏവ യദ്വൽ.</p>
+<p>ന്വഗോധകാദിർപ്പണഹാ ഗണോ5ഗ്രേ.</p>
+<p>സംഭിദ്വതേ വൈവ തു ശസ്ത്രപാനൈർ- ചെറിയ ഞാമ്പുകളിൽ വ്വാപിച്ചിട്ടുള്ള വ്രണങ്ങറം ഛേദി</p>
+<p>ദണ്ഡേന വാ താഡ്വത ഏവ തത്ര ച്ചാലും ഞരമ്പു മുറിയുകയാൽ പിന്നെയും മുളയ്ക്കാൻ ഇടയുണ്ടു്.</p>
+<p>പ്രപീഡ്വതേ വൈവ ശയേന ചാന്നഃ അതിനാലാണു് അഭ്യമായി പ്രണത്തെ കെട്ടണം എന്നു പറഞ്ഞത്ല്.</p>
+<p>സൂചീഭിരത്ര പ്രതിതുള്ളതേവ. ഇനിയും പ്രണനാശകമായ ന്വഗ്രോധാദിഗണത്തെ പറയുന്നു.</p>
+<p>ശോഷോട്ടപി ചോഷ്ടോങ് ഗുലിനേവ തദ്വൽ</p>
+<p>സ്വഗ്രോധാദിഗണം.</p>
+<p>പ്രപീഡ്വതേ വാ ശയനാസനേഷ്യ</p>
+<p>ന്വയോധകോദുംബുരപീതനാനാ-</p>
+<p>മശചത്ഥജംബൂദചയവഞ്ചുളാനാം</p>
+<p><em>Scan pages 92–96 of the <a href="https://archive.org/details/book-2_202507">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-14.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. പഞ്ചത്രിംശസ്ത ബകം—ഗ്ലീപദാധികാരം">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. പഞ്ചത്രിംശസ്ത ബകം—ഗ്ലീപദാധികാരം
+</div>
+</div>
+</a>
+<a href="chapter-16.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. സപൂത്രിംശസ്ത ബകം–പ്രണാധങ്കാരം">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. സപൂത്രിംശസ്ത ബകം–പ്രണാധങ്കാരം
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
