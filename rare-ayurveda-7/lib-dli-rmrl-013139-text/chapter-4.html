@@ -1,0 +1,750 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-dli-rmrl-013139-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. இரண்டாவது மாத்திரை வகைபாணி - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. இரண்டாவது மாத்திரை வகைபாணி
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">அனுபோகவயித்திய பிரம்மரகசியம் (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+கோஷாயி சுவாமிகள் அனுபோகவயித்திய பிரம்மரகசியம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+முகவுரை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. பிரம்மரகசியம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. இரண்டாவது மாத்திரை வகைபாணி
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. இரண்டாவது மாத்திரை வகைபாணி
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 இரண்டாவது மாத்திரை வகைபாணி
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. முன் ருவ து கட்டுவகைபாணி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. ான் காவது பற்பவகைபாணி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. ஐந்தாவ து செந்தாரவகைபாணி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. ஆ ரு வ து பெடிக்வகைபானி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. எட்டாவது என்னெயீ வகைபாணி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. பதிஹோவது கன்டாவிழ்தபானி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. முதற்காண்டம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. அனுபோகவயித்திய இான்டாம்பாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. மூன்ரும்பாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. நான்காம்பாகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ஐந்தாவதுகாண்டம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. அனுபோகவயித்திய அரவது கான்டம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. அனுபோகவயித்திய எழாவது கான்டம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. அனுபோகவயித்திய பிரம்மர்க சியம் எட்டாங்காண்டம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 இரண்டாவது மாத்திரை வகைபாணி
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: இரண்டாவது மாத்திரை வகைபாணி<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 இரண்டாவது மாத்திரை வகைபாணி<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>தேசிசைகாயம்.</p>
+<p>இரண்டாவ து மாத்திரை வகைபாணி.</p>
+<p>பேதிக்கி பகீரி மாத்திரை.</p>
+<p>ரசம்</p>
+<p>பலம்-வ</p>
+<p>ரெல்லிக்கா கெர்தகம்</p>
+<p>வங்காரம்</p>
+<p>சத்திசெய்தரேர்வாளம்</p>
+<p>இந்த நான்கையும் இளீர்பிட்டு அறைத்து குண்டு மணிப்பிரமாணம் மாத்திரைசெய்து கிழகிலாக்கி புட்டி யில் வைத்துக்கொள்ளவும் (சு) மாதத்து குழர்தைகட்கு ஒரு மாத்திரை முலேப்பாலில் உரைத்துக்கொடுக்க நாலு தாம் பேதியாகும் ஒருவபத குழர்தைகட்கு இரண்டுமாத் திரை கொடுக்கலாம் அல்லது (கற) மாத்திரையாம் பெரி யவர்களுக்கு தேனில் மூன்ற மாத்திரை கொடுக்கலாம் மினகு நீர்சாதஞ் சாப்பிடவும்.</p>
+<p>சுரத்திற்கு இஞ்சிசுரசத்தில் ஒரு மாத்திரை பெரிபவர் களுக்கு இரண்டுமாத்திரை கொடுக்கவும், பத்தியம் அரை யுப்பு புளியும் முருங்கை கத்திரிப்பிஞ்சு சேர்த்துக் கொள் ள வும்.</p>
+<p>இராத்திரிபேதிக்கு. 🤤</p>
+<p>பலம்-வ</p>
+<p>வாளம்</p>
+<p>பூரம்</p>
+<p>ரசபஸ்பம்</p>
+<p>இசபஸ்பம் செய்ய சாத்தியப்படாகிட்டால் மருர் தக் கடையில் (கால்மல்) பென்ற கேட்டால் கொடுப்பார் கள் அதைவாங்கிவர் த மற்றமூன் ற தி துசையும் ஒன்றுப்க்</p>
+<p>மாத்திரைவகைபாணி. கல்வத்திலிட்டு ஒருபிடி சாதம்போட்டு அரைத்து மிளகு பிரமாணம் மாத்திரைகளாகச் செய்து கிழலிலுலர்த்தி வைத்துக்கொள்ளவும் இராத்திரியில் சாதஞ்சாப்பிட்டு படுக்கும்போது கொஞ்சம் சாதத்தில் முழுமாத்திரையாக திரேகத்திற்குத் தக்கினவாற ஒன்ற அல்லது 2-மாத்திரை வைத்து முழுங்கிவிடவும் மூன்றுவது ஜாமமுதல் பேதியா கும் திரேகத்திற்கு அலுப்போத காலேயில் சூப்புசாதம் சாப்படவும்,</p>
+<p>பே தமாத் திரை.</p>
+<p>சக்கு</p>
+<p>சிங்கம்</p>
+<p>தப்பில</p>
+<p>பூரம்</p>
+<p>மிள கு</p>
+<p>வாளம்</p>
+<p>இர்த ஆறத்துக்களில் வாளத்தைமாத்திரம் உற-பலம் பெடுத்துக்கொள்ளவும், மற்ற ஐந்த தினுசுகளேயும் சம மாய்க்கலர்து ஐர்துங் உட்பட (கவ) பலம் கிறத்து ஆற வகையும் ஒன் அபட கல்வத்திலிட்டு (ாடுய) எலுமிச்சம் பழ ரசம்விட்டு அரைக்கவும் ரசம் கொள்ளாவிட்டால் அப் போதைக் கப்போது உலர்த்தி பிறகுசார்விட்டு அரைத்து இப்படியே தொசம் பூர்த்தியான பிறகு மிளகுபிரமாணம் மாத்திரைகள்செய்து கிழலில் உலர்த்தி புட்டியில் வைத்துக் கொள்ளவும் வெக்கீரில் இரண்டு மாத்திரைசாப்பட பேதி பாகும்.</p>
+<p>(பத்தியம்) கத்திரி, முருங்கை, அவரை, இரைச்சி, சூப்பு ஆகும், அர்தியில் மிளகு, சுக்கு, கியாழம் பேதி யதிக மானல் மோர்சாதஞ் சாப்படவும்.</p>
+<p>சுகபேதிமாத்திரை.</p>
+<p>ரல்லதெலத்தில்ஊரிய கோதியிரவை</p>
+<p>பலம்-கவ</p>
+<p>சுத்திசெய்த முளேகீக்கியவாளம்</p>
+<p>பூரம்</p>
+<p>சுக்குத்தாள்</p>
+<p>அறுபோகவலத் பெட்.</p>
+<p>இவைகளேக் கல்வத்திலிட்டு இரண்டுபலம் பன்ளீர் பிட்டு அரைத்த பயறபோல் மாத்திரைசெய்த கிழசி அலர்த்தி வைத்துக்கொள்ளவும் (அறுபானம்) குழந்தை களுக்கு முலைப்பா விலும்,பெரியவர்களுக்கு சோம்பு தொட்சி சுக்கு இந்தகியாழங்களில் திரேகதிடர்தெரிந்த இரண்டு அல்லது மூன் அமாத்திரை கொடுக்கவும் மனக்களிப்புடன்)</p>
+<p>JAY சுகுணமாய்பேதியாகும். —</p>
+<p>குழந்தைகட்கு தித்தீப்புபேதி.</p>
+<p>தொட்சப்பழம்</p>
+<p>பலம்-த s p s cm D</p>
+<p>கடுகுரோகணி</p>
+<p>சுத் திசெய்தவாளம்</p>
+<p>சுக்கு</p>
+<p>ஒமம்</p>
+<p>மிள கு</p>
+<p>இவையெல்லாம் கல்வத்தில்போட்டு பசும்ரெய் பலம்உ புததேன் பலம்-எற, கொஞ்சங் கொஞ்சமாப்கிட்டு (ச) ஜாமம் அரைத்து கல்ஜாடியில் வைத்துக்கொள்ளவும், குழந் தைகளுக்கு ஒருகாசியளவு பெடுத்த அரிசி அடையில் சிக்கொடுக்கவும் பேதியாகும், பெரிபவர்களுக்கு காலனு பிடை சாப்படவும் பேதி பதிகமாகுல் மோருசாதடிசாப் படவும், இசாபத்தியம், சாபாட்சை வசம்பு கியாழம் Garmanaju.</p>
+<p>குழந்தைகளுக்கு மாந்தமாத்திரை.</p>
+<p>sis dırsala_-</p>
+<p>இப்பில</p>
+<p>மிளகு</p>
+<p>ஒமம் sbg@srsmf</p>
+<p>வாய்கினங்கம்</p>
+<p>மாத்திரைவகைபாணி.</p>
+<p>பெருக்காயம்</p>
+<p>ഷി ഭങ്ങി െ____</p>
+<p>இர்தப்பு</p>
+<p>ரோவாளம்</p>
+<p>இர்தபத்துவகையும் சேர்த்து கல்வத்திலிட்டு உத்தா மணி சார்விட்டு அரைத்து குண்டுமணிப்போமாணம் மாத் திரைசெய்த கிழலிலாத்திவைத்துக்கொள்ளவும். (இதற் கனபானம்) அகத்திக்கிரையை வதக்கி சார்பிழிர்து அதில் ஒருமாத்திரை அல்லது (கற)மாத்திரையாககொடுக்கலாம். கலிபானமுருக்க யிலேயை வதக்கி அதின் ரசத்திலும் கொடுக் கலாம்.</p>
+<p>தீரும்வியா தகள்.</p>
+<p>அள்ளுமார்தம், முக்குமார்தம், சாம்இதுகள் திரும். இரண்டொருதகுதி வலசுத்தியாகும். பத்தியம் புளிரீக்கவும். * மருந்து கூட்டும்போது ஆமையோட்டை மாத்திரம் உத்தாமணிச் சாற்றில் ஒருாத்திரி பகல் ஊாவைத் தெடுத்து சேர்த்துக்கொள்ளவும்.</p>
+<p>வீ சஞ்சீவிமாத்திரை.</p>
+<p>வீரம்ற-பலம் வாங்கி வவத்துக்கொண்டு கெட்டி மிளகு பலம்-ரு, கொண்டுவர்த அரைபடி ஐலத்திலிட்டு அடுப்பிலே ற்றி கியாழம்வைத்து கால்படியாக சண்டவைத்திரக்கு அர் தக் கியாழத்தை ஒருபுட்டியில் வடிகட்டிக்கென்டு அந்த யிளகை இரண்டுபங்காக்கி ஒருபங்கெடுத்து வீரத்துடன் கலர்து கல்வத்திலிட்டு தை கியாழத்தையிட்டு பதிறைற ஜாமம் அரைத்த உளுக்துப்பேரமாணம் மாத்திரைசெய்து கிழலிலாத்தி புட்டியில்போட்டு வைத்துக்கொள்ளவும்.</p>
+<p>(அனபானம்) இஞ்சிசுரசம் தேன் மிதுகளில் சொடுக்க லாம், ஜன்னியைச்சார்ந்த சுரங்களுக்கு முலேப்பாலில் கொடுக்கலாம், திரேகத்திற்கு தக்கினவாற ஒன்ற அல்லது இரன்ம மாத்திரை கொடுக்கவும் (சுச) காய்ச்ச லுங் சேழ்க் கும் இச்சாபத்தியம்.</p>
+<p>அனபோகவயித்தியம்.</p>
+<p>ഇன்னிபா தவை எவம்.</p>
+<p>கிராகமீடை-உற</p>
+<p>റെപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ് കംപ്പ</p>
+<p>ธุญษาสิ</p>
+<p>وےک ysio</p>
+<p>எத்தம்</p>
+<p>சுத்திசெய்தவாளம் இர்த ஆறுவகையுக் கல்வத்திலிட்டு வெர்நீர் விட்டரைத்து மிளகுப் பிரமானம் மாத்திரைசெய்து நிழலில் உலர்த்தி புட் டியிற்போட்டு வைத்துக்கொள்ளவும், (இதற்கு அதுபானம்) சக்குகிபாழம் முலேப்பால் தேன் இந்தமூன்றில் எதிலாகிலும் ஒருமாத்திரை அல்லது இரண்டுமாத்திரை திரேகதிடமும் ரோய்மார்க்கத்தையும் அறிந்து கொடுக்கவேண்டியது இச் சாபத்தியம், சீதளபதார்த்தம் தள்ளவும்</p>
+<p>எலா தமாத்திரை.</p>
+<p>ல்வுங்கம்</p>
+<p>கோரைக்கிழங்கு</p>
+<p>ஏலக்காய்</p>
+<p>அதிமதுரம்</p>
+<p>வெட்டி வேர்</p>
+<p>வெள்ளேக்கடுகு</p>
+<p>தேவதாரி</p>
+<p>சடாமாஞ்சி</p>
+<p>சந்தனத்தாள்</p>
+<p>ான் ஒரிவேர் தொட்சப்பழம்</p>
+<p>F 5 (5)</p>
+<p>கோரோஜனம் தாளிசப்பத்திரி கலப்பனங்கிழங்கு</p>
+<p>இலுப்பைப்பூ கடுகுரோகளி அரிதிதப்பில்</p>
+<p>இந்தத் ஹசுகள் வகைக்கு (கவ) விராகனிடையாக வாங்க பொடிசெய்து செவ்விளநீர்பிட்டு அரைத்து குண்டு மணிப்போமானம் மாத்திரைசெய்து கிழகிலுலர்த்தி புட்டி யில் போட்டு வைத்துக்கொள்ளவும், (இதற்கனுபானம்) இஞ்சிசாசம் அல்லது தேன் மிதுகளில் கொடுக்கவும், பத்தி யம் புளி கல்லெண்ணெய் குடுகு ஆகாது.</p>
+<p>மலஜெலகட்டுக்கு மாத்திரை.</p>
+<p>ரசகற்பூரம்</p>
+<p>LINIO - TE</p>
+<p>பூரீக்கிபனைங்கம்</p>
+<p>தமபொட்டு</p>
+<p>மாத்திரைவகைபாணி.</p>
+<p>இந்த மூன் அவகையும் ஒன் அபடக்கூட்டி தும்மட்டிக் காப்ரசத்தில் மட-ஜாமம் அரைத்து பட்டாணி பிரமாணம் மாத்திரைசெய்து வைத்துக்கொள்ளவும் (இதற்கு அனுபா னம்) சோம்பு பலம்-க, திராக்ஷி பலம்-க, இவ்கிரண்டு ந் தியா ழஞ்செய்து அதில்-க, அல்லது கற-மாத்திரை உரைத்துக் கொடுக்க உடனே மலஜெலம் உதயமாகும்.</p>
+<p>பயிரவ மாத்திரை,</p>
+<p>தப்பில</p>
+<p>சுக்கு-மிளகு</p>
+<p>லிங்கம்</p>
+<p>ெரல்லிக்காகெர்தகம்</p>
+<p>வங்கரரம்</p>
+<p>வசநாபி</p>
+<p>இர்த தினுசுகள் ஒன்றக்கு விராகனிடை-க, ஆக வாங்கி முதலாவது லிங்கத்தை கம்மாற வெற்றில்ச்சாற் றில் ந_காள் ஊறவைத்தெடுத்த அதேசாற்றில் அஞ்சுகியி ஷம் சுருக்குகொடுத்து எடுத்துக்கொள்ளவும். இரண்டாவது வசாரபியை பசங்கோமியத்தில் ஒருகா ஞாவைத்து கல்ல ஜெலத்தில்கழுவி மேல்பாணி சிவிட்டு தண்டு தண்டாக நறுக்க வெய்யலில் உலாவைத்து பிறகு எடுத்து எல்லா தி தைககளுங்கலர்து. கல்லுரலில் பிடித்து கல்வத்திலிட்டு (ாடுய) எதுயிச்சம் பழாசம்பிட்டு அரைத்த சிறப்பற மிளகுபேமாணம் மாத்திரைசெய்து பட்டியில் வைத்துக் கொள்ளவும் (இதற்கு அனுபானம்) ஜனப்புக்கு ஒருமாத் திரையும் இரண்டுமிளகையும் வெத்தில்யில் வைத்துமடித்து சாப்படவும் கழுத்துகோய், தலேகோய், ஐன்னிக்கு இந்த மாத்திரையை வதக்கின வெத்தில்சார் அல்லது முலப்பா லல் உரைத்து கலிக்கம்போடவும். பெரியவர் சிரியவர் குழர்தைகளுக்கும் பித்தகாய்ச்சல், வாதகாய்ச்சல், சிதளம், சுரம் இதுகட்கு முலப்பால் துளசு விஷ் ஹுகிரந்தி தோடை கண்டங்கத்திரி இர்தாசங்களில் ஒருமாத்திரை கொடுக்கலாம் புளிதள்ளவும்.</p>
+<p>இராமபாணக் குளிகை.</p>
+<p>பெரும்பாவக்காயைப் பிளந்த அதிதுள் வெள்ளே பாஷாணத்தைவைத்து நூல் சுற்றி பசுவின்பால் அறைபடி</p>
+<p>அறுபோகவலத்தியம். அளர்து பழசின மண்பாத்திரத்திலிட்டு அதில் நை பாவக் காபைப்போட்டு அடுப்பேற்றி பால்வற்றுமளவும் எரித்து பிறகு பாவக்காயையெடுத்த ஆரவைத்த பாஷானத்தை பெடுத்துக்கொண்டு இரதிலிங்கத்தை பாஜாணத்திற்குக் கவ சமாப்ப்பூசி வைத்தக்கொண்டு வேறபாவக்காப் கொண்டு கும் மருக்கை ஒரு ஐர மம் அரைத்து மிளகு பே மானம் மாத் திரைசெய்து கிழலி அலர்த்தி வைத்துக்கொள்ளவும் (இதற்கு அனுபானம்) சதசுரத்தற்கு வெக்கீரில் ஒருமாத்திரையிட வும், குளிர்சாத்திற்கு இஞ்சிசாசத்தில் ஒரு மாத்திரையிட வும், ஐன்னிசாத்திற்கு முலேப்பாலில் இரண்டுமாத்திரையிட வும் பத்தியம் உப்பு புளி தன்னவும்.</p>
+<p>ஜுரபாணி அல்லது முறைக்காய்ச்ச லுக்கு.</p>
+<p>சங்குபாஷானம் அல்லது வெள்ளேபாஷானத்தைக் Garme Bais gai Bai Liu Gury ja Gulluures காபைக்கீறி விரைகீக்கிவிட்டு அதனுள் இர்தபாஷாணத்தை வைத்த தல்சற்றி சில்கூடி செம்மன் கவசம்செய்த (இ) வாட்டியில் புடம்போடவும் மேல்துவி சாம்பலான மே மருக்தை பெடுத்து சாம்பலைதட்டி விட்டு அக்தபாவக்கா பு_ன் கல்வத்திலிட் டரைக்கவும் இனகாகிட்டால் வேலித்த பாவக்காப் சாறவிட்டு அதைத்த தொக்காடக்காபளவாக உருன் கடசெய்த கிழசில் உலர்த்தி புட்டியில் வைத்துக் கொள்ளவும் (இதற்கு அனுபானம்) ஒருமாத்தீரை வாயில் போட்டுக்கொண்டு மினகு கியாழஞ்சாப்படவும் இச்சா பத்தியம்.</p>
+<p>காய்ச்ச அக்கு குங்குமப்பூ மாத்திரை.</p>
+<p>gr Sisri</p>
+<p>குக்குமப்பூ</p>
+<p>சுக்கு</p>
+<p>Brig</p>
+<p>فون کو</p>
+<p>TRU'</p>
+<p>பின்கு</p>
+<p>FR son à sin</p>
+<p>மாத்திரைவகைபானி.</p>
+<p>கடுக்காய்</p>
+<p>C Sal ST Ji</p>
+<p>தான்றிக்காய் கடுகுபோகணி</p>
+<p>ெநல்கிக்காப்</p>
+<p>CarCarson</p>
+<p>இர்தப் பதினைக்குவகையில் முதலாவத குங்குமப்பூ பலம்-க, கடை கியி லுள்ள கோரோசண்பலம்-வ, மற்ற திறுசு கள் வகைக்கி அரைபலமாக வாங்கி சகலமும் ஒன் அபடுத்தி எலுமிச்சம்பழாசத்தில் ஆறு ஜாமம் அரைத்தப் பிறகு இஞ் சிரசத்தில் நாலு தாமம் அரைத்து பிறகு கண்டங்கத்திரி பழ ரசத்தில் இரண்டு ஜாமம் அரைத்து திறுப்பற பிரமாணம் மாத்திரைசெய்து கிழலில்உலர்த்தி புட்டியில் வைத்துக் கொள்ளவும் காய்ச்சலுக்குத் தக்கவா த தேன் முலப்பால் இப்பேர்க்கொற்ற அனுபானங்களிலிட சதளம் வறட்சி முத லாளவைகீங்கும்.</p>
+<p>சகலகாய்ச்ச லுக்கும் லிங்கமா த்திரை.</p>
+<p>லங்கம்(கவ) விராகனிடை, தப்பிலி (உற) விராகனிடை பசும்பால்ல் ஒரு ஜாமம் அரைத்த பய்ரளவு மாத்திரை செய்து கிழகிலுலர்த்தி வைத்துக்கொள்ளவும் வேண்டிய போது உலர்ந்த இஞ்சிசியாழத்திலிட சகலகாய்ச்சலும் கீங் கும். பத்தியம் சட்டபுளி வருத்தவுப்பும் கூட்டவும்.</p>
+<p>கோரோஜன மாத்திரை.</p>
+<p>BUTIER</p>
+<p>CarCsrgai</p>
+<p>கருஞ்சி சகம்</p>
+<p>குகம்</p>
+<p>Bissi</p>
+<p>கற்பூரம்</p>
+<p>தப்பில</p>
+<p>ஒமம்</p>
+<p>A Bussi</p>
+<p>லவுக்கம் aj is sr sr si</p>
+<p>கோஷ்டம் na Oflai ular (5</p>
+<p>Cupsmin Sman Carcorson unio-a, uppas சுகள் வகைக்குப் பலம் அரிக்காலாக வாங்கி மனத்தக்காளி ரசத்தால் ஒரு ஜாமம் அரைத்து பபறபிரமானம் மாத்திரை செய்த தேனில் ஒருமாத்திரை மிழைத்துக் கொடுக்க சுரம் சீதளம் கபங்கள் தீரும் இச்சாபத்தியம், ஜன்னிமுதலாணதற்கு ஆதந்தபயிரவமாத்திரை.</p>
+<p>நா விக்கிழங்கு</p>
+<p>Gangai</p>
+<p>ஜா தலிக்கம்</p>
+<p>சூதம்</p>
+<p>மனேசில</p>
+<p>வென்காரம்</p>
+<p>இந்ததினுசுகள் வகைக்கி கிராகனிடை-க, வாங்கி எலு மிச்சம்பழாசத்தில் இரண்டு இரமம் அரைத்த திறப்பாளவு மாத்திரைசெய்து வைத்துக்கொள்ளவும் ஜன்னிக்கு முலேப் பாலிலும், குளிர்சு தத்திற்கு இஞ்சிச்சாற்றிலும் கொடுக்கத் தீரும்.</p>
+<p>கஸ் தாரிமாத்திரை.</p>
+<p>கல்தோரி</p>
+<p>எலக்காப்</p>
+<p>குக்குமப்பூ</p>
+<p>கற்பூரம்</p>
+<p>கோரோஜண் gr Sisri</p>
+<p>பச்சைகற்பூரம்</p>
+<p>छा । कं क्विती</p>
+<p>லவுங்கம்</p>
+<p>பினரு</p>
+<p>வால்மிள்கு</p>
+<p>தப்பி</p>
+<p>கேற்கண்ட திறுசுகளில் கஸ்தாரிமாத்திரம் இரண்டு பாகனிடை மற்றதெல்லாம்வகைக்கி ஒரு பொகனிடை யாக வாங்கி லவுங்கம் கியாழத்தில் அதைத்த தெறப்பதுதே மாணம் மாத்திரைசெய்து கிழகிலாக்தி பட்டியில் வைத் தக் கொள்ளவும் தோஷம், காவரட்சி, கூறுப்பு, தல்பாரம் இவைகளுக்கு மூஃப்பாலிலிடத் தீரும், இச்சாபத்தியம்.</p>
+<p>கட்டுவா தமாத்திரை.</p>
+<p>A Dan Luis</p>
+<p>கு ோசானி</p>
+<p>ஒமம்</p>
+<p>ஜா இக்காப்</p>
+<p>A Gal</p>
+<p>மாத்திரைவகைபாணி.</p>
+<p>இதுகளே சமனிடையாய் கிருத்தெடுத்து குப்பைமேனி சாற்றிலை ைத்து மிளகுபிரமாணம் மாத்திரை செய்து வைத் தக்கொண்டு பொன்முசுட்டைவேர் கியாழத்தில் மாத்திரையிடவும் இப்படி மூன் அவேளே கொடுக்கத்திரும்.</p>
+<p>கட்டு வாதிமாத் திரை.</p>
+<p>ஜா தக்காய்</p>
+<p>அதிமதுரம்</p>
+<p>88 म । इं क्री मी</p>
+<p>அதிவிடையம்</p>
+<p>மாசிக்காய்</p>
+<p>ଭ୍ରିଶ୍ୱ</p>
+<p>கொம்பு</p>
+<p>விளாம்பிசினி</p>
+<p>கோஷ்டம்</p>
+<p>வகைக்கி சமனிடையாய் கிருத்தெடுத்து அரைத்து மாதளங்காய்க்குள்வைத்து வெள்ளேசீல்செய்து சாணி அப்பி (இ) அல்லது (சு) காட்டெருவில் புடம்போட்டு வெர்தபிறகு எடுத்து சிலமுதலானதும்கீக்கி கல்வத்திலிட்டு அரைத்து சன்டக்காய்ப்பேமாணம் ஒருமாத்திரை தமிர்வடிகட்டி ABi Garbisaqui, ABErsCuBis Casali Garbi கவும், இச்சாபத்தியம்.</p>
+<p>பூபதிகளிகை.</p>
+<p>நாமி சூதம் தாரம் கெந்தி</p>
+<p>சக்கு திப்பிலி மிளகு காயம்</p>
+<p>இவைகள் சமயிடையாய்ச்சேர்த்த சித்திரமூல கியா ழத்தால் ஏழுகாள் அரைத்து மிளகுபேமாணம்மாத்திரை செப்த தேன் அல்லது இஞ்சாசத்திலிட ஐன்னி, சாதோ ஷம், வாதம் வாய்வு, குன்மம், நாவாட்சி, கூயகாசம், மேகம் இவைகள் தீரும்.</p>
+<p>ல்வுங்கா திமாத்திரை.</p>
+<p>லிங்கம்</p>
+<p>புரம்</p>
+<p>லவுக்கம்</p>
+<p>லாளம்</p>
+<p>Jen Cursen &amp; Auis.</p>
+<p>9 gandi ogiasi diredan - a. arai dire னிடை-சு, மற்ற மூன் அதிதுகாலோபும் ஒவ்வொரு விராகனி டை வாங்கி எலுமிச்சம்பழாசம்பிட்டு இரண்டு காடிம் அசைத்த குண்டுமணிப் போமானம் மாத்திரைசெய்த Byodo eniss ansister in Bassis Dig Dig Ass<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">1</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">2</a></sup></p>
+<p>மாத்திரைவகைபாணி:</p>
+<p>இவைகளெல்லாம் எலுமிச்சம்பழச்சார்கிட்டு அரைத் த குன்றிப்போனம் மாத்திரை செய்த கிழ்லி அலர்த்தி வைத்துக்கொள்ளவும் இஞ்சிச்சாற்றில் கொடுக்கவேண்டி</p>
+<p>தாணி கழிச்சலுக்கு.</p>
+<p>A Gaf</p>
+<p>இலவங்கம்</p>
+<p>A Balan Luis</p>
+<p>ஜா தக்காய்</p>
+<p>Ssi iy</p>
+<p>சுக்கு</p>
+<p>வகைக்கு (கவ) விராகனிடையாக பெடுத்து மாதுளம் பிஞ்சி இரண்டு எண்ணெய்வார் த்து சருக்கி ஷை தி அசுகளும் கட்டி தமிர்வார்த்த அரைத்த சண்டக்காப்ப் பேமானம் உருண்டைசெய்து தமிரில் மூன் அகான் கொடுக்கத்திரும்:</p>
+<p>மகாபோகக் குளிகை.</p>
+<p>விராகனிடை-க</p>
+<p>தங்கமேக்கு</p>
+<p>ड का जाती</p>
+<p>CarCar adm</p>
+<p>பச்சைகற்பூரம்</p>
+<p>குக்குமப்பூ</p>
+<p>மயில்ரோ ஜன ம்</p>
+<p>படிகாரச்சுன்னம்</p>
+<p>மினகு</p>
+<p>இவைகளே ஈசுரமூகிகைராத்தால் அமைத்த போனம் மாத்திரைசெய்து கிழகிதுலாத்தி வைத்துக் கொண்டு இரவில் புனிகீக்க போஜனஞ்செய்த பிற்பாடு ஒரு மாத்திரை சாப்பிட்டு உடனே (இ) பலம் பசம்பால் சாப்பிடவும் போகத்திற்கு முபலுக்கால் அதிக உல்லாசமும் மனக்களிப்பும் உண்டாம் சகலச் தனசு தன் விகளும் கே கும்</p>
+<p>மகாகோடாசுழிமாத் இரை</p>
+<p>வீரம்</p>
+<p>தானகம் dissi</p>
+<p>Gsall</p>
+<p>3 b i</p>
+<p>அதுபோகவலித்தியம்.</p>
+<p>`B I I B</p>
+<p>Quairs r J ib</p>
+<p>Osis</p>
+<p>அள்ளபேத் பால்துத்தம் மனே</p>
+<p>செம்புதொட்டி படிகாரம் arario</p>
+<p>இவைகளே சுத்தசெய்யும் முறைப்படி செய்த தினக்கு (கவ) விராகனிடையாக பெடுத்து ஒரு பேனத்தில் வைத்துக் கொள்ளவும்.</p>
+<p>ଭନ୍ଦା ଥି</p>
+<p>திபலாத</p>
+<p>தரிகடுகு gi Sisri</p>
+<p>தேவதாரம் தொம்பு</p>
+<p>கடுகோ கணி</p>
+<p>ஜாபத்திரி சோஷ்டம்</p>
+<p>குரோசானிஓமம் கஞ்சாவேர்</p>
+<p>சுத்தி பருலம்</p>
+<p>லைம்புரிக்காப்</p>
+<p>மக்திஷ்டி</p>
+<p>சி அநாகல்பூ</p>
+<p>இவைகளே பொன்வசலாக வருத்த சூனித்த வல்தா காபஞ்செய்து தன்றிற்கு (கவ) விராகளிடையாக பெடுத்து ஒருபேனத்தில் வைத்துக்கொள்ளவும்.</p>
+<p>மேற்படி தினுசகளுடன் பச்சைகற்பூரம், இர்தப்பு காயம், சந்தனத்தான், பேரீச்சங்காய், தொட்சி, பூண்டு இத கள் வகைக்கி (கவ) விராககிடையாக பெடுத்து சகல திறுக களும் ஒன்றுய்க்கூட்டி கல்வத்திலிட்டு கரிச்சால தலை எழுகாளமைத்து பிறகு கொச்சிரத்திலை எழுகாள ைத்து பின்பு விஷ்ணுகாக்தை பசத்திருல்</p>
+<p>எழுநாள் அமைக்கவும், இப்படி (உக) காளும் அமைத்தான நெகு பபற்றாமாணம் மாத்திரைக்குசப்த புட்டியில்பேட்டு வைத்துக்கொள்ளவும்.</p>
+<p>( as por sour or is) Ouinis and and</p>
+<p>Caigur ysspossos das sposupresso an sou பூசவும், தேனுக்குக் கடிவாயில் தடவி கலிக்கமிடவும், சுகஜன் alis Diffifiers and Carbiani, aras and யில், உள்சாத்திற்கு மோர், பித்தகிலேற்பனத்திற்கு இஞ்சி, முமைக்காய்ச்ச தாக்கு முடக்கொத்தான் பொழத்தில், விஷ ersi srurde Germs 9 jaismis Gauiga sradi sr, Barg, asg, use Carbus si Garbisqui, a مد مخ محمد بله المحمد بله من محمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد المحمد</p>
+<p>ഥര്ട്ടിന്താലതെട് പാണ്ടി. கொடுக்கவும், மாலக்கண் குருடு காசத்திற்குகையான் சத திலும் எலுயிச்சம்பழாசத்திலும் கலிக்கமிடலாம். மூலதிரா ணிக்கு சர்க்கு வில், எஞ்சு தின் நவர்களுக்கு கருவூ மத்தின் ரசத்தில் (அச) வாதத்திற்கும். மாகிலிங்கம் ாசத்தில், அஷ்ட குன்மம் தசவாய்வு விப்புருதிகாசம் சுவாசகாசம் பிலிகை கோம்பல் கோவை அடியபறவிக்கம் மக்தாரகாசம் (கூகு) சலேற்பனத்திற்கும் தம்மட்டிக்காப்ரசத்தில், முசல்வகிக்கு ஊமத்தன் சத்தில் நியமிடவும், கபாலகுஷ்டம் கிரந்தி சூலேசிலகிஷம் கடிகிஷம் வாய்ஃரொழுகளுக்கு திரிகமகு தாளில், பாதசக்காம் பாதபுக்கிற்கு ஜாதிக்காதமிலத்தி விழைத்துகிடவும்.</p>
+<p>அண்டவா தமாத் திரை.</p>
+<p>ஒருபலம் பூரத்திற்கு பால்கண்டையிடித்து ரசம் பெடுத்தா காலு ஜாமம் சுருக்கு சொடுத்த உத்தாமணிவேர் பட்டை ாசத்தினும் மூன் அஜாமம் சருக்குகொடுத்து ஹை சத்தால் அரைத்து பயறபோல் மாத்திரைசெய்து முத் தெண்ணெயில் கூணத்து (உல) காள் சாப்பிடவும். இச்சா பத்தியம், இதற்கு முதல்காள் பேதிக்கு சாப்படவே ஹம் மாகையால் கற்றகவேர் நடபலம் எடுத்துகிடித்து பொழம் வடித்த மிளகுசகஞ்செய்த முத்தெண்ணெய் பலம்-க, கிட்டு சாப்பிட்டுகிட்டு மறாாள்முதல் ஹை மாத்திரை கொள்ளவும்.</p>
+<p>சகல்சாத் தற்கும் சாங்கிஷ மாத்திரை.</p>
+<p>ெகல் கிழுக்கி</p>
+<p>இரசம் sØšsr</p>
+<p>Gari za i</p>
+<p>அரிதாரம் srişi</p>
+<p>பின்கு</p>
+<p>வெங்காரம்</p>
+<p>தப்பில ajās sa sa sub</p>
+<p>இதுகள் வகைக்கி ஒருவிராகனிடையாகவாங்கி கல் லத்திலிட்டு வாளம் பத்துவிராகனிடைகட்டி முகமுகக்கை ஆடாதோடை கண்டங்கத்திரி பெறுமிச்சம்பழாசம் இத கண்றுல் ஒவ்வொருகாளேக்கி ஒருவகை பசம்கிட்டு அபைத்த யினருமாணம் மாத்திரைசெய்த இஞ்சிசாசம் தேன் முலப்பால் இதாகளில் ஒருமாத்திலை மிழைத்துக்கொடுக்க சர்வசு முத்தீரும் ( ந ) காள் ஆறவேனே கொடுக்கவும் புளி</p>
+<p>சாங்கிஷ கருக்குமாத்திரை.</p>
+<p>கெந்தகம் ரசம் சமனிடையாயெடுத்த எலுமிச்சம் பழச்சார்கிட்டு இரண்டு ஜாமம் அரைத்த மிளகுபிரமாணம் மாத்திரைசெய்து இஞ்சி ஒமம் சிரகம் இர்தக் கியாழங்களில் ஒருமாத்திரை கொடுக்கவும் மேகஅனல் ஊஷ்ணக்காப்ச் சல் மற்றசு மும் தீரும், புளியாகாது.</p>
+<p>மத்தியானமாத்திரை.</p>
+<p>DIFU, LOIRSBERU, GEARTURGIANU OFILA பாஷாணம், தத்தம், தரிசிவகைக்கு கொக்கிடை-க, கெர் தகம் விராகனிடை-ந, இவைகளேக் கையாந்தகரைச்சார் செய்து கிழகிலுலர்த்தி சகலசுரத்திற்கும் முமேப்பால் அல் தை சக்குகியாழத்தில் ஒருமாத்திரை கொடுக்கவும், மத்தி பானத்தில் சரம்கிடும் புளிபுகைதள்ளவும், கல்லெண்ணெப் ஒருமாதம் வரையில் ஆகாது, தல்முழுகவேனுமாகுல் சினக்கெண்ணெய்தேய்த்த முழுகவும், சரீரம் வீக்கம்கன் டால் கற்கீரை வோவது பருத்தவோவது வேகித்து<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">3</a></sup></p>
+<p>LAT S Ren TelensLIT</p>
+<p>ஊழிமாத்திரை. பூரம்லிக்கம் பொருந்தாற்கெந்தகம் ஆரும்பத்திரி ஒராம்புவசம்படுன் சாருங்கற்பூரம் சாம்போணிஜா தக்கா நேரும்பூன்டு விடையரீள்சுக்கிடே. சுக்கு திப்பில் சோம்புடனேமமும் பக்குவங்கரி போமமுங்கோரக்கர் முக்கியமூலிவெண் காரஞ்சமன்கொடு ஈக்கரைப்பதம் நாடித்து தித்திடே. து தத்துக்கல்வத்தி லிட்டு சாந்தவர் மதித்தவன்துவால் வாசாயைத்தைத வித்த்த 5டலேபின் வீதமுருண்டையாப் பதத்தென்னம்மையின் பாதம்பணிர்திடே. எடுத்தஊழியா லெய்திடும்பேதிக்கே வடித்தசத்தகீர் தன்னிலோர்மாத்திரை சொடுத்துகோதுமை கஞ்சிகொடுத்திட எடுத்தஊழிக்க சதுழிபாகுமே.</p>
+<p>്ഥൂട്ടിന്താവതടപ്രത്തി.</p>
+<p>முற்றப்பெற்றத். இன்னம் அளயிரந்துள்ள மாத்திரையாகங்களே பின்வரும் இரண்டாங்காண்டத்தில் வெளியிட்டிருக்கின்றேம்.</p>
+<p><em>Scan pages 22–37 of the <a href="https://archive.org/details/dli.rmrl.013139">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p32-1">
+<p>Si Garbisaji zyily para sig Gai ging முலப்பா விலும் சம்பந்தப்படுத்தி சாப்பிடத் தரும்.</p>
+<p>சவசஞ்சவிக்குளிகை.</p>
+<p>சுக்கு&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>&amp; B sanoi Caiuia</p>
+<p>&amp; f j j j j j j j j j j</p>
+<p>Bige</p>
+<p>Gessie Gestim</p>
+<p>sØšsrij</p>
+<p>தான்றிக்காய் வாய்கினங்கம்</p>
+<p>s r d</p>
+<p>a sig</p>
+<p>இவைகளே சமயிடையாய் தாக்கி கல்வத்திலிட்டு கோச ou diass gripularante ur jan Grig By Bo Lois 2 4 Ludi Curil masses Corringi (இதற்கு அனபானம்) அஜீரணத்தற்கு ஒருமாத்திரை, மன் மாத்திரை, ஜன்னிபாதத்திற்கு கான்குமாத்தில்பாத திரேகதிடமறிக்து இஞ்சுச்சாற்றிலிடவும்.</p>
+<p>தாபஜுரத்திற்குமாத்திரை.</p>
+<p>15ம்</p>
+<p>91588</p>
+<p>Osis S</p>
+<p>A B B R D [Skt.]</p>
+<p>66660</p>
+<p>gr Sobisio</p>
+<p>Quains, si</p>
+<p>5000000000000000000000000000000000000</p>
+<p>s je Sosi sa rario Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>m m i Gar Bisaqui, ar i Gais 51 i Mar as Casaa 5 5</p>
+<p>அந்ததன்னீர் மிருத்துக்கொடுக்கவும். Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. பிரம்மரகசியம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. பிரம்மரகசியம்
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. முன் ருவ து கட்டுவகைபாணி">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. முன் ருவ து கட்டுவகைபாணி
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
