@@ -1,0 +1,939 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-dli-ministry-28004-text/hand-book-of-practical-therapeutics.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="chapter.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>HAND BOOK OF PRACTICAL THERAPEUTICS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#hand-book-of-practical-therapeutics_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+HAND BOOK OF PRACTICAL THERAPEUTICS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভৈষজ্য ব্যবস্থা প্রণালী (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+HAND BOOK OF PRACTICAL THERAPEUTICS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="hand-book-of-practical-therapeutics.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+HAND BOOK OF PRACTICAL THERAPEUTICS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#hand-book-of-practical-therapeutics_1" class="md-nav__link">
+<span class="md-ellipsis">
+HAND BOOK OF PRACTICAL THERAPEUTICS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. বিরেচক শ্রেণী নির্ভাগ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="anthelmentics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ANTHELMENTICS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="emetics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. EMETICS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diaphoretics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DIAPHORETICS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diuretics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DIURETICS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sialagogues-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIALAGOGUES CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alteratives-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ALTERATIVES CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="emmenagogues-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EMMENAGOGUES CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="counter-irritants-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. COUNTER IRRITANTS CLASS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tonics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TONICS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="carminatives-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CARMINATIVES CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stimulants-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. STIMULANTS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narcotics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. NARCOTICS CLASS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#hand-book-of-practical-therapeutics_1" class="md-nav__link">
+<span class="md-ellipsis">
+HAND BOOK OF PRACTICAL THERAPEUTICS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="hand-book-of-practical-therapeutics">HAND BOOK OF PRACTICAL THERAPEUTICS<a class="headerlink" href="#hand-book-of-practical-therapeutics" title="Permanent link">&para;</a></h1>
+<h2 id="hand-book-of-practical-therapeutics_1">HAND BOOK OF PRACTICAL THERAPEUTICS<a class="headerlink" href="#hand-book-of-practical-therapeutics_1" title="Permanent link">&para;</a></h2>
+<p>JOON OF PRACTIC</p>
+<p>HERAPE" PUS. BHAISHAJYA BYABUSTH</p>
+<p>PRANALI.</p>
+<p>SASI BHUSAN BAGCHI C. H A</p>
+<p>C.MEMONSTRATOR OF ANATOMY</p>
+<p>MEDICAL SCHCOL</p>
+<p>Bacca. &lt; • শু বুক্ অব্ প্রেক্টিকেল্ থিরাপিউটিক্ল</p>
+<p>তৈষজ্য ব্যবস্থা প্রণালী। শ্রীশশিভূষণ বাক্চি সি. এইচ্ত্র,</p>
+<p>ৰৰ্ত্তক প্ৰাণীত ও প্ৰকাশিত। বিবেচক ঔষধ সকলের ন্যনহাবেৰ</p>
+<p>সাশ্কেট মৰ্ পোভা</p>
+<p>डे। फण</p>
+<p>১৩ কালাডানা</p>
+<p>ট্যাগরিগু নিনেচক শ্রেনী বিভাগ</p>
+<p>পডোফাইলম</p>
+<p>কলোগিস্থ ন্ল দার . भटधाणिगः था इ</p>
+<p>২০ কেগেনি লাইট কাৰ্মনেট্ অব্ সেগেশিয়া</p>
+<p>२= आर्थिक শ্ছৰি কাৰ্বনেট্ অব্ মেগ্ৰেশিযা</p>
+<p>২• ক্রেটন্ অধেণ্ নাইট্রেট্ অব্ মেগেশিশা</p>
+<p>২২ ইলেটেরিয়ম্ টার্টাবেটেড শোডা</p>
+<p>২৩ রামনাইকেথার্টিক্স্ গসিড টাট্টেট অব পটাস্</p>
+<p>সেক্রেড বার্ক টাট্টে অৰ্পটাস্</p>
+<p>বামনাই আকুলি কটেকস গাল ফেট অব পটাস্ ফম্দেট্ অৰ্ পোডা</p>
+<p>কুমিনাশক শ্রেণীবিভাগ মেল! কেশিয়া পাল্গ্</p>
+<p>অয়েল অগ্টাপিন্টাইন্ নাইর অলেন</p>
+<p>মেৰ কৰ্ দ্ধবাৰ্ব,</p>
+<p>২৯ কেমেলা</p>
+<p>গেণ্টে (নিন্ জাৰাপ 771</p>
+<p>াদ্যৰ ৩৩</p>
+<p>৩৪ লৈম আলেই</p>
+<p>জন চনগোলিনা 🗤</p>
+<p>টমগ বিভাগ।</p>
+<p>•মূদ্রক†রক</p>
+<p>39.1</p>
+<p>William Toling</p>
+<p>‘শ্টি দি দি 🕇</p>
+<p>ন্পটাস</p>
+<p>ৰাইবোৰেট অন্ সোড'</p>
+<p>ৰ্ শোগ্ডয়ম</p>
+<p>৬৭ শ্রীট্থনন্নাইট্রাস ইথার্</p>
+<p>স্কুইশ</p>
+<p>ারেট্ লব্ এপোসমির্গা ৭১</p>
+<p>কণ চিকম্</p>
+<p>খকু</p>
+<p>ফনিংগানক শ্রেণী।</p>
+<p>পেৰেবা</p>
+<p>৭৩ ক্রম্টপ্স্</p>
+<p>(ায়েকাস্</p>
+<p>অয়েল অব্জুনিপা্</p>
+<p>300 ্সাম্ অব্পিক</p>
+<p>৭৪ কোপেবা</p>
+<p>545 শান্ অব্টলু</p>
+<p>৭৫ গতন পরেল্</p>
+<p>SWZ</p>
+<p>কিউবেৰ</p>
+<p>362</p>
+<p>ডিজিটেলিস্ নাইন</p>
+<p>500</p>
+<p>সেখেল উড্অয়েল হৰ এসিড</p>
+<p>300 ifent</p>
+<p>लाल-निःगातक खनी।</p>
+<p>যাকু। র</p>
+<p>555 মাৎপাদক উষগশ্ৰেণী।</p>
+<p>৮১ রেড্অক্সাইড্অব্যাকুর্রি ১১৪ ক্সাইড অণ্ এন্টিমনি</p>
+<p>৮২ ইয়লো অব্সাইড অব মাকুর্রি ১১৫ শ ফিউরেট পশ এপ্টিমণি</p>
+<p>৮০ বেড্ আইওডাইড্ অব্যায়ু। বি ১১%</p>
+<p>554 ট্টশন অৰ্ এদিটেট্ অৰ্এমো নিশা</p>
+<p>গ্রেপট্টিচাব</p>
+<p>৵৩ এসিছ্সল্শেন্ অব্ 'টুট অৰ্ এমোনিয়া সল্লিন ৮৫</p>
+<p>ন, হট্টে অৰ্মাকু গিরি</p>
+<p>536 উট জৰ্পটাস</p>
+<p>৮৫ বাছা টিয়েন্</p>
+<p>অংগন্ট হয়ন্ট</p>
+<p>শানকোরাইড অব্ামু</p>
+<p>2 3 7 !</p>
+<p>কল স্থা স্থাপন হইতে একাল পর্যান্ত যে</p>
+<p>নবার্ষি পরিক্ষোত্তীণ হ-ব। চিকিৎসা ব্যবসারে</p>
+<p>ন, আঙ্গালা ভাষায় নিয়মি: রাপে স্কলের পাঠে: ------------------------------------</p>
+<p>ে থিরা, পিউটিকন না থাকায় তাঁহাদেব প্রায় এধিকাংশ-</p>
+<p>এপ. বসীম অস্থবিধ। ভোগ করিতে হইযাছে। পুরোগ্য</p>
+<p>डांग्टे नार्कन नावू छ्र्शा मांग कत रिख्यका तलावली नामक रह তথানা প্রনয়ণ কবিয়া চিকিৎসক সন্নাব্ধে অদ্বিতীয় ষশস্বী হইরা গ লোক পৰিত্যাগ কবিয়াছেন, তদৰুৱপ প্ৰতিপান্ত লাভ করা গাগার ক্যায় ব্দ্দ্র জনের সম্পূর্ণ অসন্তব । যাহাহউক বিগত 'বন্দাথ মাস হইণ্ডে অত্র মেডিকেল স্থলের থার্ড ইয়ার ক্লাশের পানেকানের ্'এ থিবাপিউটিক্স নামক বহিখানা বঙ্গভাষায় প্রকাশ কবিতে অ: সাহ অনুবোধ কবেন এবং অর্থ সম্বন্ধে ও তাহারা প্রত্যেকেই সাহায্য করিবে বলিয়া প্রতি প্রুত হয়। আমি তাহা-</p>
+<p>প্রোৎসাহিত হইয়া কিয়দ্দিবশ</p>
+<p>উৎসাহে দিশ্ব</p>
+<p>জানার ভবিনাৎ চিন্তা কবিয়া হতাশ হইতে ছিলাম। এত বড় রুহৎ ব্যপাবে স্তক্ষেপ কবাঁ আমাৰ স্থাৰ লোকেৰ নিতান্ত অপবিনাম দৰ্শিতার রিচায়ক মনে কবিয়া অন্তঃকরণে প্রতি নিয়ত বিবিধ ভাবের য় হইতেছিল প্রথমত: ভাষায় অনধিকান, দ্বিতীয়তঃ অর্ধের</p>
+<p>हेन. जुनीय कः ७ । 8 भाग गार्था अन्नूल अक्शांना हिकिश्ना अस्</p>
+<p>ने कता. हेज्यांत माना कानल धकरांत अधनत, भूमतांत अकुक्</p>
+<p>र्कान्छ गर्भामानी म्रापिक तब्दा, এरे दितिम वद्दान कड़ीकुछ रहेता</p>
+<p>অতঃপব পেকটিন অব্ মেডিনিন্ ও মিডিওয়াইকেরি..</p>
+<p>निश्न अण्डिक अगिष्ठोके गार्षन् आयुक राष्</p>
+<p>----- সুশিকিত শিকক এসিটাৰ</p>
+<p>----- আমার যথেপুরুত্ত চন্দ্র বন্দ্র মহাশয়ের মেডিসিনের ক্রাসি। ভাঁচার অরুত্রিম সশাৰু ভুল্ডন্ড বহিখানা সঙ্কলির অভীবন ভাঁচাব নিকট ,ণ থাকিলাগ।</p>
+<p>जाकान खातिर उंड २४४७ थुः जात्मन नर्त्राम নুতন মের্যেল অব প্রেক্টিকেল থিবাপিউটিক ন াবং, বহিথানা মুদ্রিত হল। ইহাব ভাষা সম্বন্ধে বিশ্ববিদ্যালয়ের শিক্ষিত २ 15 जै वक्क आभाष तिखन नागगा कनियाहिन।</p>
+<p>অতি অৱ সময় সধো বহিখানা প্রকাশ করায় জাসাত মধোপযুক্ত আযান স্বীকার কনিতে চইযালে এবং নিশে বিবেচনাৰ সৃষ্ঠিত প্ৰুফ দেখিয়া উঠিতে পাবিশাই সুতৰাং সহদ পাঠকগণের নিকট বর্ণাশুদ্ধি, ভাগাগত, কিস্বা অপস' রে ক্রটী ক্ষমা করিছে প্রার্থনা।</p>
+<p>এনিষ্টান্ট্ নার্জন জীযুক্ত নাবু অম্বিনা চবণ বাক্ষত ক্লত ভাবত ভৈষজ্যতত্ব নামক বৃচিথানা হইতে দেশীয় কযেকটা উষ্ণ বিশেষ আবশ্যকীয় বিবেচনায উদ্ধৃত কৰা হইল।</p>
+<p>ইহা অতীন সন্তোমেন বিষয় এবং বঙ্গবাসীদের নিতা গৌরবেব বিষয় যে অত্র সেডিকেল স্কুলেব থার্ড ইয়াব, সেকে ইচার ও ফাষ্ট ইয়ান ক্লাশ হইতে প্রায় একশত ছাত্র বিশেষ 🖤 সঙকাবে বহিখান: গ্রহন করিতে স্বীকৃত হইয়া কিছু কিছু অ টাকা দানে যুদ্রাঙ্কণ কার্য্যে আসায সথেষ্ট সাহায্য করায় চি ্নের জন্ম তাহা দিগেন নিকট কুততত রচিলাম।</p>
+<p>উপসংহারে বক্তব্য এই যে, ছাত্র দিগের স্কুলে জান মুবিধাৰ্ধে শিস্কিপ্শন্ গুলি ও অপবাপৰ অনেকানেৰ অবিকল ইংরেজীতে নাখ। হইযাচে, তজ্জ ্যশ দ্ধিকিৎসা ব্যবসায়ি অনেকেব পড়িবাব পাক্ষ ঘটিতে পাবে কিন্তু সেসকল সিমাল नग्रत्न गर्थ। नाध्र स्वयांत -</p>
+<p>110 लाक कात जान मार पति " २२१ (छा छानिसम करे)</p>
+<p>745</p>
+<p>&gt;२४ टमरहाक्रेगान नार्क গেশিটবি ১ট</p>
+<p>Diam'r</p>
+<p>शरियर्डन ट्युनेविडाग ।</p>
+<p>াজানিঃ বারক শ্রেণী।</p>
+<p>আগট ৰাই ভডোফ গম</p>
+<p>3946</p>
+<p>1956 শ্বাই ওডিন</p>
+<p>সেভিন টপস্</p>
+<p>390</p>
+<p>520 আৰ্ট প্ৰভাইড অব সাল ফার</p>
+<p>রিউ</p>
+<p>345</p>
+<p>300 আট ওডাইড অব্পটাসিযম্</p>
+<p>346</p>
+<p>সাক্ষান</p>
+<p>200 ধ্যোগিন</p>
+<p>380</p>
+<p>585 शङ्गाराजामापक खेवग्रासनी । . set ৰোমাইড অৰ্পটা, শাম্ खागाठेछ ज बरगानगो</p>
+<p>টাৰ</p>
+<p>398</p>
+<p>388</p>
+<p>রেজিন (केटनवार,वरेन</p>
+<p>375</p>
+<p>580</p>
+<p>ৰ্যান্থাবাইডিস শাৰ্সেনিযাস্ এসিড্</p>
+<p>343</p>
+<p>386</p>
+<p>ই ও গটন সম্শিন্ অব্ আইওডাইড্ অব্</p>
+<p>She আৰ্সেণিক এণ্ড মাকা বি</p>
+<p>300</p>
+<p>বলকারক ঊষণ শ্রেণী। জ সেনিরেট অব শোড।</p>
+<p>368 আই ওডাইড অব আসেনিক্</p>
+<p>কলম্বা রেডিকা</p>
+<p>563 আর্গেনেরেট কাব্ আরবণ</p>
+<p>&gt;ee কোরাশিয়াবেডিক কশেষ্ট অব্বাইম</p>
+<p>285</p>
+<p>विहातो.</p>
+<p>300 লামেকা সার্জাপেবিলা</p>
+<p>ক্যাস্ করিবা</p>
+<p>&#36; 295</p>
+<p>200</p>
+<p>১৫৮ জেলিয়েন গাসাফাস্কট</p>
+<p>1455 কড লিভার অধেল</p>
+<p>১০৮ সাপেন্টরি রোন্ধাম</p>
+<p>220 আই ওডাইড অব্ সো ডলম</p>
+<p>অাতস্গও খস্</p>
+<p>136</p>
+<p>283 বোমাইড অব পোডেগম্</p>
+<p>&gt;७४ (मिडे:बकारबुछ अख्र राहेने</p>
+<p>333</p>
+<p>াগউট হাইড়োব্রোমিক</p>
+<p>কসপেরিয়া বার্ক</p>
+<p>7.33</p>
+<p>এগিড</p>
+<p>১৯২ 'গঙ্গোনাৰাৰ্ক</p>
+<p>১৬২ কুইলাইন</p>
+<p>220</p>
+<p>177</p>
+<p>নাণ দেউ মন বিনিমিয়া</p>
+<p>3.00</p>
+<p>100 Aleta a</p>
+<p>हित, अग्रहेल्</p>
+<p>1 28 এমলি দিলিক এমিড</p>
+<p>मुद्धिते कर वांग्रमन अष्</p>
+<p>2.20 দেবিদিলেট্ অব্ সোডা</p>
+<p>222</p>
+<p>এমোনিযা</p>
+<p>285, মান (কইরিক এমিড</p>
+<p>525</p>
+<p>गावेरहे ए भन् आसत्न अर्थ, माग कि .म धमिछ</p>
+<p>কুইনাইন্</p>
+<p>139 নাইটিক এসিড</p>
+<p>শকেট্অব্আয়েরণ্</p>
+<p>529</p>
+<p>28,9 শক্রেলেট অব্সিরিযম্</p>
+<p>ষ্ট্রংগলুশেন অব্ আয়বণ্</p>
+<p>625</p>
+<p>C85 ভুইলিউটেড নাইট্রেলেল্যেরিক্ অক্লাইড অব্লিছ</p>
+<p>288</p>
+<p>এগিড</p>
+<p>২২∙ এলিযেট্‴ব্জি%্</p>
+<p>285</p>
+<p>২২১ ভেলিবিয়েনেট্ ব্জিজ্ হাইডোকোরিক এসিছ</p>
+<p>285 ড়াইলিউটেড লাাক্টিক্এসিড ২২৪ ডেলিাবযেনেট অব্ৰ'ডা</p>
+<p>289</p>
+<p>২২৫ সাব্নাইট্রেট্ অব্বিস্মন্</p>
+<p>289 961939</p>
+<p>২২৭ নাইট্টেট্অব্বিস্মাগ্ রিডিটস্ড্ আযরণ্</p>
+<p>282 হাইডেটেড পার্ অক্লাইড অব্</p>
+<p>পেপ্সিন্</p>
+<p>240</p>
+<p>२२४ हाइलाकत्करेठे अन्ताइ, हाइला</p>
+<p>আয়েরণ, আই ওজাইড অব্ আগারণ্</p>
+<p>ফক্ষেইট ্আৰ্ লাইম্</p>
+<p>242</p>
+<p>२२२ সল্যশন খব পারেগরাইড খব</p>
+<p>वायनाभक खेरास(अल)</p>
+<p>आग्रन.</p>
+<p>২৩০</p>
+<p>825 &#36; 517 খৰ পালে বিটিড অব্</p>
+<p>244</p>
+<p>রু1্স্</p>
+<p>২০১ পাইমেণ্টা</p>
+<p>144</p>
+<p>, পানারণ, . সুসুদেন্ অৰ্ডায়েগটিজ ডু অব্</p>
+<p>অধ্যেল অব্ৰেজু াট</p>
+<p>194 का भाषतन्</p>
+<p>2. CA, এল্লেন্ অব্পার্ নাইট্রেট্ অব্</p>
+<p>264</p>
+<p>নটমেগ্</p>
+<p>আগর্,</p>
+<p>283</p>
+<p>যাপিৰম্</p>
+<p>205 আল ফেট জন আখরণ</p>
+<p>204 ৰেৰারেটেড ৰার্বনেট আৰ</p>
+<p>কেরাওবে</p>
+<p>কার্হে ন্</p>
+<p>195:29</p>
+<p>MINAA</p>
+<p>টেড শায়গণ</p>
+<p>২৪ এনিসিড্</p>
+<p>100 লেক্ষেন্ডার</p>
+<p>ক্যান্ফার</p>
+<p>1442</p>
+<p>100 নৌৰ লোৰ</p>
+<p>মাক্স্ৰায়-1</p>
+<p>12,50 aalfaits</p>
+<p>र हानक</p>
+<p>240</p>
+<p>224</p>
+<p>खर ननिष्ठि धनरकाकन, रबक्किकारम्छ afante</p>
+<p>246 সমন্ত্ৰীক</p>
+<p>(क्यांत्रडे, क्षय क्यांत्रहे, बगा क कि</p>
+<p>2005 কোরিয়েন্ডাব্ফুক্টাস্</p>
+<p>2.33 সিশ রেমেন্ট</p>
+<p>মাদক উষপশ্বেণী।</p>
+<p>255</p>
+<p>201- ন্পিরার মেণ্ট</p>
+<p>গুপিয়ম</p>
+<p>235</p>
+<p>345 चारतव गीग</p>
+<p>পশিক্যাণ্স্ব</p>
+<p>990</p>
+<p>239</p>
+<p>63-1</p>
+<p>काहार्फाटकाटनडे जान म कता छाखबद उप्रायांगे।</p>
+<p>234 cee গ্যাল্পেনাম্ des</p>
+<p>হায়েসায়েমাস</p>
+<p>290 ব্বারিট dias</p>
+<p>বেলৈডোনা অমোনিয়া</p>
+<p>এটে াপিয়া</p>
+<p>CP5 हेश्मन्। भन खर अभागिता</p>
+<p>295</p>
+<p>ইণ্ডিয়ান্ হেম্প</p>
+<p>380 ৰেজোয়েট্ অব্ এমোনিয়া</p>
+<p>1080</p>
+<p>ষ্টেম্বনিয়ম</p>
+<p>298 কাৰ্বনেট, অব এমোনিয়া</p>
+<p>395</p>
+<p>অনহাদক উষণতোনী ৷ কক্ষেট অব্ এশ্যানিরা</p>
+<p>295 অরোমেটিক জ্রীট অব এমোনিগা</p>
+<p>(১মলক</p>
+<p>ডাইলিউট হাইড্যে বিয়ানিক *</p>
+<p>292</p>
+<p>- 300 কেটিড স্পিরিট অব এমোনিয়া ২৭৯</p>
+<p>এসিড কোরাইড অব এমোনিয়া</p>
+<p>ইয়লোজসমাইন</p>
+<p>292</p>
+<p>২৮৩ সে'মসি ফিউগা শিশাৰ ইয়েই</p>
+<p>10.00 সাল ফেট অন পটাশিয়স</p>
+<p>२... जिल्लादवारे</p>
+<p>043 গস রেডিরা</p>
+<p>२४४ (क्रांत्रक्त म</p>
+<p>JOB:</p>
+<p>টুবেকো ইখার</p>
+<p>845</p>
+<p>कारकानाइँछे लिन्म् ক্ষ্পকগ্</p>
+<p>26.9</p>
+<p>266</p>
+<p>(1180</p>
+<p>প্রেপেয়ার্ড চ চ 69141</p>
+<p>ৰুৰ্বনেট অ লিপিয়া হাইডেট অন কোরাল</p>
+<p>199.2</p>
+<p>बाईरहे है खन लिथिता नाईटि हे चन अगहेन</p>
+<p>5 10 হাইজেট অব্ কোষাগ ৰিউটাইন অন কোৱাইড অব লাইম สเรีเติร เกาสิค</p>
+<p>অল সাল ফাইড অব কাল সিয়ম ক্যাফিন</p>
+<p>৩৮৬ সন্থাপন অব্পটাস</p>
+<p>572</p>
+<p>কাৰ্বনেট অব পটাশিষম</p>
+<p>668 व्याःक्ल्शनितांतक छेवभट्धनी ०४४ वाहेकाखाने वन गहाम</p>
+<p>838 ভেলিখিখেন রাচলোম্</p>
+<p>৩৮৮ কাকানেট অব্ সোডা</p>
+<p>828</p>
+<p>ৰাই কাৰ্কনেট জ. লোডা নাৰাল_</p>
+<p>020</p>
+<p>834</p>
+<p>সংকোচক উষধ শ্ৰেণী দৈছোকাৰক উত্তম শ্ৰেণী</p>
+<p>83.9</p>
+<p>035 ক্লোয়েট অব পটাস</p>
+<p>500</p>
+<p>এলম্ টার্টারিক এসিড</p>
+<p>ৰাৰ্কনেট অব্জিঙ্</p>
+<p>028</p>
+<p>623 নাইটিক এসিড</p>
+<p>এসিটেট অৰ হিছ</p>
+<p>028</p>
+<p>1883 লিমনজুস</p>
+<p>558</p>
+<p>260</p>
+<p>লেড রৌজ.</p>
+<p>অক্সাইড অধ্বেড</p>
+<p>225</p>
+<p>824</p>
+<p>আইওডাইড আব লেড</p>
+<p>8219</p>
+<p>নাইটেট অব বেড</p>
+<p>820</p>
+<p>দাহক উষণশ্বেনী।</p>
+<p>এসিটেট অব এনিটিক-এসিড</p>
+<p>548</p>
+<p>980 📲ক পটাস্</p>
+<p>কাৰ্ক্সনেট</p>
+<p>1024</p>
+<p>850</p>
+<p>मन्मन खर मात वगिरहेहे ক্লিক সোডা</p>
+<p>660<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">1</a></sup></p>
+<p>৪৩২ ৰাৰ্কলিক এসিড গ্যালিক এদিড</p>
+<p>886</p>
+<p>৩৩৩ উড্লেশন্ ভক্ষাৰ্ক</p>
+<p>842</p>
+<p>ট'টকেলি'শটাম ৰেটিৰিউ</p>
+<p>648</p>
+<p>808</p>
+<p>থাইমল্ ৰাইনো</p>
+<p>848</p>
+<p>894 বেল</p>
+<p>8.94 র্যাটানি</p>
+<p>8 ৩ ৯</p>
+<p>ថ្ងៃ👘 🕯 লগ উড</p>
+<p>এণ্টিপাইরিণ</p>
+<p>801</p>
+<p>800</p>
+<p>এণ্টিফেব্রিণ</p>
+<p>845 স্নিষ্কাৰক শ্ৰেণী</p>
+<p>কেইরিন</p>
+<p>৪৩৮ গান্ একেশিয়া</p>
+<p>সেলোল_</p>
+<p>8 31</p>
+<p>849 টেগেৰাছ</p>
+<p>805 लिकतिः,</p>
+<p>দেশীয় উষণ</p>
+<p>849 শ্লিসবীণ</p>
+<p>জানবিস</p>
+<p>849 লিন্সিড</p>
+<p>885</p>
+<p>ওলট্কমল্ হার্দোপ্, সপ্ট্সোপ্</p>
+<p>88२</p>
+<p>কদলী</p>
+<p>805</p>
+<p>কুটক</p>
+<p>842 নংক্রমাপহ ঔষণ শ্রেণী</p>
+<p>888</p>
+<p>লাল চিন্ধা</p>
+<p>842 সল্যাশন অব্ ক্লোবিণ্</p>
+<p>দুৰ্বা</p>
+<p>888 কোরিনেটেট, লাইম্</p>
+<p>800 শলুশেন্শৰ ক্লেরিনেটেড্ সোডা ৪৪৬ মুজ</p>
+<p>845 শার্মেন্গেনেট্ অব্পটাশ</p>
+<p>হরীতকী</p>
+<p>881</p>
+<p>108 গাল কোকলেট্ মৰ্ পে’ডা</p>
+<p>881</p>
+<p>হিন্চা</p>
+<p>802</p>
+<p>শৰ জিক</p>
+<p>881</p>
+<p>HAND BOOK OF PRACTICAL</p>
+<p>THERAPEUTICS</p>
+<p>INTRODUCTION</p>
+<p>C-11-0-</p>
+<p>शितालि डेडिका Therapeutics- चारतो "स्राम आत्राना कति" इहाउहे পিবর্গপউটীক্স শন্ধ উৎপন্ন চটয়াছে এবং কোন বোগ আবোগ্য করা, নিবারণ ৰবা, কি প্লীডা হ্ৰান কৰা ইত্যাদি প্ৰত্যেকেই থিৱাপিউটীক শব্দ বাচ্য। বিশেষরূপে দিরাক্ষণ কবিলে স্থু ঔষণেৰ ব্যবহার ব্যতীত ও amputation, Lethotany ইত্যাদি गাৰ্জিকেল্ operation গুলিও এই শ্ৰেণীভুক হইতে পারে। মেটেরিয়া মেডিকা সম্পর্কে বিবেচনা করিলে পুর্ব্বপ্রদর্শিত ঔষধ বাবহারকেই এই অর্থে নির্দেশ করা যায় বটে, কিন্তু সম্যকরণ চিন্তা করিয়া দেখিলে থিরাপিউটীক্ সম্পর্কে এত বুঝায় যে, সামার্চ কথাছারা কিছুতেই তদ্বিষয় ব্যক্ত করা যাব না। যদ্যপি মেটেবিয়া মেডিকার বিষয় নিয়া কোন প্ৰাৰশ্ব লিখা যায়, তবে ইঙা নিতান্ত সংকীৰ্ণ ও দোষপূৰ্ণ হইয়া পড়ে; তলিবন্ধন সাজরী সম্পর্কে অপরিহার্য্য কতগুলি বিষয় ও (ব্রাড লেটিং, সিটন, একি- উপাংচাব, ও ইস্থজ) থিরাপিউটীক্সের সহযোগে নির্দেশ করা গেল। ইলেক- টি লিটা ও গ্যালভেনিজম যদিও থিরাপিউটীয়ের শ্রেণী বিভাগে সলিবেশিত ন) হউক, তথাঁচ জীবনের কোন কোন পতনাবস্থা হইতেও এই হুই ঔষধৰারা সাক্ষাৎ প্রতিকার লাভ করা যায় বলিয়াই ইহারাও থিরাপিউটীক্সের অঙ্গভুক।</p>
+<p>থিরাপিউটীক্ম Therapeutics ওপ্যাধলন্ধি Pathology এই উভয়ে এক নৈঠট সম্পর্ক বে, Pathology না জানিলে থিরাপিউটাল্লে কথনই হুচারুরুপ ক্ত্রান বাভ হইতে গররন। প্যাথলজি 📲 নিদান সম্পর্কে সম্যক জ্ঞান নাদ থাকিবেঁথানও হুবু থিয়াশিউটাৰ দায়া রেগি আহোগ্য করা যায় বটে কিন্ত</p>
+<p>খিহাপিউটার অভিজ ব্যক্তি রেমন কোন নীড়া আকর্ষ্যা গ্যাপ্তৰন্ধি বিষয়ে অপরিহুমিঞ্জনপে নানাপ্রকার নৃতন নৃতন উপায়ু উন্তাবন করিতে, भारतन, इपुर बक्विय्द रूच्छिछात्र कमालि अम्मू क्षेत्र क्वेटिक शादना।Rathology वा निर्माद गर्व कांवा रोजाव कांवन, निर्मान जर्घाटेक लक्ष्णलक्ष ও আভোস্তরিক বন্ধ সর্কলেব অন্ধাভাবিক পবিবর্তুনেব সম্পূর্ণ জ্ঞান ও মববিড এনাটমির সহিত নৈকটা সধদ্ধ বুঝার কিন্তু গিবাপিউটীকা সম্বন্ধে যগোচিত জ্ঞান লাভ কৰিডে যে যে যিধায়ৰ আৰখ্যক, ভাহাৰ সমস্ত টহাতে নাই হুতবাং থিবাপিউটি/জ জ্ঞানবান চইতে মেডিসিনেব ধর্মাধর্ম, বীতি, নীতি বাসাৰনিক পৰিৰ্ব্তন, ব্যৰহাবে সমাক জ্ঞান, ঔষধ সকলেৰ ঐতিহাসিক ঘটনা, স্থস্ত শৰীবে ভাচাদেব কিয়া, ও শাবীনিক শোচনীয় অবস্থায় জোচা- দিলেৰ কাৰ্যাপ্ৰশালী এবং আদিক নাত্ৰাষ উচাদেৰ কিয়া বিপ্লৰ জৰ্পচ বিষ- ক্রিয়ার বীতিনীতি বিষয়ে স্লেন্বরূপ অধিকার পাকা আন্ত্রক।</p>
+<p>উপদেষকে নিষয় সকলে অভিজ্ঞতা লাভ করিতে ব্রুদিনের শিক্ষা নানা- জাকার বছদ্বশিতা, ও বিশেষ মনোযোগের সহিত পরীক্ষার আবশ্রক।</p>
+<p>যদিও নিৰান সম্বন্ধে বহুল বিষয় আবিষ্ণুত চইযাছে বটে, তথাপি জলাতক বা Hydrophobia, ৰস্তু বা small pox ইত্যাদি পীডা সকলেব নিদাৰ সম্বন্ধে চিন্তা কবিলেই বোধগস্য হুইবে যে নৈদানিক অনেকানেক বিষয় এখনও ঘোর তমসাচ্চর বরিয়াচে।</p>
+<p>এমন অনেকানেক ঘটনা আছে যে রোগীব নিষ্ট কোন লক্ষণ সামান্ত বোধ হইলেও হুচিকিৎসকের হাতে পডিযা, তাহাই আবার নিচাস্ত আবশ্রক ৰলিয়া বিবেচিত হয়। স্তুতবাং যৎসামাজ লকণকেও উপেকা না করিয়া পৰ্ববাগৰ ৰিবেচনা কবতঃ ঔষধ ব্যবহার কবিশে কোন বিপদের সম্ভাবনা থাকেনা, নতুৰা যৎসামাক লক্ষণও পৰিণামে কষ্টকর বোগে পরিগত হিইতে পাবে।</p>
+<p>অত্যেক রো গব লক্ষণালকণের প্রতি বিশেষ দৃষ্টি না করিয়া চিকিৎসা ক্রিলে মলি সামান্তরণে কোন কোন ললশ দ্বীভূত করা যায় বটে, কিন্তু ন্দ্রম্যক গ্রন্থিকার করা নিতান্ত আয়ালসাধ্য। র্বোপের প্রত্যেকটা কারণের প্রতি দৃষ্টি রাথিযা চিকিৎসা করাই ক্রিয়। এষদ কি এই নিয়মেৰ ৰণৰ্জী হইয়া অনেক সময় আয়বা খানাপ্ৰকাল ছুরারোগ্য গীড়াদিও আবোগ্য কারতে পারি মধা-এশিলপুসি Epilepsy বোগ নিমলিখিত নানাপ্রকার কাবলে উৎপর্কত্ব</p>
+<p>CAUSES OF EPHLEPSY.</p>
+<p>নাৰ্দ্ধান সেন্টাবের কোন বৈধানিক প্রীডা।</p>
+<p>মস্তিকের উপর কোন ভগ্ন অন্থিওব পবিচাপ।</p>
+<p>পৰিপাক যন্ত্ৰেৰ (বা digestive organs) কেলি প্ৰকাৰ পাঁৱৰৰ্ত্তৰ।</p>
+<p>জরাযু বা uterus সম্পার্ক কোন প্রকাব পরিৱর্ত্তন।</p>
+<p>বক্তাল্পতা বা anæmia হুইতে।</p>
+<p>৬। বক্ত প্রধান ধীতু প্রকৃতি।</p>
+<p>কোন প্রক্বাব নৈতিক কাবণ হইতে যথা—ভয়।</p>
+<p>৮। পৰিপাক-প্ৰণালীৰ ভিতৰ ক্ৰিমিৰ বৰ্ত্তমানতা। from the pre-sence of intestinal worms</p>
+<p>কেবল একটা বোগেব উৎপত্তির উপবোক্ত ভিন্ন ভিন্ন কারণ স্বারাই প্রতিপন্ন হইবে যে, স্বধু একটা লক্ষণেব প্রতি লক্ষ্য রাখিয়া চিকিৎসা কবা নিতান্ত অপনিণামদশীৰ পরিচয় মাত্র।</p>
+<p>রোগের ১টা উদ্দীপক কারণের প্রতি দৃষ্টি করিয়া চিকিৎসা কবিলে অপ- ষাপব কারণজনিত উদ্দীপনা কথনই দুবীভূত হইতে পাবে না; নিম্নিখিত নিদর্শনই তাহার প্রমাণ স্তল যথা—</p>
+<p>এানমিধা Anamia জনিত কারণে এপিলেপ্সি হইলে লৌহৰটিত ঔষধ গারী যে উপকাৰ হইবে, অপরাপৰ ওষণ দ্বাৰা কথনই দে আশা করা বাইতৈ গাবে না। অপৰা মন্তিফেৰ প্লেগবিক বা বক্তাধিক্য নিৰন্ধন Epilepsy পীড়া উদ্ভৰ হইলে অপর পক্ষে গৌহনটিত ঔষ্ধদ্বাবা মহৎ অনিষ্টই সন্তব।</p>
+<p>কোন ঔষধ ব্যবহাৰ কালে চিকিৎসকদিগেৰ ইহা মুরণ বাখা কর্ত্তব্য যে, বোগ প্রতিকাবার্থে স্বাভাবিক নিব্রময়িক শক্তিই আমাদিগীকে বহুল সাইাস্রা করিতে গাকে। Ilygiene হাইজিন অর্থাৎ পবিষ্ণৃত স্থানে বাস, কি পরি- ঙ্গার জলবায়ু ব্যবহাবে দ্বারাও জনেক পমধ পীড়া আবোগ্য হইষা থাকেল ঔষধ ক্রবহারে কোন রোগীর প্রতিকার না হইলে অনেক্র সমূর আমরা স্থান পরিষর্তন এব নার্টাঙ্কটে ভারণাগি ব্যবস্থাঞ্চলরিয়া প্রাকি।</p>
+<p>কোন রোগী ১চিকিৎসাঁথীন হাইলে আদৌ হাইক্রিনক অবস্থার প্রতি জা त्रांशहे ठिकिश्हत्कत सार्थाने कुक्रुमा। अण्डानेत नांशक्रान उनांगवां द्वारांगत বিনাশ সম্পাদন করিছে পারিলে চিকিৎসক মাদ্রকেই তেছিয়যে সাধারুগারে ষত্ন করা উচিত। প্রস্কৃতপক্ষে বিবেচনা করিয়া দেখিলে, আত্মানিক নিরা- মরিক শক্তি অন্তবালে থাকিয়া আমালিগকে এত সাহায্য করে থেঁ, অনেক সমর সামান্ত ২০১টা ঔষধৰারা উপকার কাভ করিলেই নিরামরিক শক্তিকে উপেক্ষা করিয়া ঔষ্ধেরই গুণব্যাথ্যা করিয়া থাকি, বান্তবিক তালা আমাদের' লমমাত্র: নিমলিখিত একটী বিষয় গান্ধণ রাখিলে সহিজে গোধগামা জইবে। ৰখা--- কোন এক সময় ডাং ওয়ারিংস, ক্যাটার্মেনিয়া গ্রন্থ একটা স্ত্রীলো- কের চিকিৎসাব জন্ত তাঁহার এসিষ্টাণ্টেব উপর উষণ আর্দ্রিশ করেন, 'এসি- ষ্টান্ট তাঁহাৰ আদিষ্ট কাৰ্য্য সম্পাদনের পূর্ব্বেই উক্ত স্ত্রীলোকনী যথারীতি ৰতুরক্তপাতদারা পীড়া হইতে মুক্তিলাভ করে। অতএব উপরে/ ক ঘটনা। হারাই নিশ্চর প্রতিপর হইতেছে যে, আভাবিক নিরামায়ক শক্তিই রোগ প্রতিকারের প্রধানতম অবলহন।</p>
+<p>জীবিত শরীরে ঔষধ সকল সাক্ষাৎ ও গবম্পরিত ( Direct and indirect) এই চুই নিয়মের বশবর্তী হইয়া কার্য্য করে। বেলাডোনা আইরিসে, আৰ্শ্যট অৰ্বাই জয়াযুৱ গৈশিক বিধানে, কেন্থ্রোইডিস্ মুত্রশেরের গ্রিযাদেশে Neck of the bladder এবং কৃষ্টিক পেন্সিল ক্ষত প্রেশে ulcerations কাৰ্ব্য নৰ্শানই সাক্ষাৎ ক্ৰিয়াব নিদৰ্শন। এতদ্বাতীত অন্যান্ত সকলই পন্ন- শিরিত জিয়ার নিদর্শন। সায়শুল Neuralgia রোগে এলকেলিজন্বা আহেরাব্য করাই পরস্পরিত ক্রিয়াব নিদর্শন স্তল।</p>
+<p>ON THE ART OF PRESCRIBING MEDICINES.</p>
+<p>টিকিৎসক দিগকে নিয়মিত মত ঔষধ---ব্যবস্থাপত্ৰ বা Prescriptions कृतिछ भरगामित्वन कत्रा कर्छता ; अवः विरतठने कत्रिया (सथित बादमात्र উৎক্লৰ লাজাৰ্ধে ইছাই আমাদের প্রধানতম্ অবলম্বন। Prescription স্কার মনোযোগীতাই থিরাপিউটীক্ষের বিশেষ বিরেচ্য বিষয়। ব্যবহারায়<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">2</a></sup> २३ अखल्डांस Aduvans देखांतां द्वतिरिमेत्र गांहांस कता हत? ৩। ভাষিয়েক Comigens ইহাছারা বিসিঙ্গের কার্যাকে সংশোধিত ৰুৱে ৷ ৪। ভিছিকেলস Vehicles ইহাছারা উর্ধ সকলো ক্রিয়ার সমতা রকা কৰে মধা--</p>
+<p>Extracti Colocynthidis Co. --gr. xxx Basis</p>
+<p>Pil. Hydrargyri-gr. x Adjuvan.</p>
+<p>Extracta Hyoscyami-gr. v Corrigens.</p>
+<p>Syrupi q. s. m. Vehicle. Ft. Pil. xu</p>
+<p>Vin Colchici fl. drm is Basis.</p>
+<p>* Spt. Etheris Nitrosi fl. drm 1ss Adjuvan.</p>
+<p>Tinct Hyoscyami fl drm i Corregens.</p>
+<p>Aqua fl. oz. vss M.</p>
+<p>vehicle. • Ft. mist.</p>
+<p>ব্যবস্থাপত্র উপরের লিখিত নিম্নমাম্রসারেই যে সর্বানা প্রস্তুত হইবে, এমস্ত জাশা কথনই করিবেন না। কিন্ধু সাধাবণ গ্রীত্যমুসায়েই Prescription করচৰুত্তব্য। চিকিৎসক মাত্রকেই সর্ব্বদা স্পষ্টরূপে Prescriptions লিখা কৰ্তব্য এবং ঊষধের পবিমাণ ও মিপ্রিত প্রণালী স্বরণ রাধিয়া ঊষধ সেবনের নিরমাদি অতি স্পষ্টরূপে সহজ ভাষায় প্রকাশ করিবে। ডাং টম সন বলেন, চিকিৎসক Prescription ডিস্পেন্সেরিতে প্রেরণ করার পূর্বেই মকীয় मत्न्र ज्याने वाक जेनरवाक Prescuption विरमय मत्वारपात्मत महिष् পাঠ করিয়া প্রেবী করিবেন। নতবা সাধারণ ১টা ভুল বস্ত একুটা লোকের প্রাণ হানি পর্যস্তও সন্তবনীয়।</p>
+<p>अर्देश वित्युरम नानाचित कांत्राण छेरम नकंत्यत्र कित्रांत भूतिपूर्वन भूछि । নিষ্কবিশ্ব দীনাৰ ভাষাৰ আমাণিক খল।</p>
+<p>· Illiocynerd sy--- विगन दिगन वर्गक कान कान अवायत कार्या प्रजा- শতংই আসক থাকে , গায় : কেলেক গ্রেণ magemil salt সেখন ভারা শাত্র বিশিয়াবি সিক্রীশনের উত্তৈজনা বুদ্ধি কবে আটে, কিন্ত কোন কোন Idiocyncrasy গ্রন্থা কিব পনবাঘ &amp; মাত্রাতেই Salivation হইয়া থাকে। হয়ত উচ্চাব উপর আবে ৩০৪ গ্রেণ ব্রণীল ব্যবহাব কবিলে, এমনি কি পতন অধিস্থাপর্যান্তও হইঁতে পাবে। কোন এব সময় ওড্রাম পাবদের মলম ব্যবহারে ৮ দিনে একটা লোকের আগনাশ কার্ববাছেল। অলমাত্রায় opium ব্যবহারি ও কোন কোন সময় প্রশাপ, স্নায়বীয় ও সান্তিছের্ব বিপ্লব উৎপাদন কবত: সাংখাতিক ঘটনা ঘটিতে পারে। সময় সম্য ইপিকাকুয়ানাব আন্তাণেও কোন কোন ব্যক্তিব শ্বাস বোধেব উপক্রম হল। সেই প্রকার কোঁপেবার "ব্যবহারে Inflammation of the kidney, squill antoil of Furpentine JACICA লমন্ত শরীবে পুয় পুর্ণ দানা বহির্গত চইযা থাকে। চিকিৎসক মাত্রকেই, mercury e opum ব্যবহাব কালে কোন রোগীব Idiocynerasy আছে কি না, তৎপ্রতি বিশেষ মনোযোগ বাধা উচিত'। মাত্রা সহু করিতে পাবে না। একটা যুবকের প্রতি যে মাত্রা ব্যবহাব করিলে কোন ছৰ্ঘটনার সন্তাবনা নাই, কোন কোন সময তদতুরপ মারোব এর্বটী ৰুবতীর সাংঘাতিক অবস্থা হইতে পাবে। ঋতুমতী, ও গর্ভাবস্থায় ঔষদ ম্যবহার করিতে (Aloes) অভ্যস্ত সভর্কতাব আবশ্যক। শিশুদিগের অরপান কালীন মাতাকে Sulphuric Acid বাবহাব করিবে না, কারণ উদ্ধীরা হুঠাৎ ছগ্ধ নিঃসবণ বোধ কৰে এবং স্তরপায়ী শিশুব সাধারণ হস্ত সংস্পর্শেও ন্তম প্রদেশে নির্তিশর যন্ত্রণা অন্নতব হব।</p>
+<p>Age-ৰয়সের ন্ানা ধিক্যাত্মসারে ঔষধ স্কলেবও ক্রিয়ার ইতর বিশেষ র্ইরাপাকে। বলিক ও বৃদ্ধদেব অপেক্ষা যুয়কদেব ঔষধের ফল অতি জত - अर्क मिछ्ब्ह्या। बाबकात काल खेर्य मकलाव माखाव थांच विष्मेष मुष्टि या- अश्वित । যুবক হইতে বালক দিগের mercury অধিক সহা হয়। . Dr. Clerk ভাঁহার কুড়ি বংগরের বছরশিঁতার নিশ্চর করিরাইদে যে, ভিনি क्षेत्र वागरकत True Salivation नित्री क् करिनक मेरि। Beo- • fessor graves বিদ্যেচনা হারা স্থির করিয়াছেন যে বাজক দিলের সেলিভেরি গ্নেণ্ডের অসম্পর্ণভাবগতঃ ও বৃদ্ধপিগের উক্ত ক্লেন্দ্রের পাঁতন অবস্থান্দস্ত পারদন হারা প্রকৃত কণ Salivation হয না। অতঃপর বাণাবন্তার opium ব্যবহার কালে অত্যস্ত স্কৃত্ত কর্তাব দরকার। ১টা ৩দিন ক্ষম্প বাগক থা। ফোটা লডেনম দ্বারা, ১৪ মাস বয়ক বালক ও কোটা দ্বাবা ও কঁষেক সন্থাহ বয়ক বালক ৪ কৌটা লডেনম দ্বাবা বিষাক্ত হইষা ইহলোক পবিত্যাগ কবিয়াছিল। শৈশবাবস্থায় চন্দ্রে Blister লাগাইরা অধিককণ বাঞ্চিল ulceration জ eangrun পাৰ্যান্ত চইতে পাৰে। প্ৰাপ্ত বয়ত চইতে বালক দিগেৰ শৰীৰে জোঁক লাগাইয়া কিছকণ বাখিলেই অত্যস্ত বক্তপাত হটতে থাকে ও রক্ত বোধ কবিতে সমন সময় বডই আবাস স্বীকাৰ কৰিতে 💐 ।</p>
+<p>Temperoment and diathesis - 410 2126 5 5131 8 384 78 797 কিয়ার আদেক প্রিবর্ত্তন লক্ষিত হয়। opum দ্বাবা বক্ত প্রধান গ'ত হুটাজ মেলাঃলিক লোকদিগেব অধিক উপকাব দৰ্শে।</p>
+<p>Phlegmatic ধাত প্রকৃতিক লোকদিগের Bowels complains পার্কিলে Scammony, gamboge এবং Aloes বে প্রকাব সহ হইবে রক প্রশান বাত at Sanguine per, ज्यानक (जन ७ प्रक्रीना डेप्रामम कविता Antispasmodics বা আক্ষেপ নিৰায়ক ঔষধ সৰল বক্ত প্ৰধান ধাতু অপেকা Nervous temperaments অধিক সহু ক্ৰিতে পাবে অৰ্থাৎ পায়বিক খাড় প্রকৃতিতে উপকাবী।</p>
+<p>Habits ond mode of life-Hitlan weiny as altan unters রীত্যমুসারে ঔষধ সকলের ক্রিযাব ও সাহায্য করে। অধিক জনপুর্ণ নগন্ন বাসী. কি অধিক লোক একত্রিতাবস্থায় কোন পবিষ্ণাৰ বাঁয়ু বিৰহিত দিন ৰাসী, জগৰা ৱীতিমত থাৰাজুব্যেৰ অভাব জনিত মানসিক উৎবেগ বিশিষ্ট ৰা অর্থাভাব বিরহিত আমোদ লুলেপি লোকদিগের ধাতু প্রকৃতি ছইতে সাধারণ গ্রামধাসী দ্রিন্দ্রদিগের শারীরিক বীতি নীতিতে অবেক অগাদৃষ্ঠ পরিলক্ষিত হয়। সাধ্যরণ পরিশ্রমণটু গ্রাহ্য লোকদিগের চিকিৎসার যাহা জ যোগ করা যায় কি যাহা সহা হয়পুর্ব্বোক্ত স্থা ও আনোদ প্রিত লোকদিংগর কথমই তাহাস্পত্ হইবেনা। এমন কি কুখন কথ্য মৃত্যু পর্যয়ও সম্ভবনী লথ কোন কোন ৰাজির নিযাক উদ্ধ জভ্যাস হাবাও আনক সময় আচর্যাহিত ‘ হ্লুইতে হয় বগং—( ১ ) স্বীর্দ্রদেশী মোন্তাফা সাতৃর ধীমক একব্যন্তি প্রত্যেক দ্বোজ Drm iii opinm দেবা করিত। (২) কনষ্টান্টি নোপলবাসী একব্যক্তি লাড্যেকরোজ একডার্ম পরিহ্লান Corrosibe Sublimate প্রায় ৩০ বৎসর পর্বায় দৈবন করিয়াছে। Mr. Baker তাঁহাব চিঝগত বছদর্শিতা দ্বারা লি- খিয়াচেন খে, উত্তৰ ভার sবর্ষবাসী কোন কোন লোক প্রত্যহ ১ গ্রেণ চইতে আরস্ক করিয়া ২০ প্রেণ পর্যাস্ত Nux vomica সেবন করিয়াছে।</p>
+<p>উপরোক্ত বিষপায়ী লোকধিগের প্রতি সাধারণ বীত্যসুসারে মাত্র। নি- দ্ধাষণ ক্ষিলে কোন কাৰ্য্যই দল্পেনা। স্নতনা॰ উহাঁদিগের চিকিৎসাধ বিশেষ নতর্কতাসহ ঔষণধর্ষ মাত্রা নিদ্ধাবণ কবিবে দ্রুপ্রাক্ষান্তবে কোন ফোন মদ্য- পায়ীদের হঠাৎ অভ্যাসিক জিনিস ত্যাগ করছিলে অনিষ্ঠ ঘটিধার সন্তাবসা আছে কাৰ্কেই, তাহাদের চিকিৎসান অৱপরিমাণ Stimulants হারাই প্রথম চিকিৎসা করিবে।</p>
+<p>Race-ৰিভিন্ন জাতিতেও ঔষধ সকলের মাত্রা এবং ব্যবহারের তারতম্য হইয়া থাকে ৷'ভায়তবৰ্ষও ইউরোপ বাসীদেব শানীরিক প্রকৃতিতে অশেষ প্ৰকাৰ অন্যানগু বহিয়াছে। বলিষ্ঠকায় ইউরোপ বানীদেব একিউট্ ডিলিজে तास्त ( blood-letting ) s आनाक निवायक हिकिश्मा ( 2017) করা যায়, সে প্রকার চিকিৎসায় ভাবত বাসীদেব পক্ষে প্রাণহানী পর্যান্তও হুইন্ডে পাবে। এমন কি বড বড় মেডিকেল অফিগাবকেও ভারত বাসীদের প্রতি blood-letting আদেশ করিয়া পবিণামে কথন কথন যথেষ্ট পরিতাপ সক করিতে হইয়াছে।</p>
+<p>Passions and offections of the mind-</p>
+<p>মানসিক ভাবগতিক-মানসিক অবস্থার ইত্তব বিশেষে, ঔষণ সকলেয় ত্বার্ব্যকাল্লিন্ডার ও অনেক তারতক্ষ হইর। থাকে। মানুন্সিক ভাব ধারাণ থান্থিলে জেগন কোন অবস্থায় একডৌজ্ ওপিয়ামন্বারাও কোন কার্য্য প্রকাশ পারনা ৷ চিকিৎসক ও রোগীদের বিশ্বাসের উপর পত গত বাধা বিপণ্ডিও দুরীভূত হটুরা পাঞ্ হতরাং মানসিক বিখ্যান হারা অনেকানেক সমর अजीवदिन कन लाख केवा बादी।</p>
+<p>(mathbf{b})</p>
+<p>Cambination - asb खेरम यर्ड (कन बिरनहनाव महिच आर्यात के के না কিন্তু বিবেচনাৰ সহিত্র ২ । ৩টা ঔষধ সংযোগ-এলহারে অধিক ফল প্রদ। চিকিৎসকগাত্রকেই আদ সকলেৰ মিশ্রণেৰ প্রতি স্থাৰণ বাখা কর্ত্তব্য , বিশে- ষ 5: মূরকারক ও ক্রিমিনাশক ঔষণ সকল মিকচারকলে প্রযোগেই অদিক কাৰ্শ্যকাৰী হয়। উজিট্রেলিদেব মৃত্রকাবক ক্রিয়া আছে বটে, কিন্তু কার্ব- (नेट्रे अर् अर्गानियां अ क्रुटेन नहीर्यारा ग्वतभ कननासक, अड्ड आर्यारभ ক গনট চটাৰ না।</p>
+<p>জ্যালাপ. ষ্কেমনি 🖇 কলোদিছ ভ্যাদ বিবেচক উষণ সৰুল প্রত্যেকেই (कर्याण्वल गृह अत्यार्गं व्यापक कार्य) हथ। चन्त्रकावक छेरन मकन हेल्का- কুয়ানা ও ওাগম সহবোগে অনিক কাৰ্য্যকন। পক্ষান্ধৰ এলোজের বিবে- চন প্রিক ইঃপিকাকীগানা স্ঠায়াগে মৃত হচ্যা পড়ে এবং তেনবেন বা হায়ে- সায়েমাত্র সহযোগে উদবের বেদনা ।ক অপর যন্ত্রণা নিরবেণ করে। বিবেচক ঔষধ সকলেৰ ক্ৰিণা সোপ বা সাবান,স্বগন্ধ তৈল এবং এলকেলিৰসহ আনেক পৰিৰতিত হয়। নানা প্ৰকাৰ আক্ষেপিক পীডা সৰুলে বিবেচনাৰ্থ ওপিয়ম সহ ব্যবস্থা বড়ই উপকাবজনক। আইওডাইড অব পটাসিয়া, ওপিয়ম সহ ব্যবহাৰ কৰিলে সন্ধি কি অপবাপৰ বস্থাৰ আনক মৃত্তা জন্মায়। বিমিশ্ৰণ সমযে ঔষণ সকলোৰ ঋৰম্পৰ নিপৰীত ক্ৰিয়াৱ প্ৰাত চি৷কৎসক মাত্ৰকেই দুষ্টি বাথা কর্ত্রবা। যাদও সল্যশন অব্ ক্লোবাইড সহ নাইট্রেট্ অব্ সিণ্ভার একত্রিত ক্রিলে ক্রিয়ার বিশেষ কোন পরিবর্ত্তন হয়না বটে কিছু বাদাযনিক পরিবর্ত্তনে দেখিতে দ্ধিবৎ সাদা হইয়া পডে।</p>
+<p>Regulation of doses ना माखान नियमाननी।</p>
+<p>প্রায় অধিকাংশ ঔষদই অৱ বা অধিক মাত্রাগ ভিন্ন ভিন্ন ক্রিয়া প্রাঞ্চাশ কৰে। যথা--টাবটাৰ এমিটিক 🤮 – 🖁 গ্ৰেণ নাত্ৰায় খেদজনৰ ও কফ নিঃগাবক। কিন্তু := : গ্রণ মাত্রাৰ বমণোদ্রেক হয়।</p>
+<p>এতদপেক্ষণি আৰও ২ । ৩ গ্রেণ মাত্রা বুদ্ধি করিলে ভয়ানক বনি হইতে থাকে। এই গ্রকার ইপ্লিকাকেব ক্রেরিক সাত্রাৰ ভাবতযা। মুদাবে ক্রিয়ার ও ইতর বিশেষ হইয়া গড়ে। আধুনিক নিষমারুসাবে দেশা বার যে এই জ্ঞদশ সকল অন্ত্রায় আর মাত্রায় বমন নিনাবক ক্রিয়া প্রাকশে করে। নিউ- ট লি সাল্ট্ সপ্তল অগ্নিক মাত্রায় বিরেচক এবং পতা মাত্রায় মৃত্রকা বক হয়,, अभिम्रम कब मालाय डाक्ड क्रायेक माखाम मानक इटार्मिन रेडन &gt;-- २ जाम মাত্রাষ জনিটো ইউবিহিরি আরে গেন্দু ও মুর্যায়ের ভয়ানক উদ্বেজন। গুরুদাশ কবে, পক্ষান্তায় আবার ১ আৎ মানোম কেন্তাব অবেল সহ বিশ্বিক ষ্ঠ্রিয়া প্রযোগ কবিলে কি দু নি কি ব্লাডাবের কোরু প্রকরি উত্তেজনা প্রকাশ না কবিষা সন্দর বিরেচন ক্রিয়া প্রকাশ ফবে।</p>
+<p>আমধা সাধারণ আভ্যাসিক অন্তমানগবো নিয়’শখিত কাওক গ’ল মার্ত্র। বাৰহাৰ কবিষা থাকি ষণা-- ন দলৰ epoontuild dimৰা এক টী স্পুনজুল (চাথাবাৰ পূৰ্ণ চামচ) 🕽 💿 ১ ্ৰাম a De-sert-spoonlulএক ডেন্নার্ট স্পুনসুশ a table-spoonfulअब टिनिन व्यूनगुन n wine-glassfulএক ওমটিন প্রাস্দুর্ a tea-empfulএক টি কাপকুর a break fast cupful } b अ ? ?अक (तक फाहे, काल् उन )</p>
+<p>a tumble: ful}এক টাস্বলাব ফুণ্) The influence of diet - avit vivia mitiali vivia ales Bay নিচদ্বিৰ কাৰ্যাকাৰিত্বেৰ আনক নিকট সম্বন্ধ বৃতিয়াছে। সে সকল চিকিৎসক<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">3</a></sup> একটা শতদকে প্রতাব দেবা এবং বাহামারা গুবিণাযে প্রিসক্রিপশনের উপ- কারিস্তাক ৭ নিক্ষল করিছ ৭ প্রজান থাকেন।</p>
+<p>যখন যে ঔষণ বাৰহা কৰা যায় তাহাদেৱ কাৰ্যোৰ প্ৰবিধায় জন বিবেচনা পূৰ্বক আহাত্রের ব্যাস্থা করাও কর্ত্রনা। পশ্চান্তরে জীহোতের জনিয়মানিও ঔষধ মধ্যে পৰিগ গত - স্বস্কোষের বিষয় এই যে বর্তনান চিকিৎসক ীত্তকেই পথা ব্যৱস্থাৰ প্ৰাতি বেশ মনোনিবেশ কৰিতে দেখা যায় এব, ঔষধেৰ উপ- কাবিত্ব সন্ধন্ধ পথাৰাবা যে মহান উপকাব দশে, তদ্বিষ স্কলৰ ব্ৰিতে পাৰি- যাছেন। চিকিৎসকদিগের ব্যবস্থার বিকল্পে এবং বোশীদের স্বেচ্চচারিতা দোষে খাদ্যাগাদ্যের পবিশ্রিনদ্বাবা অনেক বোগী ভাল ভাল ঔষধ সকলের গুণলাভে বঞ্চিত চচৰা পডে। অতএৰ চিকিৎসকদিগকে ৰোগীৰ পণ্যের ব্যাস্থা কবিয়া তৎপৰ ডাহাদেৰ কাৰ্য্যাদিৰ প্ৰতিও দৃষ্টি বাখা উচিত।</p>
+<p>The beriod of the day at which medicines are administred বা ঔষধ ব্যবহাবের সমযারসাবে গুণাগুণের বিভেরতা। মাদক ঔষধ সকল সাধারণতঃ বিশ্রাম নিবাব ১ কি ২ ঘন্টা প্রবের ব্যবহার করিলে বিশেষ ফলপ্রাদ। ধন্মকাৰক উদদ সকল ব্যক্তিত নানচাৰ কৰাত স্থনিধাজনক। উত্তপ্ত বিচানা, সবলন্দাবে শসন এবং উন্তাপের সমতাবস্থায় তাতাদের কার্যোর সাহায় করে। পশিশ্বে মৃত্রকারক ঔষধনিচয়। দেশাভাগেত বানতার কর্ত্রন। এপোজ ও বেজিনাস বিবেচক সকশ কাঠিন্সগণতঃ আচোষিত হুইডে বিলম্ব হয় বলিয়া বাতিতে শগনেব পূল্য ব্যবহাৰ কৰিলে প্ৰদিন প্লাতে জিন্ধা প্ৰকাশ কন্থে কিষ্ট পাণশিক বিবেচক, সেনা ও কেষ্টবন্ধায়েশ শক্তাদ্বে প্রত্যায়ে বিধান কতবা। আগাবের পূর্বাপর ঔষধ পথোগে, কার্যাকাবিতা সহক্ষে হে যে ইতর বিশেষ হয় তৎপ্ৰাত ও চিকিৎসকদিগকে মনোযোগ বাগা উচ্চত। মথা--- কুহনাইন শুক্তাদরে আখক কায্যকনে, আরলেনিক, কড্লিভার্জায়েল্ পূর্ণ आधारमत अन्नहे छेनकावा। aniacul वा आम नानक छैर्म ममुर आहारम्यू ৩। ৪ খন্টাগর ষণন আহাবা বস্তু পায় পাবপাক চইয়া যায়, তখন ব্যবচার্যা। এরাস্ট্রি সাগু সেবনের অগ্যবাগ ১ প্রই মাই ৬ডিন প্রয়োগ উচিত নগ। ডোভাস্পাউডার, ইাপকাক, ত্রি এণ্টিমাণ ঘটিত কোন ঔষধ সেবনের জনতি প্ৰক্ৰেই 🖛 কি অঞ্চ কোন ভৱলদ্ৰব্য সেবন কয়িলে ব্যন হইবার নিতাই সন্তাবনা অগচ উক্ত ঔষন সকল হবালে বমন বাতী 🕈 অভ স্কৃতি প্রাণে ব্যবহাত হইযা থাকে, ভবে কাৰ্য কাৰ্ব কটবে না।</p>
+<p>LIGHT AIR AND EXERCISE of MICOL.</p>
+<p>বায় ও শাৰীবিক গ বিশ্ৰম। •ইচাবা সকলেই বলকাবক ঔষণ সক্তলৰ ক্রিযার সাচায্য করে। আলো, দাম ও শাধীবিক পবিশ্রমদ্বাব। শবীর বলিষ্ঠ হয, ক্ষুণা বুদ্ধি পাষ, এবং মাৰু সঙ্গলের বলবিধান কবে। বিঙল বাযুব্ঠিত অন্নক লব স্থানে আবদ্ধ বোগীব অক্সত বলকাবক ঔষণৰাবা উপকার হইলেও এক্সপাবস্থায কোন স্কর্মলেব আশা নাই। ডাক্তাব বেছিন নির্দেশ কাববাছেন যে, যে পমত গণ্ডমালীগ্রস্থ বোগী চলাফিরা করিতে অগম, তাহাবাও প্রিচাব বায় অবাহিত স্থানে বসিয়া থাকিনে।</p>
+<p>দিবসেব অধিকাংশ সমন কোন হাস্পিটাল ওবার্ডে কি পীডিত ব্যক্তির মরেৰ জাবদ্ধ বায়তে অভিবাহিত কৰা অপেয়া অন্ত যে কিছু তাহাই ভাঁগ। কোন জাফউলাগ্রন্থ বোগীকে জনেক সমন আট ভাডন প্রযোগ কবিয়াও যে উপকাৰ প্রাপ্ত ২ওয়া মায়না, প বঙ্গাৰ বায়, ও শ্রমবিমুখতাই যে ওঁহিার প্রধানতম কারণ, তদিবষয়ে ফুচিকিৎসক্ষাত্রকেই স্বীকাব কবিতে ছইবেল মাদক ঔষধ সকল পবিশ্ৰসদ্বাৰা ফিনা দশাইতে বিষত থাকাৰ অকটা বিৰবণ লক্হাট কত সাব ওযেল্টাৰ স্কটেৰ জীৰনীতে বিবৃত চইযাছে।</p>
+<p>CATHARTICS OR PURGATIVIS.</p>
+<p>াববেচক ঊষণ গশ্বপ্পে ভূমিকা।</p>
+<p>যে সমস্ত ঔষধদ্বাৰা অন্ত্ৰেৰ ক্লমিবৎ গতি বুদ্ধি কবে, মলের ভবলত ক্লমান, ও বাবে অধিক হইয়া পডে, তাহাদিগকে বিবেচক বলা যাইতে পাবে।</p>
+<p>বিরেচক ঔষণ গকলেব ক্রিয়াব তাবঙন্য অনুসাবে তাহাবা তিন শ্রেণীতে বিছক্ত হয়তে গারে।</p>
+<p>(&gt;) যে সমস্ত ঔষধদ্বাবা অত্যন্ত অধিক পশিমাণ ( দান্ত হইতে থাকে, তাহার্লিগকে ডাষ্ট্রিক্ পার্গেটীব্ বলে, এই খেনীছ এষণ সকল ডেক্টিভেস্য ( Derivation ) জিলাৰ লত এবহাত হব।</p>
+<p>(২) কতকগুলি ঔষধ আছে যে, তাহাজার সুবনাস্তে অচুব পরিমাণে জলীয় ভেব হয়, ভাহাদিগকে চাইডে গগম গাঁগিটিৰ ৰলে। (৩) যে সমস্ত ঔষধন্বারা অস্ত্র পরিমাণে দাই হয় ভাহানিগাক লাক- সেটিব, এপিবিশ্বেনস বা মৃত বিবেচক বলে।</p>
+<p>THE OBJECT FOR WHICH THEY</p>
+<p>ARE EMPLOYED.</p>
+<p>বিরেচক এমধ সকলের ব্যবহারের উদ্দেশ।</p>
+<p>() অন্ত চটতে অপন্থিপক দেশ্যাদি ও গুটিশ প্রাপ্ত মল নির্গত কবণার্থ।</p>
+<p>(২) আছ হটতে জলীয় পদার্থ বহিগমন জন্য।</p>
+<p>(৩) বিদ্রিযারি সিজিষদনর উদ্তেজনা রুদ্ধ করিষা লিভার চইন্ড পিতৃ, াান্রিযুাল হইতে প্যান্রিযেটিক জুস নিঃস্বণ কবা।</p>
+<p>(8) সমস্থ শরীবের শোষণকারী পদার্থের ক্রিয়া উত্তেক্সিত করণ।</p>
+<p>(a) हेल्डेहोहेलन् त्रिडेकांग्र भग्राखरनंत्र किंगांव खाधिका कवडः छेहा- দের নি: নবণ বাড়াইমা কিড্নি ও মন্তাভ আভান্তবিক বন্তাদিব বক্তাধিকা দুবীভূত কৰণ।</p>
+<p>(৬) শরীরেব অক্তাক সিক্রিশনেব বৃদ্ধি কবা যথা--- মৃত্রকরণার্থ কোন ঔষধ বাবহাবের পর্ব্বে বিবেচকাদি প্রয়োগ।</p>
+<p>(৭) ডেরিভেটিব নিয়মের বশনতী হইয়া দুববন্তী আভ্যস্তরিক যন্ত্রাদিব উপল বক্রিয়া প্রকাশ করা। যথা-- ক্রেটিন অযেল ব্যবহারে সন্তান রোগের প্রতিকার এবং দুষ্ঠিত জব অভ্যস্ত প্রলাপ বর্ত্তমানে ঘাডের পশ্চাৎদিকে থিষ্টাৰ প্রযোগ।</p>
+<p>(৮) বঙ্গ নিঃসাবক ঔষধ সকলেব ভাষ নানা প্রকাব পেলভিক ভেনে- ধস ও নার্ভের প্রতি উত্তেজন। প্রকাশ কবিষা পথস্পরিত কার্ষ্য করা।</p>
+<p>OBSERVATIONS ON THEIR USE</p>
+<p>(১) আধকাংশ বিরেচক, বাবহারের পব বিরেচনাত্তর অল বা ক্লমিক পরিমানে দোষ্ঠ কাঠিক জন্মায. যথা---</p>
+<p>Bhei (रेकाठे- बांदशायव भय अभिक गरिशाल, এव: क्यांडाय अखन গু শাবনিক বিধেচক ঝবচাবের পর অন পাবমাণে কৈছি কুঠিন হউষ্যা থাকে।</p>
+<p>(&gt;) অধিকাংশ বি অপকই অন্ত্রেব কোন নির্দিষ্ট অংশের উপর জিয়া প্রেকাশ করে, মণা-কের্ব্যমল, প্রুলাপ, কলচিকম দকলেই তিষ্ঠিনস্কে উদ্তে জত কৰিণা পিন্তাকাক্ষহইাত, পিন্তনিঃসবণ বৃদ্ধি কবে০ এলোক ভ রেষুনিব ক্রিণা কোলন ও বেষ্ক্টমের উপর প্রভাবিত হয়। কাৰ্ণিক ও ই গলাক বিবেচক সকল সমন্ত আস্ত্রন উপব কার্য্য কবে।</p>
+<p>(৩) কোন ২ জাবচক সেবন ব্যতীত চন্দ্র প্রদেশে মর্দন বা চন্দের নিয়ে পिहकाविदाता दारान कवितन मन्नुर्व मा ठठेत्व कर्शाक्ष कार्या मनाय, মগা - গশাল, কোটন আমল, কণাত্র ইত্যালি।</p>
+<p>(৪) মৃত সিবেচক ন্যবহাবেৰ পূল্বে বোগীৰ শাৰীবিক অৰন্থা, ধাত্ত প্রকৃতি, ও ইন্টেও সিনাক্রনি, আছে কিনা তৎপ্রতি পক্ষ্য বাধা কর্ত্তবা।, छक्सन, तुद्ध ७ निवळ्वांवछाव नित्तहक भवित्मय, शावेलम वा जन्द्रांश नर्ह. মানে এলোজ, এবং জ্রু ফটলা বা গণ্ডমানা প্রপীর্ভিত ব্যকিকে পাবদষ্টিত विरिक्ष कथनडे निभान कछना नय ।</p>
+<p>সাধারণত: স্মরণ বাথা কর্ত্তবা বে, মৃত নিংহচকদারা অভিপান সংস্থাধিত হইলে ক্লোটন অবেল, ইলাটিলিম্যু, অগবা অস্তান্ত ডাষ্টিক পার্বেটির কল্পপিও ব্বেস্তেয় নয।</p>
+<p>(c) छेक जमान (गरम नांगनिक विरवठक विरमय : मालर के खब भाग- নেসিয় অধিক পরিমাণে ক্রিনা দর্শাষ।</p>
+<p>(৬) বিষেচক ঔষণ সকল বক্ত প্রধান ধাতু চইতে ম্যালাঙ্কলিক, দিপেতে এনং গুৰুষ জ্ঞান্তি অপেক্ষা স্ত্রীক্ষান্তিতে কিছু অধিক মাত্রায় ফল গ্রদ।</p>
+<p>(৭) স্ত্রীশোকদিগের প্লতুর সময় শিবেচক নিতান্ত নিষিদ্ধ, এব প্রভা- বস্থাৰ দিতে হইলে অত্যস্ত সতৰ্কতাসহকাবে নিধ্ৰেয়। এতলানস্থায় মূল ৰকান, জডাযুর নিকটবর্ত্তা বশিষা,এলোজ অপেক্ষা ক্যাষ্টার অন্তেন্ত্র ব্যবহারেশবোগী মপথা কমন্দক শন মৰ্ সেনাও ব্যবস্ত হইত্বে পাৰে।<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">4</a></sup></p>
+<p>(৮) কুবার্বা প্রভৃতি উত্তেজক বিবেচক সকল, বুদ্ধ ও বাধীক দিগের পক ফলদান্নক, পক্ষান্তরে লাবেণিক বিরেচক সর্বথা প্রতিজ্ঞা।</p>
+<p>(৯) বিরেচক ঔষ্ণ, আভ্যাসিক অপেতব্যবহার করা বড়ই অন্তাগ, এমন कि भविगाम के इामाना जिम्त्भ्यां ना अधिमान्त अपूर्णि द्वारवाना तान সকলের উৎপত্তিব ভিত্ত সংস্থাপিত হয়।</p>
+<p>(&gt;•) आर काक अकांव (कार्ड रेके ठांस निरनहक छेराध 'वानहांत वुद्धि युख- ন্য। এমন কি আনেকানেক লোক আছে যে প্রভাৰতঃই তাহাদেব কোষ্ঠ ৰাঠিৱা থাকে। যে সমস্ত শোকেব শাবীদিক স্নন্ধতাৰ কোন দোষ নাই আছা- দেব পক্ষে বিরেচক হাান জনক, এবং যে সমস্ত জীলোকেব হিষ্টরিষা রোগ আছে তীহা দিগকে আক্ষণ নিৰ্বাৰক ঔষণ ব্যৰহাৰ না করিয়া বিবেচক াৰহাবে কেন্নত কণ প্ৰাপ্তিৰ আশানাই।</p>
+<p>(১১), কোন বোগীকে 'চকিৎসাকবাৰ পূৰ্ব্বে বিৰেচক ব্যবহাৰের পব বাহেব বর্ণাদিও আগে পণিজ্ঞাত না ১ইখা, অঙ্গাক্ত ঔষধ প্রধোগ করা কর্ত্রনা নয়। এলোজ ব্যরসাধের মর জন্তু হাত বে মিউকাস নিস্ত হয. তাহা আমাশযের স ১০ এবং সালনার ব্যবহারের পর মলের বর্ণ দেখিলে পিত্ত নিঃসহণের সাতক ভ্রম হয়।</p>
+<p>(&gt;२) बिरवहक छेवन गकन वान्झारव, कछ गमग भव रकान रकान छेव- ধের জিমা প্রকাশিত হয়, তদ্বিষয় ।চকিৎসক মাত্রকেই স্থবণ রাখা কর্ত্তনা। যপা--লাৰ্ণাক বিবেচ্যকৰ ক্ৰিয়া ও। 🛙 ঘণ্টাৰ প্ৰকাশিত হয় বালয়া নানা প্রশাপ জ্বাদিতে ও এক্টিব্ ডিজিজে ব্যবহাত হয়। ক্রেটন জ্যেল ২। ৩ মন্টাৰ ক্ৰিয়া প্ৰকাশকৰে। জ্যালাপ, স্বেগনি পেছোজ, সেনা, ৩। ৪ ঘণ্টাৰ भाषा कार्याकावी कत्र, कराव्य काहित आत्म s अभवा अपकी खत्र ; आत्माक পকার কাঠিত গশতঃ শীঘ দ্রীভূত হয় না বনিয়া সেগনের করেক পটাপর কাৰ্ষ্য রশায়।</p>
+<p>( ১৩ ) ঔষ্ষ সকলের পরুস্পাব বিনিশ্রভার তাবতমা অরুমারে- বিষ্ফেন ক্রিবারও ইতর্ষদিশের হেরা পড়ে, বগন-কলোসিত্ত কপুর সহ আয়োগ ক্ষুবিবে ভাচার বিছেচন শক্তি বুদ্ধি পার। ক্ষিত্ত কপু'ব সহ এলোল ব্যবহাব খরিলে এবেয়জের কিন্তা মৃত্ও অহুবা ছইচা গারে। কেনি পাবনার আক্ষেপিক কেঁগানিতে বিবেচক বিধান করিতে ওলিয়ম বা আজিং সংযুক্ত কবিয়া প্রয়েগ করাই উপ্রদার জনক। অন্তান্ত প্রীড়ায় অপরাপর বিরেচক সকণ সেনা কি লাবশিক ৰিবেচক ও কেলমেলা সৃষ্ঠিত রোজিন ঘটিত বিরেচক একযোগে মাবহার করিলে বিশেষ উপকাবী হয়। আগর পক্ষে কোন নিবেচক ঔষণ সহ এরোমাটিকস্ অবেল অগবা সাবান মিত্রিত করিয়া প্রযোগ করিলে অধিকাংশেবই বিবেচন পাঁকি পিথিল হইবা পডে। বিরেচক সহ সামাত পরিমা একটাই চাবেগাইমাস মিলিত করিলে কুছন ও শুন বেলনা নিবাবিত হয়।</p>
+<p>(১৪) এপোপ্লেকলি বা সন্তাস, মেনিয়া বা প্রতিপতা এসকেক্সিয়া বা স্থাস কষ্টাৰস্থায় বোগী যপন বিবেচক পীল, মিক্চাৰ সেবনে আপাৰগ কি অনিচ্চুক থাকে, তদগভাষ ক্রোটন অযেল ২০১ বিন্দু জিইবার ফুল সংস্থাপিত ক বিলেই অভি প্রায় সিদ্ধ হস।</p>
+<p>(১৫) চিকিৎসক যুগন বিবেচনান্ধাবা জানিতে পাৰিবেন মে, বেষ্ঠম জগবা কোলন কভক পরিমাণে মণপূর্ণ বহিষাচে, তখন অস্ত্র প্রিছার করণার্থ এনিনা বা পিচকারী দ্বাব্যও বিবেচক ব্যবহার করিতে পারেন। এক্সাবস্থান্ দ্রই কি এক আউন্স কেষ্টার মধেন নিশ আউন্স পরিমাণ উষ্ণ জলে ফেলিরা তৎসচ কিছু টাার্পণ তৈল নিপ্রিত কবতঃ রেন্টনে প্রবেশ কবাইলে উদ্দেশ্ব সিদ্ধ হয়।</p>
+<p>(১৬) বিবেচক ঔষধ সকল ব্যবহাবের পর বোগীকে অধিক পরিষাণ পৈতা সেবন করিতে নিষেধ করিরে।</p>
+<p>( &gt; ) পূর্ণ আহাবের অব্যবহিত পরেই বিরেচক অবিধেয়। গভাবশ্বার, ক্যাটামেনিয়া বোগে, নিতাস্ত চুর্বলাবস্থায়, কি নিবক্তাবস্থায়, পরিপাক গ্রণালীর ইন্জানেশনে অপবা পেরিটোনাইটীস বোগে বা তুর্বল ও রুজনিসের, रहि छार्थाझा है म् रवारंग निरव्रठक छेवर कथनहे नग्रवहात कर्छना नम् ।</p>
+<p><em>Scan pages 1–26 of the <a href="https://archive.org/details/dli.ministry.28004">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p9-1">
+<p>অব্বেড্</p>
+<p>660</p>
+<p>820</p>
+<p>(मारादेख, जन, दि.क</p>
+<p>ন: ইটেট অন কপার</p>
+<p>829</p>
+<p>স্কুটেট অব দিলভাব</p>
+<p>রেয়ার । রিলিব স</p>
+<p>803</p>
+<p>[Skt.]</p>
+<p>মেটকো লিগস</p>
+<p>835</p>
+<p>827</p>
+<p>ज्ञगानक वो कार्य</p>
+<p>8+A 11.7</p>
+<p>৪০৮ টাাপিক এসিড</p>
+<p>.820</p>
+<p>াশন্মৰ, বাইম&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>দ্বারে প্রক্ষেক প্রিসুক্রিপ্শন্ চারি অন্সে বিভস্থ হইতে পারে।</p>
+<p>&gt; ८८वनिन Basis वा मून अभी र देवारे विमुक्तिन्भरवत्र खासात्र के म विद्या&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>ঋষু ঔষণ বাগস্থা কৰিবা পণোর প্রাত দৃষ্টি ন[্বাপেন, তাঁভাবা নিশ্চম জানিন এখন দুদ, সংহাযাগান্য একটা বান্ধনকে উপেক্ষা করিব। উন্নহার্মা কাধানপ্রম&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>বিষুৰ বেন্দ্ৰ হস্টত, ভণ্ডর দলিণে উভয় পার্বে 🗢 ডিএী পরিমাণ তান 🖏 আবান ৰবিয়া এবিগালত, বৃহাত্বে ইংবেজাতে Tiopics ট্ৰপিত্স কছে।&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="chapter.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. বিরেচক শ্রেণী নির্ভাগ">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. বিরেচক শ্রেণী নির্ভাগ
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

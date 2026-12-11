@@ -1,0 +1,529 @@
+
+<!doctype html>
+<html lang="bn" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-dli-ministry-28004-text/anthelmentics-class.html">
+<link rel="prev" href="chapter.html">
+<link rel="next" href="emetics-class.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. ANTHELMENTICS CLASS. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-anthelmentics-class" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. ANTHELMENTICS CLASS.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">ভৈষজ্য ব্যবস্থা প্রণালী (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hand-book-of-practical-therapeutics.html" class="md-nav__link">
+<span class="md-ellipsis">
+HAND BOOK OF PRACTICAL THERAPEUTICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. বিরেচক শ্রেণী নির্ভাগ
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. ANTHELMENTICS CLASS.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="anthelmentics-class.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. ANTHELMENTICS CLASS.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-anthelmentics-class" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ANTHELMENTICS CLASS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="emetics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. EMETICS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diaphoretics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DIAPHORETICS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="diuretics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DIURETICS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sialagogues-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SIALAGOGUES CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alteratives-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ALTERATIVES CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="emmenagogues-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. EMMENAGOGUES CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="counter-irritants-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. COUNTER IRRITANTS CLASS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tonics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TONICS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="carminatives-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CARMINATIVES CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="stimulants-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. STIMULANTS CLASS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="narcotics-class.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. NARCOTICS CLASS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-anthelmentics-class" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 ANTHELMENTICS CLASS.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-anthelmentics-class">Chapter 2: ANTHELMENTICS CLASS.<a class="headerlink" href="#chapter-2-anthelmentics-class" title="Permanent link">&para;</a></h1>
+<h2 id="21-anthelmentics-class">2.1 ANTHELMENTICS CLASS.<a class="headerlink" href="#21-anthelmentics-class" title="Permanent link">&para;</a></h2>
+<p>Corroborant or Preventive anthelmentics</p>
+<p>কবোবোবেণ্ট বা প্রিভেণ্টিভ এন্থেল মেণ্টির।</p>
+<p>স্পেসিফিক এন গাল্ মেণ্টিকন্—যে সমন্ত ঔষধ স্বকীয় লুকায়িত বিষাক্ত শক্তি দ্বাবা অন্ত্রহ কৃমি দিগাকে নষ্ট কবে তাহা দিগকে স্পোসিষ্কিক ভার্মিফিটজ্ কচে খণা – কেষেলা, কুসো, ফিলিকস্মাস্, সেণ্টেনিন্, পোম- প্রেনেট, টার্পেনটাইন, ইত্যাদি ঔষণ ধাবা কৃমি সকলের জীবন বিলষ্ট করিয়া ৰহিৰ্গত করে। ইতাদেব প্রয়োগ কবার পব বিরেচক ঔষধ ব্যবহার কর্ত্তনা।</p>
+<p>২। ষিকানিকেল এন্থান মেন্টিক-এই শ্রেণীস্থ ঔষধ হারা ক্লমি দিগকে উত্তেমিত ও সিত বিক্ষত করিবা তাহীদের হান প্রিব্রন করত: অভ ছানে माहेर्ड बांधा कतांत्र। এই लिगित गामा मांख २छि छेग्म बधा-छिनकाईणिश्म ও কাউহিছ। ইহাদের ন্যবহাবে কৃমি সকল জীবিতাবস্থায় ৰহিৰ্গত হয় अतः देवारमञ्चरमार्ग अ निरतर्ठक गुन्द्रमा।</p>
+<p>। পার্গেটির এছান মেণ্টিক-লে সমস্ত বিরেইকে ও ধনর বারা আর । আলোণীর হুমি সকল মাদাব সদে ২ বটিগঁত উইয়া পড়ে ভাচা দিগকৈ পার্গেটিৰ এছাল নেটিক কছে । ইহা দিগের দার্রী পরিণাক প্রণালীব পেরিও টাগটিক একশনী বুদ্ধি কবিয়া ও আত্তমিত সঞ্চিত সিউকাগ সকল পরিষ্কার করত এককালীন বহির্গত হইয়া যায়। ইষ্টাদের ব্যবহারে যে সমস্ত কৃমি ৰহিৰ্গত হয়, সাধাৰণতঃ তাহাৱা জীনিত থাকে, নিয়েচক खेरम गढल थांग এहे (अनी-जुक किंड उनारमा रहमनि, कालान हेठाताहे প্রাধ্যন।</p>
+<p>8। कत्रात्नात्तर्गठे ना शिल्लनोंहेव अष्टांन मिन्टिक- এই म्वनीच खेवन: বাবহার করাৰ পুর্ন্ধে ইনটিষ্টাইন ও সিষ্টেমেৰ যে যে অবস্থায পেবেসাইড্ সকণ পরিই দ্বিত হয় তদ্বিষয় পরিজ্ঞাত হওয়া কর্ত্তবা; তৎপর চিকিৎসক দিগকে ইন্টে এইনের সেই সেই অবস্থাকে দুবীভূত কনিতে হইনে। সম্প্রতিক দেখা যায় যে হকলৈতা, ও অস্বান্থ্যকৰ থাদ্য জ্বনিত ইনটেষ্টাইনের সিক্রি- শনের দোমিত অবস্থায় পেবেসাইড দিগেব উৎপত্তি সম্বন্ধে সাহায়া করে। উপরোক্ত অবস্থাকে দুর কবিতে হইলে বলকারক ও লঘু আহাব, ফেরোজি- নাস ঔষণ সকল এবং বিটার ইন্ফিউশন হত্যাদি বিধেয়। বপেষ্ট পরিমাণ সাধারণ লবণ আছার, ও উষধ রূপে সর্ব্বদা ব্যবহার, বড়ই উগকারী। লবণের অন্থপস্থিতিতে পেৱেয়াইড সুকল উৎপন্ন হইতে সাহায্য কৰে। ডাংপেসিন্ন আদেশ করেন হাইড্রোক্লোরিক এসিড ডাইলিউট সহ ইনকিউশন কোগাশিগা বেস উপকায়ী।</p>
+<p>নিম্বলিখিত ঊষধ সকল রুমিনাশার্থ ব্যবহৃত হব।</p>
+<p>১। আয়েশ আব্টাপেনিটাইন।</p>
+<p>२व (मनम्ब)</p>
+<p>७। (क्यामा)</p>
+<p>৪। সেন্টোনিন।</p>
+<p>৬।. পোষত্রেনেট।</p>
+<p>Oil of Turpentine.</p>
+<p>Terebinlling oleum</p>
+<p>আলে অৰ্টাপেন টাইন।</p>
+<p>টেরিবিছিনা অশিমা</p>
+<p>লেযোগকণ ৫টা ।</p>
+<p>&gt;। कनुकक्षन् अव् हार्श्निहेन्। माख -&gt;- २ छास्न।</p>
+<p>২। এনিমা অব্টাপেন্টাইন্।</p>
+<p>৩। লিনিমেণ্ট অব্টার্পেন্টাইন।</p>
+<p>৪। বিনিমেন্ট্র অব টার্পেন্টাইন এণ্ড এসেটিক এসিড ।</p>
+<p>৫। অক্সযেণ্টম অন্টার্পেণ্টাইন।</p>
+<p>মাতা। &gt;০ মিনিম — ৪ ডাম।</p>
+<p>किशा । हिर्मिडेटनके, कातभिरनाहेन्, डारबरवटिक्, डारब करकटिक, हिन- টিক, এণ্টিম্পেজ্যডিক, এস্টিন জেণ্ট, এছাল মেণ্টিক এবং কেথাৱটিক। ৰাজ প্রায়োগ জৰিকোসাযণ্ট ও কাউন্টাৰ ইবিটেণ্ট। ৮-৩০ মিনিৰ মাত্রায ডাইউরেটিক এসটি নজেণ্ট ৬ ষ্টিপটিক ।</p>
+<p>২ দ্রাম হইন্ডে &gt; আউন্স মাত্রার এছাল্ সেণ্টিক ও কেগাবটিক। ইহা গম ও অনেওর কুরুম সহ মিশ্রিত কবিয়া ইমলশন কপে ব্যবহার কবা যায় এষং ডাং কোপলত্ম ভৈলের থারাপ আশ্বাদ নিবন্ধন বমনোদেক নিরাধনার্থ টিংচার কেপসিকম সহ বিধান কবিতে অন্তমতি দেন। টার্পেন টাইন সেধনের অৰাৰহিত পৰই পাঞ্চলিতে ঈষৎ উষ্ণ বোধ হয়, তৎপৱ প্ৰথমতঃ উত্তেজনা অস্তুত্ত অতঃগর ধামনিক অবসাদন উৎপন্ন কবে। ইহা বক্ত প্রোতে মিশ্রিত হইবামুত্র ঘর্মাও খাস প্রাখাস পণে নির্গত হব।</p>
+<p>অধিক মাত্রাণ ব্যবহাব কবিলে বিবমিধা শিবোম্বর্গন, তৎপর ভেদ বা পারলিং হইতে থাকে। ক্রমে অন্থিরতাও মত্ততাব লক্ষণ উপস্থিত হইয়া প্রবাপ বকিতে থাকে, কোমা, মৃত্রবুচ্ছ ও কিউটেনিয়াস্ ইরাপশন সকল এহির্গত হয়। ইহা ইউরিনেরী অরক্রেল উপব কার্য্যকবে কেহকেহ নিতা आखं रहेशा. १८७, এবং প্রস্রাবের সহিতে রক্ত ব্রহিন চটা 5 খাকে।</p>
+<p>Fomentation वा (अम (म 9या। हेठा घावारू आवाली (ऊ (अम (म 9या) पाइ, बाहारक माधावनुकः ठार्मनहाइन् हे न Turpentine Stupes करहा</p>
+<p>নিষ্ণাখিত ২ প্রশালীতে বাছ প্রযোগ বিশেষ উপকারী খা - ২ । কত টুক্রো ফেলেল বেশ গরন জলে ভিজাইলা নিংড়াইলা ফেলিনে, তৎপর উহার উপद्भ यह श्री श्रिमन हार्शन टेडल किंहेरेरा द्वागन्ताल आसाम कहि! र । একটকবো নেকড়া আর্পিণ তৈলে শিক্ত কুরিয়া পাঁর্টিত ছানে ভাপন করের: একখানা ফেব্রেল উত্তাপে গরম কণিয়া উক্ত নেকড়ার•উপরে দ্বিয়া চাপিয়া ৱাথিলে উদ্দেশ্ৰ সিদ্ধ চটাৰ।</p>
+<p>आम शिक अत्याना । ठाइकारा किनाल देश या ह भीका आदागी गरक अरमाध छेम्ध ना इडेक, उलाह यथन छेल्ब कांलिना छाठ जनर उरमई यावर्ड (तमना थाक उन्दराय উन्दार्ग देशा राज अठास डेशकरी। हिः भागाई- টিদ বৰ্তমানে ইহাৰ এনিশা মলমাৰে প্ৰবোগ কায়লে যথেষ্ঠ উপকার দৰ্শে। Intestinal Hamorihage ৰাম্ব্রাদি হইতে ৰক্ত আৰু নিষারণার্পে? --&gt; * বিন্দমাত্রীয়, প্লত্যেক অর্দ্ধ বা এক ঘণ্টান্তব ব্যবহাবে আশ্চণ্য প্রতিক বি বান্ত 'ফরা যায় টিইন্যেড ফিবারে যখন বোগী নিতান্ত অজ্ঞান চইয়া পাঁউ, প্রা- লাপ ৰকিতে থাকে, হাত পাদেশ নাদশন গুলি ঘন ঘন কম্পিত হুইাৰ্থ পাকে (Subsultus Leadinon &amp; NIC MAR BIN ( COMA) ENTRY BUSARDA. প্রাভ্যস্তরিক কি এনিমা আকারে বাচ্য প্রযোগ করিলে কোন কেনি সময় বেন মৃত দেহে জীবনোৎপাদন কৰে</p>
+<p>किस्यात भारतन किराव वा शृत्रिका खात वर्णि न नगवन्तर जाः खादम्, जाः টাটিউণ আদি অনেকানেক চি কেণৎক ইহা প্রযোগ করিতে অন্তুম্র্রি দেন) কিন্তু বিশেষরণে প্ররণ বাধা কর্ত্তব্য যে যথন উদ্বে বায়ুজ শিষা কটু দায়ক ৰুষী উঠে, তদৰুস্থাৰ ইতাৰ এনিমা ৰা উদবোপৰি দ্বেদ ন্যবহার করিলে কাউণ্টার ইলিটেণ্ট হইয়া আশ্চর্য্য উপকার করে। অভ্যেষ্ঠৰিক যন্ত্রাদিব প্রাদাঠিক অবস্থায় টার্পেন্টাইন ষ্টপ্ বিশেষ প্রপ্রথন। गिउँर्यानिया, भूगाइँछेम्, बन्काइँछेम्, लगावकान छाइँछिम्, गार्ष्ट्राइँगेम्, মিট্রাইটীস, পেবিটেরেরাইটিস, ওচ্চেবাটীস, এবং গেষ্ট্রটীস, ইত্যাতি নানা ছাঁনেৰ ইন্ফুাবেশনে টাৰ্পেণটাইন fomentation ভাৱা</p>
+<p>ৰহুল উপকার দর্শে। (3 ইনের · ইনক্রামেণনে টার্গিণ 'লেলের এনিয়া ( उभाउँभ- কারী শিনিফ্রাইটীয় বোগে টার্পি তৈলেক লোমেণ্ট ব্যবহাব করিয়া তৎপর भूनतीय गांगाईरेंग छेशकात इहेरा १ कि एक वाक्स आहे। हो प्राय देश, ইণ্টাব নেলী ব্যুগহাৰ ক্রাযায় বটে কিন্তু বিহুত আস্বাক নিৰন্ধন স্নোগাঁব পক্ষে বড়ই অন্থবিঁণা হইয়া পড়ে এবং ইহা হইতে উপকারী আর &amp; অনেক ওঁষধ আছে হুতরাং ৩ত ব্যবহার্য্য নয়। ব্রেইনেব ইন্ফ্রামেশনে মন্তকে ইহার বিনিমেণ্ট মৰ্দন কবিলে উপকাৰ দৰ্শে। লাংয ওলিভাবের কনজেসশন রোগে-- টার্পেনটাইন ফোমেন টেশন অভাস্ত উপকাৰী। স্পাইনেশ মেনিঞ্জিমাতে কন্জেসশন হইপে এই প্রকাবে বিধেয়।</p>
+<p>আভাস্তবিক রক্তবেশের্বে বক্তকাল ১টতে টার্পেনটাইন ব্যবহৃত ১ইশা ন্দাসিতেছে। হিমপ্টাস্স, তিয়েটেযোগ্স, হিমে টিউবিধা রোগে ১০ -- ২০কি এ০ ফোটা মাতাৰ ইথা বারস্বাব প্রযোগ করা যায় কিন্তু যখন তাসটেট অব্ বেড কিছা পারকোবাইড অব্তাযরণ কার্সাদশাইতে অণীরগ হয়, তল- বস্থায় ইহা বেশ অদিবের সাহত ব্যবহৃত হইতে পাবে। ইউটাইন হেনোবেইল, বিঙেং ফ্রমগাইলস, ইপিস্টেক সিস্ এবং মাঘাতিত হান হইতে রকলাব, জোক্ষ্ট স্থান হইতে ও দস্ত উৎপটিনেৰ গর রক্তপাত ছইলে অভ্যন্তৱিৰ ও ৰাহ্যিক উভয় প্ৰব্যৱেই ব্যবহাত হয়।</p>
+<p>প্লায়বীয় ও আক্ষেপিক পীড়া মকলে যথা হিটিরিয়া, হিটিবিয়ার জারণ জন্ত কি লাযুবিক কারণজন্ত মাণা বেদনা উপস্থিত হইলে ইহা ব্যবহাত হয়।</p>
+<p>এপিলেপ্যস, কোরিয়া, পিউয়ার পারেণ কনভলখন, কনভলখন অব্ baiga, cocoain, acercace माहि ताल गतता (931) यात्र।</p>
+<p>সারেটিকা বোগে বেশ আদবের নাহত ব্যান্যত ২ইতে পারে। লপেরে। sin हेहात गावहात मलनगा हे. १ ७ होार्शनहोहेन लिनियल्हे मर्फन कनिल যথার্থ উপরুব্ধেশ।</p>
+<p>कनिक विडेरमहिबम् ( Chronic Rhenmatism ) त्यारंग देश ॥--&gt; দ্র্মি মাত্রায় জ্লাভ্যস্তরিক ন্যবহাব করো যায়, কিন্ত ইহার নহিত নার্ক মিত্রিত ক্রিলে আবেও উপকারী বাগ্য প্রায়োগার্ধে মঁথেক বাবজত হইয়া शारक वरा देश माना भीखरे नीछात्र रखना निरातिष रहा।</p>
+<p>উদ্বাধান ও আগ্রান জানত শুল বেদনাম ইহাব এনিমা • শবেগ कतिराब्धनर छेनव अर्फ़रन नर्फन कतियां रकात्यत्वेमन करित्य छाड़ीयां छेन- কার প্রাপ্ত হওয়া যায়। জলিকাদপেক্টোনাম বোগেও ইথা বাবুষ্ঠত হয়।</p>
+<p>কণরা বোগে উদরোগরি টার্পেন টাইন্ টুপু, হুন্ত ও পদে উত্তেজনার্ধ পালভ জিঞ্জাৰ ও টার্শিণ মিশ্রিত করিয়া মণেষ্ঠ পরিমাণ ব্যবহার করিলে জীবনি শক্তি উদ্দীপ্ত হয়।</p>
+<p>একিউট্ ডিসেন্টি রেদগ এবং ডিসেন্টির শেষাবস্থায় যুথন শরীর নিত্তেল হটয়া পড়ে, বোগী গ্ৰহ্মপ ৰাকিতে থাকে, জীবনের আশা আৰ থাকে না, তদবস্তায় উদ্যরাপরি টার্শিন টাইন ষ্টুপ, প্রযোগ কবিল্লে যথার্থ উপকার দর্শে। রোগী হতদুৰ সহ্য করিবে সেইরপই ব্যবহার করিবে।</p>
+<p>পিত্তশিলা দ্রনীন্তত কর্ষণার্থ অনেকানেক বিজ্ঞচিকিৎসকগণ অন্তমতিদেন কিন্দু ইহাঁর উপকারীও বিষয়ে বিশেষ রূপ নিশ্চযতা নাই। তাঁহাবা বলেন ২ অংশ সাল্ফিউবিক ইথাৰ ও ও অংশ অযেল অব্টাৰ্পেণটাইন মিশ্ৰিত করিয়া দ্বিবসে ২ । ৩ বার আর্দ্ধ ডাম মাত্রায় বিধেষ।</p>
+<p>পরাতন আল্সাব অবু দিষ্টমাক বোগে উদরোপরি মাষ্টার্ড প্লাষ্টার ও টার্পেন টাইন ফোমেন্টেশন উপকারী। কিন্তু নুতনাবস্থায় "নিষ্ঠাব প্রয়োগ করিলে এবং রোগী যখন সর্বাদাবমন ও অসহা বেদনা জন্স নিতাস্ত তর্বাল হইয়া পডে, তদবস্থায় টার্পেন হটতে ডাই কপিং মহৎ উপকাবী।</p>
+<p>নানা প্রকাপ কৃমি রোগে বিশেষতঃ লম্বি কয়ডিদ, টিনিয়া বা টেপ ওয়াের্য্ম ষয়েশ, অন্টার্পেন টাইন অত্যস্ত উপকাবী। ইহা পূর্ণ আহাবের ২ ৩ ঘণ্টা- ন্তর ২-৩ ডাম মাত্রায় ১ আং কেষ্টর অযেল স্মিত সেবন কবিলে উদবস্থ ক্লি সকল ইহাব স্পেসি ফিক একখন দ্বারা মৃত চইষা বচির্গত হয়। কেছ কেছ ৰলেন শিশুদিগেৰ জন্ত ৩০---৬০ দোটা অৱ চণ্ণেৰ সহিত, ১০।১১ বৎসর বয়ন্ধ বালকের জন্ত &gt; আং এবং বুবকদিগের জন্ত ২ আং মাত্রা নির্দেশ াকত্ত অন্ত্রান্যে বলেন এত মাত্রা বাডাইয়া কোন প্রযোজন নাই।</p>
+<p>ষ্বেড ওয়ার্মস গা মত্রগৎ কৃষিবোগে মলমাবে ইহাব পিচকারী প্রবোজা।</p>
+<p>ৰোন গঁভীৰ ৰপরিষ্কৃত কন্তে কি কোনছান দগ্ধ চইবা গেলে কোষাত্র নিয়ে অনেকানেক সময় পোকা উৎপন্ন হয়, তদবস্থাৰ টার্পিন অতান্ত উপ- ৰাৱী। ইহ্ৰা কাৰ্ব্বলিক অন্নেলের গৃহিত মিশ্রিত কবিষা কি উগ্র তৈল তুলি ষারা ক্ষত প্রদেশের চারিদিকে লাগাইলে ২। &gt; দিন ক্রিণাই পোকাসুকন বিনষ্ট হুইয়া বাঁমী ৷</p>
+<p>এমিনোরিঁয়া, ইউট্টাইন কেঁন্দারু, গন্দবিধা, গ্লিট্, এবং লিউকেরিিগ্র আদি রোগের পুৰাতন অবুস্থায় নাবজত হয়।</p>
+<p>সাপ্রেশন অব্ইউবিন, কিড্নিও ব্রাডাবের পীড়াদিঙে অগণা ব্রাডা- (तत्र ভिত क्रान थांकित्व টार्शिन वित्मत ।</p>
+<p>অন্কাইটিস্ বোগেৰ চরমাৰত্বার, এন্জাইনь পেক্টোপিন আলি বোগে ইহার বাত্য প্রযোগ বিশেষ উপকারী।</p>
+<p>শোগ ও উদবী বোগে টার্পিন ২ ৷&gt; বিন্দু সাত্রায় নাবদ্বাব পাযোগ কবিশে তানেকানেক সময় আকর্ষা উপকার প্রাপ্থ চওয়া যয়।</p>
+<p>আইরাইটিন, এমে'রোসিন, তে নিরলোপিথা, নেক্টোলোপিথা আদি বেসির কথন কথন ব্যবহৃত হয়।</p>
+<p>পিউয়াৰ পাবেল চেমোবেইজ, মেলিনা, এবিদিপেলাস জনিক এনলাজ- মেন্ট অক্লি লয়েন্টস্, ব্ৰুজ ও ভোইনে, টাপেনটাইন ষ্ট্রগা লিনিমেন্ট ইত্যাদি নানাপ্রকাবে ব্যবহাত হুইতে পাবে।<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">1</a></sup> আঁময়িক ধেয়োগ। ট্রনিয়া বা টেণু ওয়ার্শ্বে মতান্ত উপকালী ইং। वावहात्र कतिहा जर्भन कहेन जामन विधान कहिरन ।</p>
+<p>গেণ্টোনিন।</p>
+<p>Santonine. 1</p>
+<p>Santonica</p>
+<p>প্রযোগরণ।</p>
+<p>সেণ্টোনিন</p>
+<p>মাত্রা ২ – ৬ গ্রেশ।</p>
+<p>১। টোসিদাই দেণ্টোনিকা মাত্রা ১-৬ ক্রিয়া। ক্রমিনাশক। সেণ্টোনিন কিছু অণিক মাধ্যার ব্যবহাব না করিশে ফিজিয়ব্দ্ধিকেল্ একৃশন কিছুই বুঝিগাৰ স্থাবধা নাই। বিম্যাত্মাৰ চক্ষেব্দষ্ঠবা वद्ध छीत भौडाक (नयाय । ठेटा माना विवाक रुपा खाय पृष्टि (गाठन ठय्र ना কিন্তু বেলজিয়ন নগবন্থ স্পেন একটা বালক টতা দাবা বিষাক্ত হওযার বিদ্যুব পাওষা যায়। ইহা চিনি কি সোডান মণ্ডিত একৰ পুরিয়া বান্ধিরা দিবসে ২০০ वात कि तांछिट मयरनन शृत्वी नागगांन कवियां शतकिन निरवहक कि अयां डे हे उ এবং কেষ্টর অবেলের সহিত মিশ্রিত করিয়া ও সময় সময় ব্যবহার হয়। ইহার বাবহারে প্রস্রাব হরিৎ বর্ণ হয় এবং কাপডে দাগ পছে।</p>
+<p>আমরিক প্রেয়েগ। এস্ কেবিডস্ লম্বিয় উগ্লালক কুসিতে ইতা অমোধ ঔষধ। যিনি একবায় এই বোগে সেন্টোনিন ব্যৱহায করিয়াছেন তিনি মুক্ত কঠে ইহার উপকাবীত। স্বীকাৰ কবিবেন। এসকে- বিডস ভার্মিকিউ লারিস অর্থাৎ প্রেড্ ওযাংগ্র ও ব্যবস্ত হয কিন্তু ইহা দ্বাবা স্মাৰ আরোগ্য হয় না বিধায় তৎপর লোহ ঘটিত কোন ঔষণ ব্যবহার করা ৰুত্তব্য।</p>
+<p>ৰোবিয়া, এগিশেপুনি, হিষ্টিরিয়া এবং নানা প্রকাব স্বায়নীয় ও আক্ষেপিক পীড়ালকলে ( স্ত্রীগলাক ও ছেলেদের ) ক্রমি জনিত কাবণ বর্ত্তমান থাকিলে বিশেষ আদুবের স্ক্রিত ব্যবহৃত হইয়া গমক।</p>
+<p>করো</p>
+<p>Cusso</p>
+<p>Ku380</p>
+<p>51 ইশফিউগন মৰ কুয়ো।</p>
+<p>মাত্রা ৪--৮ আং।</p>
+<p>মাতা।</p>
+<p>ক্রিয়া। ক্রমিনাশক। ইহা টেপ ওয়াশ্র নষ্টকরে বিধায় ইহাকে টিনিযা সাইড (Toeniacide) কহে। ইহাৰ কোন বিরেচন শক্ষি নাই মুতবাং ন্যবহারের প্রিযুদ্ধ নিরেচক নিধেয় কিন্তু ইহাব আস্বাদ গিতান্ত জ্বন্দ ও অধিক মাত্রার কার্য্যকারী হয় বলিয়া ব্যবহার বিবল। ইহা সেবনের পব কথন কণন পাক ত্বণিতে উত্তেজনা বোগহয়। আবি সিনিয়াদেশে ১৮৪১ খৃ অব্বে টেপ ওয়ার্শ্বের জন্ত ব্যবহৃত হয়।</p>
+<p>পোমগ্র্যানেট বা দাডিম্ব।</p>
+<p>Punica Granatum</p>
+<p>Pomegranate</p>
+<p>প্রযোগরণ।</p>
+<p>১। ডিকক্শন অব্পোম্ গ্রেণেট্। মাত্রা ২--- ৪ আং ।</p>
+<p>ক্রিয়া। ইহার পুষ্প সংকোচনার্থ ভাবতের নানান্থানে ব্যবহৃত হয়। ইহার ফলের উপবিস্থ বন্ধল স্থুন্দব সম্বোচক, এবং উক্ত বরুল ২ আং জল ১০ জাং ও গবসজল ২০ জাং একত্র করিয়া ডিককশন, রূপে ব্যবহার করিলে মাত্র। ১--- ১॥ আং। ইহাব মৃলেব বন্ধল বিশুদ্ধ কুমি নাশক ববিষা সক্ষা নানহত। মুথগহুরে ৫ ইনটেপ্রাইনের মিউকাদ মেম্বেনের শিণিল অবস্থায ইহা সংকোচন জন্স ব্যবস্থে। ইহাতে টেনিন আছে।</p>
+<p>আন্ষ্যিক আয়োগ। টিনিশ বা টেইপ্ওয়ার্ম রোগে যদাপি ইহাব মূলত্ব বল্পৰ দ্বারা ডিকক্শন প্রস্তুত কবিষা টাট্কা ব্যবহার ক্ষাযায় তাহা হুইশে এরোণে ইহা অতি উত্তন ঔষধ। এরোগ্রে ইহার উপকারীতা বিষয়ে ১৮০৫ খুঃ অস্থে কলিকাতাব একটা স্নযোগ্য ডাক্তার নির্দ্ধাবণ করেন, তৎপর সকলেই ইহার-৩৪৭ ব্যথা করিষা ছেন 🕈 ইহার ডিককুশুন্২ আং পরিমাণ শুক্তোদ্বরে প্রযোগ করিবে এবং 🗉 ডৌজ স্বেন না হুওয়পির্যাস্ত প্রত্যেক অর্দ্ধবন্টান্তর দেব্য, অতঃপর ১ ডৌজ কেষ্টর অস্কেন নিদ্রান করিবে। •Dr Billiotson বলেন ইহুার মূলের বজন চুর্ণ ২০ -- ৬০ গ্রেণ মাত্রায় প্রত্যৈক ২ , মন্টান্তর ত বার দিবে, তৎপর দিবস ঐ প্রকার মাত্রায় 😹 আপর ব্যবহার লা দ্রমা &gt; ভৌজ কেষ্টর আদেরণ বিধান করিলৈ বেশ উপকাৰ দুর্শ।</p>
+<p>গুৰাতনইডাবেরিশা ও ডিসেণ্টি বোগে বখন ইন ফ্রামেশন কমিশা যাগ তৎপর ইহার ফলের উপশ্বিষ্ঠ বন্ধল দ্বারা ভিত্তকশন প্রস্তুত করিয়া ব্যবহার করিবে সময় সময় আশ্চর্য্য উপকার প্রাপ্ত হওয়া যায়। উদ্যানয় পটিত চুৰ্বগতাতে ও বাৰ্ষত হয়।</p>
+<p>নিউক্ৰিষা লোগে ডাং ক্লাৰ্কৰলেন ডিৰুক্শন তেলেটাই কট্ক ২০ আং এলম ॥ আংবা কিছু কম সাত্রায় ইনজেকশন ব্যবহায় কবিলে অত্যস্ত छेनकात मार्ल । देश हेडेहारेन किन् गांत त्वालाव वागगव व्य</p>
+<p>মুথ গুল্লবস্থ শিথিক কডানিতে ইহার ডিকক্শন্ এলমের মঠিত এক তিত কাৰ্য্য গাগল gargle অভ্যস্ত উপবাৰী।</p>
+<p><em>Scan pages 56–65 of the <a href="https://archive.org/details/dli.ministry.28004">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p62-1">
+<p>Male fern.</p>
+<p>Filix mas.</p>
+<p>ফিলিক্স মাদ।</p>
+<p>মেল ফর্ণ।</p>
+<p>व्यायाशकार्भ ।</p>
+<p>&gt;। লিকুইড্ এক ষ্ট্রাক্ট অব সেশফর্ণ। সাত্রা ১৫-৩০ মিনিম।</p>
+<p>किना। अख्न भा फेक्। देवाद जित्र रही जलहारेन वायल, (त्र का ও ফিকস্ড অয়েশ আছে। ইতাৰ ইগহিষেণ একট্ৰাক্ট নাগৰু প্ৰযোগ ক্ৰীজী আয়েল, অব্ সেলফর্ নামে প্রিচিত। ইষ্টা টিনিয়া বা টেইপ ওয়ার্মে বিশেষ ক্লপ ব্যবস্থত হব। শ্রোদাযে প্রযোগ করিয়া ভৎপর ২০১ গণ্টা স্তবু কেইর- অন্যেল বিদের।</p>
+<p>Kamala.</p>
+<p>Kamala.</p>
+<p>কেৰেলা।</p>
+<p>েক্রেগা।</p>
+<p>সাৰা। !-- ২ ডাম।</p>
+<p>बिनगा। আগল কুলিনাপক, ও বিরেচক।&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. বিরেচক শ্রেণী নির্ভাগ">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. বিরেচক শ্রেণী নির্ভাগ
+</div>
+</div>
+</a>
+<a href="emetics-class.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. EMETICS CLASS.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. EMETICS CLASS.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
