@@ -1,0 +1,810 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-b31366326-text/chapter-13.html">
+<link rel="prev" href="chapter-12.html">
+<link rel="next" href="chapter-14.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. मांसधातुविज्ञानीयाध्यायः-९] - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. मांसधातुविज्ञानीयाध्यायः-९]
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bṛhacchārīram (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brihacchareeram.html" class="md-nav__link">
+<span class="md-ellipsis">
+BRIHACCHAREERAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+बृहच्छारीरम्। / भारतचक्रवर्तिदत्त-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fore-word.html" class="md-nav__link">
+<span class="md-ellipsis">
+FORE-WORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ आमुखम् ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ विषयानुकमणिका ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ चित्रानुकमणिका ॥
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. श्री: / रच्छारोरम्।
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. अङ्गविभागाध्यायः-२]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. भूतविभागाध्यायः-३]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. मूलद्रव्यविभागाध्याय:-४]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. धातुविभागाध्यायः-५]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. प्रतीकविभागाध्यायः-६]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. धातुपरमाणुविज्ञानीयाध्यायः-७]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. रसादिविज्ञानीयाध्यायः-८]
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. मांसधातुविज्ञानीयाध्यायः-९]
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-13.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. मांसधातुविज्ञानीयाध्यायः-९]
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 मांसधातुविज्ञानीयाध्यायः-९]
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. मस्तुळुङ्गधातुविज्ञानीयाध्यायः-१०]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. तनुधातुविज्ञानीयाध्यायः-११]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. संयोजकधातुविज्ञानीयाध्यायः-१२]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. अस्थिधातुविज्ञानीयाध्यायः-१३]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. गर्भावक्रान्तीयाध्यायः-१४]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. सृष्टिस्कन्धः । / .गर्भवद्भिक्रमविवरणाध्यायः-१५]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. देहैंड्रकपरिणामविवरणाध्यायः-१६]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. तन्त्रनाडीधीन्द्रियपरिणामविवरणाध्यायः-१७]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. नाळीपद्धतिपरिणामविवरणाध्यायः-१८]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. अन्ननाडीश्वासनाड्योः परिणामविवरणाध्यायः-१९]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. देहगुहामूत्रशुक्तरजोनाडीनां परिणामविवरणाध्यायः-२०]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. गर्भपूर्तिविवरणाध्यायः-२१]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-26.html" class="md-nav__link">
+<span class="md-ellipsis">
+॥ पदार्थानुक्रमाणिका ॥
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 मांसधातुविज्ञानीयाध्यायः-९]
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-">Chapter 9: मांसधातुविज्ञानीयाध्यायः-९]<a class="headerlink" href="#chapter-9-" title="Permanent link">&para;</a></h1>
+<h2 id="91-">9.1 मांसधातुविज्ञानीयाध्यायः-९]<a class="headerlink" href="#91-" title="Permanent link">&para;</a></h2>
+<p>वाहिन्यस्रेऽग्निकाशस्य शतांशैहीयतेऽष्ट्रसिः।</p>
+<p>प्रायः प्रसारितास्ते स्युस्सर्वे सङ्कोचनक्षमाः । प्राय ऐङ्गालकाशांशैः स्थानं स्वीक्रियते च तत् ।।</p>
+<p>स्थितिस्थापकवन्तश्च स्वभावान्मिळिता मिथः॥ तत्राम्निकाशः प्रायेण शोणगर्भकरञ्जके ।</p>
+<p>केसरा मिळिता एवं बुन्दाख्याः पाशकाश्च ते । शिथिलाकारसंयुक्तो वर्तते, कार्वणाभिधः॥</p>
+<p>मिथो बहूनि वृन्दानि संबद्धानि कलावशात्।। काशस्सरस्थैर्लवणैस्खाद्यजैश्व विशेषतः ।</p>
+<p>पृथक् समस्तज्ञश्वापि पेइयः स्युः पेशयश्च ताः । मिश्रीभूतों, नैत्रजस्तु प्राविकामधितिष्ठति ॥</p>
+<p>कलामार्गाचरन्त्यस्रनाळ्यस्तन्त्र्यश्च पेशिषु ॥</p>
+<p>तन्त्र्योऽत्र केसरस्यान्तः प्रविशन्त्यपरास्तु न।</p>
+<p>इत्यष्टमोऽध्यांयः ।</p>
+<p>पेशीभिस्तत्सम्बन्धिकण्डराभिश्च मिळिताभि-</p>
+<p>देंहभारस्य द्वाचत्वारिंशच्छतांशा (42) आपूर्यन्त इति</p>
+<p>नवीनाः । पेइयों देहस्य सौकुमार्यं वामदक्षिणभागयो- अथ मांसधातुविज्ञानीयाध्यायः</p>
+<p>रन्योन्यानुइप्यं चोत्पादयन्ति । प्रायो निम्नस्थानानि</p>
+<p>समीक्वर्वन्ति च। अतं उक्तं मांसधातोर्लेपः प्रधानं</p>
+<p>कर्मेति पूर्वाचार्यैः । इह त्वधिकमुख्यत्वादंङ्गकर्म-</p>
+<p>मांसन्नाम, मांसधरकलान्तर्गतं मृदुलोहितकेसर-</p>
+<p>निर्वहणमस्य प्रधानं कर्मेत्यभिहितं भवति ।</p>
+<p>देहे मयं वस्त्वति पूर्वमुक्तम् । एते केसराः (Muscular</p>
+<p>तावत्तदेकदेशस्य सर्वांशस्य वा चलनोत्पादकानि त्रीणि Fibers)पृथक् समस्तराश्च मांसधराख्यया कलया</p>
+<p>हपीकाणि विद्यन्ते शलकानि (Cells) शिलीकाः विविधरूपया ऋषकधातुनिर्मितया संवृतास्तिष्ठन्ति।</p>
+<p>(Cilia) पेइय इति । यथा :-- प्रायस्सर्वेऽपि केसराः खभावतः प्रसारिता वर्तन्ते ।</p>
+<p>चलनोत्पादकान्यत्र त्रीण्यङ्गानि समासतः । तथाऽपि आकुञ्चनशीलाः स्थितिस्थापकशक्तिमन्तो</p>
+<p>शलकानि शिलीकाश्च पेशीनां केसरा इति ॥ लोहितवर्णाश्च भवन्ति। ततस्तज्जन्यानां पेशीनामप्ये- वंविधता दृइयते कारणानुरोधात् । प्रायः केसरा न</p>
+<p>तत्र रालकानि परिक्रमणचलनेना(Amæboid एकाकिनस्तिष्ठन्ति, किन्तु अनेके मिळिता एव। एवं</p>
+<p>Movement)न्येषामपि चलनमुत्पादयन्ति । शि- मिळितानामल्पसङ्खयाकानां केसराणां बुन्दं (Bundle)</p>
+<p>लीकास्तरङ्गायितस्वाआविकचलनेन । पेश्यस्त स्वा- इति संज्ञा, पाशकः, पाशकुलं (Fasciculus) इति</p>
+<p>रम्भककेसराणामाकुञ्चनेनेति मेदः । तत्र शलंकञ्चि-</p>
+<p>लीकयोरतिसूक्ष्मत्वात्, प्रायः स्थूलतराङ्गप्रत्यङ्गानां</p>
+<p>२४. सराजिकेसरबृन्दानि तिर्यक्छिनानि ।</p>
+<p>चलनकर्मणि पेझ्य एव करणत्वेनावतिष्ठन्ते । नैतावता</p>
+<p>पेशीनामपकारिताऽवस्यति । यतः ताश्शाखास्वस्थीनि</p>
+<p>विशेषतस्सन्धीश्चाच्छाद्याभिघातादिभ्यः परिरक्षन्ति ।</p>
+<p>बृ=बृन्दं.</p>
+<p>अन्तराधौ तु ताः पृथुलीभूतास्तद्गुहानां परित्रापक-</p>
+<p>(Defensive) भित्तित्वं प्रतिपद्यन्ते । भित्तयस्त्वेता</p>
+<p>बाह्यमान्तरं वा पीडनमनुकूलयन्ति । तथाऽपि तद-</p>
+<p>भावे पुनरपि पूर्वाकृतिं स्वीकुर्वन्ति च। मांसधातोः</p>
+<p>कर्म सङ्ग्रहीतमाभिः कारिकाभिः । यथाः--- वा । अनेकान्येतादृशकेसरबृन्दानि मांसघरया मिथो</p>
+<p>सौकुमार्यञ्चानुरूप्यं वामदक्षिणभागयोः। बद्धानि नाळ्याद्यनुप्रविष्टानि च पेशीपदाभिधेयानि</p>
+<p>ज्ञाखाखस्थां संवरणमभिघाताद्यपायतः ॥ भवन्ति । यथाः---</p>
+<p>संरक्षणश्च सन्धीनां अन्तराधौ तु पालनम् । मांसं शरीरगं सर्वं मृदुलोहितकेसरैः ।</p>
+<p>कोष्ठाङ्गानां गुहाभित्तेः पीडनाद्यनुकूलताम् ।। निर्मीयते मांसधरांशरूपकलयाऽऽवृतैः ॥ मांसघातुः करोत्यङ्गे निम्नस्य समतामपि ।</p>
+<p>अन्तरामिपीय( Endomysium )कलेति</p>
+<p>संबा ।</p>
+<p>पेशीनां प्रत्येकं बहिइछादनार्था च कला बिद्यते।</p>
+<p>पेशीनां संस्थानं सकृत्यानुरोधेन स्थानानुसारेण</p>
+<p>अस्या उपामिषीया (Epimysium) परिपेशिकेति</p>
+<p>तत्स्वरूपं पृथक् पेशीस्कन्धे च सिथो भिद्यते ।</p>
+<p>वा संज्ञा। उपामिषीयया सर्वा अपि पेझ्यः प्रत्येकं वर्णायिष्यते।</p>
+<p>समावृतास्तिष्ठन्ति । तदंशैरेव तदन्तःस्थानि सर्वाण्यपि</p>
+<p>पेइयस्तदारम्भककेसरस्वरूपमेदेन त्रिविधा भव</p>
+<p>वृन्दानि मिथस्संयोज्यन्ते च । पेशीभेदानुरोधेन न्ति, सराजयोऽराजयो विराजयश्चेति। तत्र सराजीनां</p>
+<p>तद्वृन्दान्यपि मिन्नसंस्थानानि भवन्ति । प्रायस्तानि विधेया (Voluntary) इति, अराजीनां अविधेया</p>
+<p>कण्डरामयपेइयग्रं प्रति उपगच्छन्ति (Converge)। (Involuntary) इति, विराजीनां हाई (Cardiac)</p>
+<p>तथाऽपि पेइया भूरिआगेषु तानि सिथस्समान्तराण्येव इति च नामान्तराणि विद्यन्ते । विधेयाऽविधेये क-</p>
+<p>वर्तन्ते। मांसधरकलारूपेऽस्मिन् पेशीपञ्जरे अथवो- मादिच्छाधीनेच्छानधीने च भवतः । अस्थिपञ्चर-</p>
+<p>पामिषीयाख्यछदे पेशीपोषणार्था नाळ्यस्तन्त्र्यश्चानु- निबद्धानां पेशीनां कोल्यपेश्य (Skeletal Muscles)</p>
+<p>स्यूतास्तिष्ठन्ति । एवमेकस्यां पेइयां बहवोऽवयवा इति चिशेषनाम चाङ्गीकृतं भवति । कौल्यपेश्यस्त-</p>
+<p>हइयन्ते। तत्र, (१) बहिरुपामिषीयाख्या विरळघातु- र्वा अपि सराजिकेसरैरुत्पादिता विधेयाश्च भवन्ति ।</p>
+<p>जन्या कला; (२) तस्या अन्तरनेकानि वृन्दानि; (३) ए- आसाशयान्त्रगर्भाशयवस्तिरक्तनाळ्यादीनां मांसमयभि-</p>
+<p>कैकस्य बुन्दस्य बहिः पर्यामिषीयाख्या कला; (४) अ- त्तयः प्रत्युताराजिकेसरैस्सङ्घटिता वर्तन्ते । चलं-</p>
+<p>न्तस्तद्नुबन्धरूपा अन्तरामिषीयाख्याः कस्त्र बह्वयः; नान्यविघेयानि च। सर्वा अपि संराजिपेश्यो विधेया</p>
+<p>(५) तदन्तराळेषु केसरालम्बावृता मांसकेसराः; (६) इति सिद्धान्तः । तथाऽपि गळस क्रोमोत्तरार्धभागस्य</p>
+<p>एतेषु विविधकलारूपछदेषु सञ्चरन्त्यो रक्तनाळ्यः च भित्तित्वेन परिणतास्ता इच्छान्नानुसरन्तीति परी-</p>
+<p>(रकताळ्यो न केसराणामन्तः प्रविशन्तीति सिद्धा- क्षकाणामभिप्रायो दृश्यते । एवमराजिकेसरौर्निष्पा-</p>
+<p>न्तः): (७) रक्तनाळीसहचारिण्योऽप्यग्रैः</p>
+<p>केसरान् दिताऽपि वर्त्मसंस्था पक्ष्मिकापेशी (Ciliary Mus-</p>
+<p>प्रविशन्त्यश्चालनतन्त्र्य (Motor Nerves)श्च। cle) विधेया च भवति । हृदयाश्रिताः पेश्यस्त पूर्वोक्ताभ्यां द्वाभ्यामपि पेशीभ्यां भिद्यन्ते। यतस्तत्-</p>
+<p>२५. स्थुलीकृतस्य सराजिकेंसरखण्डस्य चित्रम् । केसरा आतानेन चितानेन च राजीमन्तः।</p>
+<p>एवं- विधराजिमत्त्वेऽपि बाहुल्येन अविधेयाश्च वर्तन्ते । सराजयोऽराजयश्च चिराजय इति त्रिधा। पेक्यों भिन्ना, विधेयास्स्युः प्रायस्तत्र सराजयः ॥ अराजयोऽविधेयाश्व, तन्मध्यस्था विराजयः । आद्या अस्थ्यादिसम्बद्धा भवन्त्यासा,मराजयः ॥ आमाशयान्त्रास्तनाळीगर्भमूत्राशयादिषु । भिन्त्यंश्ररूपास्तिष्ठन्ति हुन्मात्रस्था विराजयः ॥</p>
+<p>सराजिपेश्य: (Striated Muscles) व्यक्तति- रश्चीनराजिमद्भिः केसरैरुत्पाद्यन्ते । एते केसरास्ख- भावतो वृन्दवत्संहता वर्तन्ते । सर्वसिन्नपि वृन्दे केसरास्समान्तरा गच्छन्तीति सम्प्रदायः ।</p>
+<p>पकैकं वृन्दं पर्यामिनीया( Perimysium )च्यया मांसघरा-</p>
+<p>सराजिपेशीनिर्मापका मांसकेसरास्तु केसराल- भेदरूपिण्या कलया समावृतं भत्रति । अपि च पर्या-</p>
+<p>म्बा(Sarcolemma)ख्यछदावृतेन मृदुनाऽऽकुञ्चनघ- सिपीयाया अनुबन्धा वृन्दान्तर्भागमनुप्रविइय तत्के-</p>
+<p>र्मवद्वस्तूना निर्मिता अवन्ति । इमे दीर्घवर्त्वळाकाराः सरानपि मिथो योजयन्ति । पताददाानुबन्धानां</p>
+<p>प्रिसम(Prism)वत् त्रिकोणाकारा दृश्यन्ते ।</p>
+<p>प्राय एषामातानं चत्वारिंशन्मूलमानमितं बितानं मूलमान-</p>
+<p>राजबः (Striæ) पर्यायेण प्रत्यक्षीभवन्ति । द्रामांश-शतांशयोरन्तरस्थितं च भवतीति बिदुपामा-</p>
+<p>ध्ववीकृतरहिमना (Polarized Light) परीक्ष्यमाणे</p>
+<p>प्राय इमे केसरा न शाखोपशाखतया विभ-</p>
+<p>तत्रासितराजिद्विंचारवक्रीकरणी (Anisotropic) सि- शयः । ज्यन्ते । म घाऽन्योन्यमनुमिळन्ति च । तथाऽपि</p>
+<p>तराजिरेकवारवकीकरणी (Isotropic) च भवत इति कचिद्विरेापतो जिहायां मुखपेझिषु च तेपामनेकरााखा-</p>
+<p>मेदोऽवगम्यते । सिता असिताश्च राजयस्सर्वा अपि त्वेन विभागो दृश्येत । पेशीगात्रेषु इमे मांसकेसरा</p>
+<p>समविताना एव । तासां पर्यायस्थितेः क्रमभङ्गो न गोपुच्छाकारैरप्रैरवस्यन्ति ।</p>
+<p>कचिदपि लक्ष्यते। एतयोरुभयोरपि राज्योर्वितानं</p>
+<p>एककेसरस्यात्रमितर- केसरस्याप्रेण सहान्योंन्यं केसरालम्बया सम्बध्यते च।</p>
+<p>एकद्वचणुमानान्तरं भवतीति सूक्ष्मविदः। यदि केसरे यत्र पेशी, प्रान्तेन सीयकण्डरया सङ्गच्छते, तत्र</p>
+<p>एकत्र रइमयो</p>
+<p>गाढमेकात्री (Focussed )कियन्ते स्थाने एकैककेसराग्राच्छादनभूता केसरालम्बा, यथा-</p>
+<p>तर्हि एकैकस्यास्लितराज्या मध्ये सक्षमतरा काऽव्य-</p>
+<p>सितरेखाऽपि दृश्यते। तस्यास्सितान्तररेखे (Dobie's स्वमभिमुखीभूतैः कण्डरासुक्ष्मतन्तुभिस्सहानुवधाति मिश्रीभवति च । ततः तदन्तर्गतं यथार्थमांसमयं</p>
+<p>Line or Krause's Membrane)ति नाम। यवं वस्तु पेशीकण्डरासंगमस्थानात् केसरालम्बां त्यक्त्वा</p>
+<p>केसरस्याततावस्थायां असितराजिरपि कयाऽप्यति-</p>
+<p>सक्षमया रेखया विभक्तेव भाति। तस्या असितान्तर- प्रतिनिवर्ताचेतुं राक्यते इति खुपरीक्षितं भवति। के-</p>
+<p>रेखे(Hensen's Line)ति नाम चाङ्गीकृतं भवति । सरान्तरस्थोऽन्तरामिषीयाख्यविरंळधातुस्त खल्पम- २६. सराजिपेशीकेसरालम्बा कण्डरयानुबद्धा ।</p>
+<p>अधिकतरशक्तिमत्या सूक्ष्मलोकद्दशिन्या परीक्षि-</p>
+<p>ते सति सराजिरेकैकः केसरोऽप्यनेकैस्सूक्ष्मतरतन्तु-</p>
+<p>भिः केसरतन्तका(Sarcostyles)ख्यैः केसरवलासा-</p>
+<p>क=केसरालम्बान्तर्गत-</p>
+<p>(Sarcoplasm) ख्येन केसरतन्तुकान्तरवस्तुना सिथः</p>
+<p>मांसमयवस्त.</p>
+<p>श्ठेषितैरुत्पादितो भवतीत्यवगन्तुं शक्यते। यद्येकः</p>
+<p>केसरों बल्हीनेनासुतेनाम्नावितस्तदा स केसरों विमल-</p>
+<p>केसरालम्बा.</p>
+<p>तरः, तस्य केसरवलासः कोमळातानिकसमान्तररेखा-</p>
+<p>सङ्कलितत्वेन लक्ष्यश्च सम्पद्यते । केसरस्यातताव-</p>
+<p>कण्डराभागः.</p>
+<p>स्थायां सितासितराज्योस्सङ्गमस्थाने एता रेखाः प्रथि-</p>
+<p>ताकाराण्यतिसूक्ष्माणि श्वयनान्युत्पादयन्ति । तिर्य- चिकं वा कण्डरातन्तुमनुगच्छति। ततस्तेषां कण्ड-</p>
+<p>क्छेदे केसरतन्तकाः प्रत्येकं केसरवलासपरिवता, अने- रातन्तुवृन्दानां सल्पदूरपर्यन्तं छद्त्वेन परिणमति च।</p>
+<p>के मिथो मेळनेन केसरस्तम्मा(Muscle Columns)- यदा मांसकेसरास्त्वचि ऋष्मधरायां वा गिवेझ्यन्ते त-</p>
+<p>ख्यथा वर्गत्वेन विन्यस्ताः वर्गाश्चान्योन्यं तन्तका- दाऽयं छदस्तत्संबन्धिना विरळधातुना सह मिश्रीभव-</p>
+<p>पेक्षयाऽधिककेंसरवलासेन विभक्ताश्च</p>
+<p>दृइयन्ते । तीति च सिद्धान्तों लक्ष्यते ।</p>
+<p>तिर्यकछेदोत्पन्नानामेपामणुक्षेत्रकाणां कौणक्षेत्रकाणी-</p>
+<p>केसरालम्बा तु खच्छा स्थितिस्थापकशक्तिमती</p>
+<p>(Cohnheim's Areas)ति संज्ञा । वाह्यालोके (Apparently) समरूपा रहा च भवति ।</p>
+<p>यदीमे केसरतन्तुकाः पृथक्कियन्ते तर्द्यंकैकसिन् साऽपि, मांसधरकलाया भेद एव । तस्या अतीव द्दत्वादन्तर्भूतवस्तुनक्शातनेऽपि स्वयमस्रता तिष्ठति।</p>
+<p>तन्तुके केसरवत्सितासितखण्डाः सितान्तरासिता- स्तन्यजीविप्राणिषु (Mammalia) विशेषतो भ्रौणके-</p>
+<p>न्तररेखाभ्यामुपलक्षिता दृश्यन्ते ।</p>
+<p>ततः केसराणां सरेषु केसरालम्बाया अधस्तले केचन नवकियास्तत्स-</p>
+<p>सराजितालोकः तद्ारम्भकतन्तुकनिष्ठसितासितख- म्बन्धेनाल्पः प्रोधवलासश्च कदाचिलक्ष्यन्ते ।</p>
+<p>ण्डानां अभिसन्धान(Apposition)निमित्तो भवतीति</p>
+<p>पते</p>
+<p>न कोऽप्यत्र सन्देहः । अथ केसरतन्तुका अपि अनेके- नवकिया मांखधातूत्पत्तिनिदानभूतरालकावरोषा इति</p>
+<p>स्तूक्ष्मतमेरवयवैः केसरमुरा(Sarcomere)ख्यैस्लज्ञ- महतामाशयः ।</p>
+<p>टिता वर्तम्ते होत च बहुराः परीक्ष्य सिद्धान्तितं भव-</p>
+<p>कार्सिश्चिद्विचेयकेसरे रहिमप्रवेशनरीत्या परी-</p>
+<p>सि नवीनैः । केसरमुराणि केसरतन्तुकानां सितान्त~ क्रिते सति तत्र तिरश्चीना वह्वचस्सिता आसिताश्च</p>
+<p>वलासान्तर्गतानि सुषिराण्यनुप्रविशति । उत्तेजनाभावे</p>
+<p>२७. आतानिकतया बहुविधं विदलितस्य</p>
+<p>तु सिथ्यापदकोत्पादनार्थं स, जालान्दर्भागात् बहिर्ग-</p>
+<p>सराजिकेसरस्यांशः ।</p>
+<p>न्तुमुद्युङ्क इति सम्प्रदायः । पेत्र्यामपीयमेवावस्था</p>
+<p>१. २. ३. ४. कमात</p>
+<p>सम्भवति ।</p>
+<p>अत्र पिञ्जिकावलासोऽसितांशः । स</p>
+<p>सूक्ष्मसूक्ष्मा भागाः.</p>
+<p>केसरमुरस्य सितांशरूपं स्फटिकवलासं बहिराच्छाद्य</p>
+<p>१. स्थूलतमांशः.</p>
+<p>तिष्ठति । उत्तेजने पेश्याकुञ्चनरूपे कृते सर्वोऽप्ययं</p>
+<p>४. सुक्ष्मतमांशः.</p>
+<p>सितांशः पिञ्जिकावलासस्यान्तःस्रोतांस्यनुप्रविशति ।</p>
+<p>सि.रे=सितान्तररेखा.</p>
+<p>अनुत्तेजने प्रसारणरूपे तु स पिञ्जिकावलासात् बहिर्नि-</p>
+<p>अ=असितभागः.</p>
+<p>स्सरति च। एवञ्च केसरमुरस्याकुञ्चनं तत्स्थप्रोथ-</p>
+<p>सि=सितभागः.</p>
+<p>वलासस्य मध्यस्थासितखण्डान्तःप्रवेशात्तज्जन्यस्थौल्य- ररेखयोंर्मध्ये तिष्ठान्ति । तेषामपि प्रत्येकं द्वौ भागौ</p>
+<p>वृद्धिहस्वभावाभ्यां चोत्पद्यते । पेशीनामाकुञ्चनं तु त-</p>
+<p>तयोराद्यो मध्ये वर्तते।</p>
+<p>त्सूक्ष्मावयवभूतानामेषां केसरमुराणामाकुञ्चनसङ्ख्या- भवतः। असितस्सितश्च। स केसरस्यासितराज्येकदेशत्वेन परिणमति च । द्वि-</p>
+<p>यत्तं च भवति। तीयः सितक्षेत्रकरूपेण केसरमुरस्याग्रयोर्दइयते ।</p>
+<p>सराजिपेशीसम्बद्धा रक्तायन्योंऽनेकास्सन्ति 🕨 समीपस्थान्यकेसरमुरसितभागेन सङ्गतः केसरतन्तु-</p>
+<p>ताः प्रायस्समकोणजालान्युत्पादयन्ति ।</p>
+<p>तदृत्पन्नाः कस्य सितराजित्वं प्रतिपद्यते । वस्तुतस्तु मध्यस्थासि-</p>
+<p>शाखाः केसरान्तरस्थान्तरामिषीयामार्गेणाऽतानिका तभागेऽपि द्वावंशावन्तर्भूतौ स्तः। तौ तु केसरस्यात-</p>
+<p>गच्छन्ति । मध्ये मध्येऽनुमिळन्तीभिस्तिरश्चीनशाखा- तावस्थायामेव विविच्य ज्ञातुं शक्यते।</p>
+<p>यतः केसरे</p>
+<p>भिर्मिथस्सङ्गच्छन्ते च। तथाऽपि धमनीवाहिन्यादयः आयम्यमाने द्वावपीमावंशौ असितान्तररेखायामन्योंन्यं</p>
+<p>स्थूलतरा नाळ्यो, न केसरसम्बद्धा दृझ्यन्ते ।</p>
+<p>तास्त वियोजितौ भवतः। ततोऽसितान्तररेखायां खच्छतर-</p>
+<p>वृन्दान्तरस्थितेन पर्यामिषीयाख्यछदेन सञ्चरन्तीति क्षेत्रकाणि व्यक्तीभवन्ति । रेखाया विस्तारम्य वर्धते ।</p>
+<p>तन्त्र्योऽप्यनेकास्सराजिपेशीमभिव्याप्य</p>
+<p>स्वभावः । तथाऽपि केसरस्य तन्तुकस्य वाऽऽकुञ्चितावस्थायां</p>
+<p>तिष्टन्ति । तासां शाखाः केसरान् प्रविशन्ति च। तान्यणुतराण्यप्रसक्षाणि वा भवन्ति । अयमेव केस-</p>
+<p>रसनाळ्यस्तु सराजिपेशिषु न सम्भवन्ति।</p>
+<p>तथाऽपि रस्यानातत।वस्थायामसितान्तररेखाया अद्रीने हेतुः ।</p>
+<p>तासां कण्डरास छदेषु च कदाचित्ता दृश्यन्ते ।</p>
+<p>अथासितआगस्यान्तः आतानिकान्यनेकानि सु-</p>
+<p>अराजिपेक्यः, अथवा अव्यक्तातानिकराजीसहि- क्ष्मस्रोतांसि विद्यन्ते । तानि सितभागं प्रति स-</p>
+<p>तकेसरमयो मांसधातुः, क्वोमादिषुपलभ्यन्ते । यथा द्वाराणि असितान्तररेखायां संवृतानि च तिष्ठन्ति।</p>
+<p>क्रोम्रोऽधराधें, तद्धःस्थितेऽन्ननाड्यास्सर्वसिन्नवशि- यदैकः केसर आकुञ्चनं करोति तदा तत्स्थस्सितांश</p>
+<p>ष्टभागे, कण्ठनाळे प्राङ्गयोः, पित्ताशये, समुद्तिपित्त- पतेषां स्रोतसामन्तःप्रविष्टस्तिरोभवति । तत्क्षण एव</p>
+<p>प्रणाळ्यां (Common Bile Duct), लालागोळाना- मध्यस्थासितभागं विकासयन् केसरमुरं अधिकविस्ती-</p>
+<p>मग्न्यारायगोळानां च स्थूलतरास प्रणालीष, वृक्स- र्ण हस्वतरमपि करोति च। प्रत्युत, यदा केसरः</p>
+<p>म्पुटे (Pelvis of the Kidney), वृक्तचपकेषु (Caly- प्रसारणं करोति तदा स सितांशः स्रोतोभ्यः प्रतिनि- ces), गवीन्यो, वस्तौ, मूत्रमार्गं च, स्त्रीणानुपस्थेन्द्रिया- वत्तो मध्यस्थासितभागस्य सितान्तररेखायाश्चान्तराळे</p>
+<p>ङ्गभूतेषु, बीजकोशयो,र्गर्भाशये (अत्र गर्भकाले बाहुल्येन साई्वतस्सन तयोर्मध्ये सितखण्डरूपतया प्रत्यक्षीभव-</p>
+<p>परिणामो लक्ष्यते), भगे (Vagina), पृथुलस्नाय्वोः ति, केसरमुरं दीर्घतरं कुशतरं च करोति च।</p>
+<p>(Broad Ligaments), भगकोश(Clitoris)स्य.</p>
+<p>एवञ्च पेशीनामाकुञ्चनं प्रोथवलासीयपरिक्रमण-</p>
+<p>कोशविग्रहे (Carpora Cavernosa), पुंसामुपस्थाङ्ग- चलनसमानारम्भमेव भवति । सूचितं हि धातुपर-</p>
+<p>भूतेषु, मुष्कतूणिकायां (Dartos of Scrotum) ग्रुझ-</p>
+<p>प्रणाळ्यों(Ductus Deferentes)रुपाध्योः (Epidi- माणुविज्ञानीयाध्याये सर्वाण्यपि प्रोथवलासमयानि dymis) राक्ताराययोः (Vesiculæ Seminales) शलकानि पिञ्जिकावलासाख्यजालपञ्जरितानि स्फटिक- वलासा(Hyaloplasm)ख्यवस्तुना पूरितानि च भव-</p>
+<p>प्रस्मगोळे (Prostate) मेद्रस्य कोशविग्रहे, श्लीह- न्तीति । उत्तेजनावसरेऽयं स्फटिकवऌासः पिञ्जिका-</p>
+<p>स्तुणिकायां (Capsule) त्रापकेषु (Trabeculæ) च. श्रेष्मधराया मांसपटलेषु (Muscularis Mucosæ),</p>
+<p>शलकभित्तिरस्ति। तस्या अन्तर्भागे कोऽप्यावृत्ताकृति- त्वचि रोमहर्षणी(Errector Pilorum)त्वेन.</p>
+<p>र्लगुडाकृतिर्वा नवक्रियस्तत्समीपे किमपि चन्द्रकश्च सेदगोळेषु च, स्तन्यगोळेषु, धमनीषु वाहिनीषु, रस-</p>
+<p>प्रत्यक्षीभवतः । अराजिकेसराणां सिथः ऋषणं प्रा- नाळीषु च, परितारकायां पक्ष्मिकापेक्यां चाऽरांजिमां-</p>
+<p>यस्तदन्तरस्थितेन सुबन्धकेन, रजतनैत्रितजरणशक्ति- सधातुरन्तभूतस्तिष्ठति ।</p>
+<p>मता निरुद्यते । तथाऽपि आन्त्रभित्तिस्थमांसकञ्च-</p>
+<p>कादिपु ते उपरिचर्मस्थशूकशलक(Prickle Cells)-</p>
+<p>२८. अराजिपेशीकेसरशलकम् ।</p>
+<p>सम्बन्धिभिरिव सुक्ष्मसेतुभिरपि संयोज्यन्ते ।</p>
+<p>के मेर</p>
+<p>अराजिपेशीनां शय्यास्त्वसकृत्ताळानुसारी(Rythmical)ण्याकुञ्चनानि कुर्वन्ति। तानि सराज्यपे- क-केसरः. ख=बीजकं. ग=बीजकं परितः सिकता-</p>
+<p>क्षया मन्दतराणि तरङ्गवत् कलासु सञ्चरन्ति । पता- मयप्रोधवलासः.]</p>
+<p>दशतरङ्गचलनानि त्वान्त्रभित्तौ व्यक्ततराणि भवन्ति ।</p>
+<p>अराजिपेक्यस्तर्कुरूपेरराजिकेसराख्यैक्शलकौर्नि-</p>
+<p>वस्त्याध्माना( Distention )दिकमेताददाकञ्चनस्यो- मींयन्ते। एतानि शलकानि प्रथमं सूक्ष्मवृन्दरूपतया</p>
+<p>त्तेजकं सम्पद्यते च । संहतानि सुबन्धकवस्तुना मिथः श्ठेषितानि च भव-</p>
+<p>विराजिरथवा हार्दमांसधातुः हृद्याख्यकोष्ठाङ्ग- न्ति। पतानि बुन्दानि त्वनन्तरं बृहत्तरपाशकुलत्वेन</p>
+<p>निर्मापको भवति । हृदयस्थपेशीनां केसरा अन्यसरा- (बुन्दत्वेन) राय्या(Sheet)त्वेन वा भूयः संश्लेष्यन्ते</p>
+<p>जिकेसरेभ्योऽतितरां भिद्यन्ते। यत इमे आतानतो श्लेषकधातुना साधारणेन।</p>
+<p>वितानतश्च राजीभिराचिता दृइयन्ते। अपि त्वैत-</p>
+<p>२९. अराजिकेंसरतन्तुकाः सनवक्रियाः ।</p>
+<p>द्राजयस्सराज्यपेक्षया भृशमप्रकाशा अव्यक्तसीमानश्च</p>
+<p>केसरा नाराजिवत् केवलशलकरुपाः</p>
+<p>भवन्ति ।</p>
+<p>किन्तु बहुभिश्चतुष्कोणशलकैः परस्परं प्रान्तसंयोगात्</p>
+<p>समसत्विका( Syncytium )त्वेन परिणतैस्सङ्घरिता</p>
+<p>वर्तन्ते ।</p>
+<p>सम्भवति । बाहुल्येनैतानि शलकानि शाखोपशाखा-</p>
+<p>त्वेन विभज्यन्ते। एकशलकशाखा इतरशलकशाखाभि-</p>
+<p>स्सह सङ्गच्छन्ते च। एवं केसराणां किमप्यनुमेळनं</p>
+<p>सम्भवति । केसरबुन्दयोर्मध्ये इतरसराज्यपेर्क्षयाऽ-</p>
+<p>ल्पतरः ऋषकधातुरपि दृश्यो भवति ।</p>
+<p>३०. अनुमिळन्तो हार्दपेशीकेसराः ।</p>
+<p>रालकानि दीर्घाकाराणि स्थूलमध्यानि सनवकि-</p>
+<p>चित्रस्य दक्षिणभागे याणि विविधपरिमाणानि च भवन्ति । प्रायस्तेषां दैर्ध्य चत्वारिंशदशीत्यणुमानान्तरस्थं, विस्तारष्ण्ट्सप्ताणु-</p>
+<p>शलकानि नवक्रियाश्च मानान्तरश्च भवति । तिरश्चीनछेदे तानि मिथः पीड-</p>
+<p>दृइयन्ते. नात् बहुपार्श्वानीव दृइयेरन् । वस्तुतस्त्वराजिकेसरा न, राजिरहिताः किन्तु तेषां राजयोऽव्यक्ता आतानिका- श्च भवन्तीति मेदः । तथाऽपि न कचिद्पि सराजिव- र्गवत्तिरश्चीना राजिर्दद्यते । अराजिकेसराणां आ- कुञ्चनवस्त्वावरणी स्थितिस्थापकशक्तिमती च काऽपि</p>
+<p>परकिञ्चल्का: (Purkinje's Fibres) । अन्तर्ह-</p>
+<p>अथ मस्तुळुंगधातुविज्ञानीयाध्यायः वयाया( Endocardium)स्साधारणहार्दपेइयाश्चान्तरे</p>
+<p>केचन केसराः ऋषकधातोरल्पांशे असाधारणाः निखातास्तिष्ठन्ति । साधारणकेसरेभ्योऽन्यत्वादेषां</p>
+<p>मस्तुळुङ्गं नाम, तन्त्रधातुरित्युक्तं प्राक् । परकिञ्चल्कसंबाऽनुगतार्था । एते तु कर्णककोष्ठकीय</p>
+<p>गर्भादौ बहिर्धर्माया (Ectoderm) उत्पद्यते।</p>
+<p>अने- चन्द(Atrio-ventricular Bundle)स्यान्त्यविभाग-</p>
+<p>काङ्गसङ्घटितस्य देहात्मककुटुम्बस्य अरंणार्थकत्वादस्य समीपे बहवो दृश्यन्ते । किञ्जल्का हार्दशलकापेक्ष-</p>
+<p>तत्त्रधातुरिति संज्ञानुगतार्था । तद्विशेषतः प्राणस्य याऽतीव महत्तरास्तिर्यक्छेदे चतुरश्रसंस्थानाः प्रायो</p>
+<p>वुद्धवादेश्वाधिष्ठानं, तन्त्रयन्त्र(Nervous System)- वितानाद्दिगुणातानवन्तश्च भवन्ति । तन्मध्यखण्ड-</p>
+<p>निर्मापकोपादानं च भवति । तन्त्रयन्त्रस्य तन्त्रनाडी स्त्वेकानेकनवक्रियवान सिकतामयप्रोथवलासनिर्मि-</p>
+<p>तन्त्रपद्धतिरिति च संज्ञान्तरे भवतः । तन्त्रपद्धति- तो राजीरहितश्च दृइयते । तथाऽपि परिधीयखण्डः</p>
+<p>स्संक्षेपेण द्विधा विभक्ता, मुख्या गौणी चेति।तत्र मु- सिकताशून्योऽव्यक्ततिर्यग्राजिमांश्च भवति । किञ्ज-</p>
+<p>ख्या शिरोवंशीयपद्धति(Cerebro-spinal System) ल्का मिथो दढन्छिप्टा वर्तन्ते । नैषां स्फ्रटा केसरा-</p>
+<p>गौंणी खयंशासनीपद्धति(Autonomic System)श्च लम्बा भवति न वैते विभज्यन्ते च।</p>
+<p>भवति ।</p>
+<p>कर्णकर्ताष्ठकीयबुन्दन्तु कैश्चन मांसरालकेर्निर्मि-</p>
+<p>तन्त्रनाडी तन्त्रयन्त्रं तन्त्रपद्धतिरित्यपि । तमेव ।</p>
+<p>एकार्थकानि नामानि तत्र द्वे उपपद्धती ॥ तर्कुरूपाणीति विशेषः । अपि च तान्यवशिष्टहृद्य-</p>
+<p>. स्यातां ज्ञिरोवंशीयाद्या स्यात्स्वयंशासनी परा । पेइयपेक्षया शिथिलतरविन्यस्तानि अत एवाधिक- तरनाळीव्याप्तानि च भवन्ति ।</p>
+<p>उमे च सर्वथाऽन्योन्यमिश्रे वर्ष्मणि तिष्ठतः ॥</p>
+<p>मांसकेसरास्सर्वेऽपि मध्यधर्माया उत्पद्यन्ते ।</p>
+<p>तत्राद्या शिरोवंशीयपद्धतिर्भूयो द्विविधा । विधेयकेसरनिर्माणे, क्रमात्तस्या औणशलकानि दीर्घांभ-</p>
+<p>ध्यगा (Central) परिसरगा (Peripheral) चेति। वन्ति, नवक्रिया गुणनाचिह्नानि प्रद्शेयन्ति, अन्ते</p>
+<p>तयोर्मध्यगा गोर्द्(Encephalon)गोर्दनाळ(Medulla राजीचितानि सम्पद्यन्ते च । राजयः प्रथमं केसरस्य</p>
+<p>Spinalis)रूपतया पुनरपि द्विधा विभक्ता पश्चिमगुहा- पार्श्वे व्यक्ततां यान्तीति महतामाशयः। ततः परि-</p>
+<p>माश्रित्य तिष्ठति ।</p>
+<p>गोदों गोर्दनाळश्च अतिलेशा- धिमभिव्याप्यावसाने मध्यमप्यलंकुर्वन्तीति च। नव-</p>
+<p>(Atlas)स्थ्युत्तरधारासमस्थाने मिथोऽनुबद्धावेव । किय आदौ मध्यसंस्थोऽपि केसरालम्बाया अधस्तनं</p>
+<p>एवं मिळितयोस्तयोर्मध्यमतन्त्रपद्धतित्वेन अथवा म- स्वीयं चरमस्थानं सीकर्त् कमान्मध्यात् बहिश्चलतीति</p>
+<p>ध्यतन्त्र(Central Nervous System)त्वेन परिणत- स्वभावः । अविधेयपेशीषु तु मध्यधर्मायाइशलकानि</p>
+<p>योस्तन्त्राक्ष(Cerebro-spinal Axis) इति विशेषसंज्ञा दीर्घीभावानन्तरं निशिताग्राणि पृथूनि च सम्पद्यन्ते ।</p>
+<p>च विद्यते। तदेव महत्तन्त्रकेन्द्र(Great Nervous नवकियोऽपि दीर्घाभूतक्शाश्वतीमावृत्तामाकृतिं लगु-</p>
+<p>Centre)ञ्च। परिसरगा तु पश्चिमगुहाया बहिर्निर्ग- डाकृतिं वा भजति चेति संक्षेपः।</p>
+<p>ताभिर्द्वादरायुग्मसङ्ख्वाकाभिरिशरोजाभिः एकत्रिंशयु-</p>
+<p>ग्मसङ्ख्याकाभिः पृष्ठवंशीयाभिश्च तन्त्रीभिरुभयासां पेक्योऽस्थिलग्नाः कुर्वन्ति प्रायश्रेष्टाक्शरीरिणाम् ।</p>
+<p>शाखाभिः प्रशाखाभिश्च सङ्घटिता वर्तन्ते। त्रिविधेस्तुलनान्यायैर्भारादिस्थानभेदजैः ॥</p>
+<p>द्वितीया खयंशासनीपद्धतिरापे शिरोवंशीयपद-</p>
+<p>तिवदद्धिधा विभज्यते । मध्यगा परिसरगा चेति।</p>
+<p>तुलनान्यायः = Leverage. भारः = Weight.</p>
+<p>तयोर्मध्यगा मध्यतन्त्रस्य केषुचित् प्रदेशेषु स्थितैइश- आदिशब्देन बलं (Force) बलकम( Fulcrum )-</p>
+<p>लकपुज्जैस्सङ्घटिता, परिसरगा तेभ्यइरालकपुञ्जेभ्य आभिधीयेते।</p>
+<p>उत्पन्नैः कतिपयशिरोवंशीयतन्त्रीणामन्तर्दृश्यमानैश्च</p>
+<p>इति नवमोऽध्यायः ।</p>
+<p>तन्त्रभिरुत्पादिता च भवति । अस्याः पद्धतेस्तन्तव-</p>
+<p>स्त स्वोद्भवकेन्द्राद्विभजनक्षेत्रा(Area of Distribution)न्तन्न साक्षादनुबध्नन्ति । किन्तु मध्ये ग-</p>
+<p>हर्षणीनां (Errectores Pilorum) उद्धर्षणं द्रवस्य- ण्डुषु (Ganglion) अवस्यन्तीति खभावः । अनन्तरं</p>
+<p>न्दिगोळानां (Secreting Glands) उद्योजनञ्चेति पतद्रण्डशलकोत्पन्नास्तन्तवो विभजनक्षेत्रं प्रति निर्वि-</p>
+<p>नवीनानां सिद्धान्तः । अस्याः पद्धत्याः प्रयोजनं नै- च्छेदं गच्छन्ति च । अतः गण्ड्वन्तःप्रवेशात पूर्वं स्थि-</p>
+<p>तावता पर्याप्तमिति प्रतिभाति । यतोऽन्यान्यपि वि- तानां तन्तूनां (Preganglionic Fibers) आगामिनः</p>
+<p>शिष्टतराणि अनेककर्माणि अनया पद्धत्या कियन्ते इति</p>
+<p><em>Scan pages 77–82 of the <a href="https://archive.org/details/b31366326">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-12.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. रसादिविज्ञानीयाध्यायः-८]">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. रसादिविज्ञानीयाध्यायः-८]
+</div>
+</div>
+</a>
+<a href="chapter-14.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. मस्तुळुङ्गधातुविज्ञानीयाध्यायः-१०]">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. मस्तुळुङ्गधातुविज्ञानीयाध्यायः-१०]
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
