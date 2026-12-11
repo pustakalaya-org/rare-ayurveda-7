@@ -1,0 +1,631 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-dli-rmrl-000771-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. வெள்ளாட்டுப் புழுக்கையின் குணம் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. வெள்ளாட்டுப் புழுக்கையின் குணம்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">பதார்த்த குண சிந்தாமணி (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+நூதன புத்தக விளம்பாம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+சித் திரான்னவகைசெ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+தொகை அகராதி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+பெயர் அகாரத
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+ஸ்ரீ கிருஷ்ணசகாயம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+பதார்த்தகுண சிந்தாமணி
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+மூலமும்-உரையும்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. வெண்ணீரின் குணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. இலேக்கள்ளிப்பாற் குணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. வெள்ளாட்டுப் புழுக்கையின் குணம்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. வெள்ளாட்டுப் புழுக்கையின் குணம்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 வெள்ளாட்டுப் புழுக்கையின் குணம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. சருக்கரை வகை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. மைக்கொன்றை மாத்தின்குணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. சீழ்வாய்கெல்லியின் குணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. எழுத்தானிப்பூண்டின் குணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ழம்பான்டை புளிப்பொண்டை இவை களின்குண்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. வாதபித்தகபத்தையு மாற்றுவே
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. கபரோகமேகுங் கருஞ்செம்பையொன்றுக்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. கூஞ்சுவாசர் தொடர்பீரிசங்கபம்போம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. நாரத்தங்காயின் குணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-20.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. செழூலின் காய்வகை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-21.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. பென்ணவலின் கனியை விள்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-22.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. விழல்-அரிசியின்குணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-23.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. பெருங்காயத்தின்-குணம்-கட்டளேக்கலிப்பா
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-24.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ாசகருப்பூரத்தின்குணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-25.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. வைத்தியாங்கம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 வெள்ளாட்டுப் புழுக்கையின் குணம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3">Chapter 3: வெள்ளாட்டுப் புழுக்கையின் குணம்<a class="headerlink" href="#chapter-3" title="Permanent link">&para;</a></h1>
+<h2 id="31">3.1 வெள்ளாட்டுப் புழுக்கையின் குணம்<a class="headerlink" href="#31" title="Permanent link">&para;</a></h2>
+<p>வெள்ளாட்டுப் புழுக்கையின் குணம்.</p>
+<p>உருர்சையீறுக்கு முதரரோய்போக்குந்</p>
+<p>திருக்கானவாதகோய் தீர்க்குநெருக்கான</p>
+<p>கோட்டு குழுமணங்கே தொல்புவியோர்சொல்லிடுவெள்</p>
+<p>ளாட்டுப்புழுக்கை யது.</p>
+<p>(இ-ள்.) காயாபரணத்தை யணிர்தவரமகளிசைெயாத்த பெண்ணே வெள்ளாட்டுப் புழுககை உருக்கை அல்லது எஃசு என்னும் லோகத் தைப் பன்மிக்கும் மகோதாத்தையும் வாதமோபையும் நீக்கு மென்க.</p>
+<p>சாணவகை-முற்றியது.</p>
+<p>மூத்தி 1 வகை</p>
+<p>சிறு நீரின் - குணம்.</p>
+<p>காணக்கடிபோங் கதிக்கொழர்கவிக்கமது</p>
+<p>காணதுகாயசத்தி கைக்குளாம்பூணே</p>
+<p>பதித்தகொகிகைமாதே பகர்மாந்தருக்கு</p>
+<p>உத்தித்தசிற்றீருக்கென் றேது.</p>
+<p>தே, இதுவுமதுவிருத்தம்.</p>
+<p>அங்கிபுருவரையி அமீர் லாதம்போக்கும்</p>
+<p>மதைப்பருகிலிருமலிரைப் பரக்கரோயும்</p>
+<p>பொங்கிவருவேச விகாரமகிரந்டிப்</p>
+<p>புண்களும்போம் அதைகசியம்புரியிற்குடுக்</p>
+<p>தங்கியதோர்பஸ்மாரஞ் சங்கியாசஞ்</p>
+<p>சருவ விஷம் விஷசு ரமுர் தவ அண்டோடும்</p>
+<p>இங்க தனே த்தொட்டலம்புற் கண்முகங்கா</p>
+<p>திவ்விடத்துளைழும்விரண மிரியுங்காணே. (இ-ள்.) மாந்தர்களின் ஐடராக்கினி யுவர்ச்சுவையை யுடைய தெற நீரினல் கணுக்கடிவிஷமும் சோபையும் வாததோஷமுர்தீரும் அதை முறைப்படிப்பருகில் இருமல் சுவாசம் அசிர்க்கறம் மேசமூத்தாம் கி ந்திவிரணம் ஆகிய இவைகள்போம் நகியஞ்செய்தால் சாம்.அபஸ்மார ம்சர்தியாசம் சருவலிஷம்விஷசரம் ஆசிய இவைகள் மீங்கும் அர்தரீரா ற் கழுவினுல் விழிமுகம் செவி இவ்லிடங்களில் பிறக்கின்ற கட்டிகள் விலகும் அன்றியும் காபசித்திக்கி உதவுமென்க.</p>
+<p>தே, பசுமூத்திரக்குணம் வெண்பா,</p>
+<p>விஷபாண்டுசோபைபல விக்கள்சுகத</p>
+<p>விஷமுதாமாஃயென் மெத்தப்புடவிதனிற்</p>
+<p>பேசலக்கணே தக்கங் பிடையுமகன் நிடமே</p>
+<p>கோசலத்தாலாண மக்கே கூறு, (இ-ள்.) கோசலத்தால் விஷபாண்டு சோபைபற்பலவீக்கம் சதலவி ஷம் அசிர்கு காமாலே பன்னேப்முதலியபிணிகள்பேடிமென்க.(கசு ச)</p>
+<p>எருமைமூத்திக் குணம்.</p>
+<p>உதூகோய்பாண்டோ, டுரத்தசாமால</p>
+<p>விதாவ ஆரோபைமேசம் முதர்களுமி</p>
+<p>யாகியகோயேகு மடரொமைமூத்தாத்தால்</p>
+<p>மீதிலன ஹண்டாகு மே. (இ-ள்.) எருமைமூத்தாத்தால்பெருவயிறபாண்டிகாமாலே சோபை ப்போமகிற பிழக்கிய மோய்களும்போம் இதற்குடுண்டாம்.(சசு இ)</p>
+<p>ென்ள்ளாட்டு மூத்தா குணம்.</p>
+<p>சோபையொடுபாண்டுவைத் தாத்தம்பலவீக்க</p>
+<p>தாகமகற்றம்மு தொத்தைப் போக்குங்கோபமுடன்</p>
+<p>உள்ளாட்டுத்தாச்சதையோ டோங்குதாயோயகற்றும்</p>
+<p>வெள்ளாட்டுமூத்தாம் விரைக்து. (இ-ள்.) வெள்ளாட்டு மூத்தாம் சோபைபாண்டு பற்பலவீக்கத்தின் பெரிச்சல் தக்கபமதர் மாமிசப்பகோதத் ரம்இவைகளே நீக்குப் (கசுசு)</p>
+<p>யாணேழுத்தாக் குணம்.</p>
+<p>அத்தாலஞ்சோபை யனிலங்கிருமி</p>
+<p>பெ இர்விஷங்கருங்கரப்பா னேகும்-அதிராத</p>
+<p>யா கையில் அங்கவுஷ் பிற்கு முழு</p>
+<p>யான விடுமூத்திப். (இ-ன்) யாணேமுத்திறத்தால் அத்தூலரோய் சோபை வாயுவுகிருமி விஷம் சருவகாப்பான் இவைபோம் ஆன்மைப்போல வன்மையும் சரீ</p>
+<p>(34767) புக்கடியாம்.</p>
+<p>குகிரை மூத்திரக்குணம்</p>
+<p>பா தனன் மீகம் படர் தடிப்பு இள் கிருமி</p>
+<p>வாதமொடுக மாறங்காணேதரிய</p>
+<p>பெற்குவட்டபொத்தமூலப் பூவையமேசூடுமுண்டா</p>
+<p>ஈற் த திரைமுத் திரத் தன். (இ-ள்.) பெண்மலேபையொத்த கொங்கைகளேயுடையமாதே சூடுள் ளகு திரை மூத்திரத்தால் பாகப்புற்று கண்டு கண்டாகத்தடித்தால் கி ரும்போகம் வாதகோய் கபதேரதைம், இவைபோம்.</p>
+<p>(सः मा भ)</p>
+<p>ஒட்டை மூத்திரக் குணர்.</p>
+<p>மேஜோர்தடிப்பு வீசிவழஞ்சன்னி</p>
+<p>சூல்யுதாவார்த்தர் தொடர்குன்மஞ்-கீலேரண</p>
+<p>மண்டலருஷ்டேகும் ஒட்டைமூத்திரத்தா</p>
+<p>லுண்டனலமாதே யுமை (இ-ள்.) வெப்பத்தையுடைய ஒட்டை மூத்தாக்கினல் சரீரத்திலேச டிப் புடைக்கின்ற தடிப்பு சர்நிபாதம் சூலேபிடிப்பு உதாவர்த்தலாதம் வயிற்றுவலிடிண்டலகுஷ்ட ஆகிய இனவகள் மீங்குமென்க.</p>
+<p>(5 Sr Sr)</p>
+<p>கழுதைமுத்திக் குணம்.</p>
+<p>வேசரிநீரால்வெப்பம் வீரியாஷ்டங்குஷ்டங்</p>
+<p>காசமிைப்புவிஷங் காற்கிருடிவீசிட்புண்</p>
+<p>மேகம்பகஸ்மாரம் வெடியக்கரங்கிரந்தி</p>
+<p>போகுமின் ஹஞ்சேய்ப்பினியும் போம், 🔅 (இ-ள்.) சமுதைமூத்திரத்தால் உஷ்ணம் தா தாஷ்டம் அதைப்பாகு ஷ்டம்சாசமஇரைப்பு சிலவிஷம்தாள் களுள்ள கிருமிவி எணம் தர்தமேக ம் அபஸ் மாரம் ஜிக்வா கண்டகரோகம் கார் நிடாலரோகங்கள் ஆசிய இவைபோம - வேசரிகமுதை.</p>
+<p>(ස හ හ)</p>
+<p>மூத்திவகை-முற்றியது.</p>
+<p>மது ரவகை.</p>
+<p>செங்கரும்பு ரசுதாளிக்கரும்பு புல்லகண்டங்கருப்பு</p>
+<p>இவைகளிண் குணம் விருத்தம்.</p>
+<p>செள்களும்பதனச்சாற தீர்த்திம்புத்தமெல்லாம்</p>
+<p>அங்கு அயிசதாளிக் ககன் றிடும் தாகமவேகம்</p>
+<p>மர் குறுப்புல்லாண்டம் வாதகோபத்தைப்போக்குங்</p>
+<p>கங்குலவார்குழலின்னே காரியமறிக் துகூரே. (இ-ள்.) இருண்டு நீட்சியுற்ற கூர்தலேயடைய பெண்ணே செங்கரும் பின் ரசப்பித்ததோஷத்தை கீக்கும் ரசதாளிக்கராப் வின தசாற்றினுல் தா க வெப்பம்போம் புல்லகண்டம் என்கிறகருப்பஞ் சாறுன தவா ததோ ஷத்தை நீக்குமென்சு.</p>
+<p>் (களக)</p>
+<p>நாணற்கரும்பின் குணம்வெண்பா.</p>
+<p>வாயு தத்தம்வார் திரீர் மா அம்மதிதால</p>
+<p>கோயுலெழும்வயிற்றி னேய்கலங்கு-மோயாத</p>
+<p>சீளபொடுபாண்டு மெதிராதடங்கிர்கும்</p>
+<p>நாளு ானற்கரும் பினுல்</p>
+<p>(இ-ள்.) நாணற்கரும்பின் ரசத்தினைல் வாதபயித்தியம் வமனப் அரு ச அததாலம் வயிற்றி லெழுநோய் இரைப்பு பாண்டு இணைப்போமற் சாந்தமாட் என்க.</p>
+<p>(8925)</p>
+<p>கருப்பின்சா றவெல்லம் இவைகளின்மிதாமித குணம்,</p>
+<p>கரும்பி ாசமெத்தவுண்டார் காணுங்கபரோய்</p>
+<p>விரும்பிமெல்லமெத்தவுண்டால் மேகர்தருமது நீர்</p>
+<p>ருண்டாமதையிகமா யுண்டால்மேகம்பித்தம்</p>
+<p>மிண்டாமற்சார்ந்து விள்.</p>
+<p>(இ-ள்.) கரும்பின் ாசத்தையிகவு ப் குடிச்கில் சிலேஷ் ம நோயுண்டா ப்வெல்லத்தை பதிகமாகத்தின்ருல் மதுமேகங்காணும் அதுகளே பித மாகப்புசித்தால் டித்தசோபம் இவைவீருமல்அடங்கும்.</p>
+<p>(ま町15_)</p>
+<p>பாபின்குணம்.</p>
+<p>தேன்பாகின் குணம்.</p>
+<p>அனலாலெழுந்த வருகிசர்த் தொழும்</p>
+<p>புனலாருங்கோழையது பொங்குங்கனலாருக்</p>
+<p>தேன்பாகுக்கென் அமதைச் சேரொஷதியதனற்</p>
+<p>கான்பாயுகோய்கூட்டங் காண். . (இ-ள்.) தேன்பாகனைல் பித்த அரோசகம் வார்தி இவை கீங்கும் கெ ஞ்சிற்கோழைக் கட்டுண்டாம் இவை ஒளதை திகளிற் சேர்த்து ஒளது த பாக உபயோகித்தால் கபதோஷமு தலிய நோய்கள் விலகுமென்க. ()</p>
+<p>மணப்பாகின் குணம்.</p>
+<p>பித்தவருகிகெடும் பேசிலர்ப்பவாதமறுக்</p>
+<p>தத்தனலப்மெள்ளவுள்ளே தாவிவரும்மெத்த</p>
+<p>வணப்பாகையொத்த மொழியாதேமூறுகா</p>
+<p>மணப்யாகுக்கென்றே மதி. (இ-ள்.) பாகை நிகர்த்த மொழியையுடைய பெண்ணே மனப்பாகி ைப் பயித்திய அரோ சிசமும் அப்சவா தமும் நீங்கும் அன் றியும் சரீ சத்தில் உஷ்ணும்பமா மென்க.</p>
+<p>முதர்ந்த பாகுபழய வெல்லப்பாகு இவைசளின்-குணம்,</p>
+<p>முதர்ந்தபாகுங்கள்ளெரிவு மூத்தாக்கட்டோடே</p>
+<p>யதர்வாதமாதியகோயாகுர் ஆதிபழய</p>
+<p>வெல்லப்பாகுக்கரிசி வீ அபித்தம்பேதிவாய்</p>
+<p>வில்லப்பமாதே யினி, (இ-ள்.) முறுகியவெல்லப்பாகினுல் வயிற்றுவெரிச்சலும் வாதகுன் டலி முத்திரமும் கம்புவாதமும் உண்டாம்பழய வெல்லப்பாகுக்கு அ போசிகம் பித்தாதிக்கம் அதிசாரம் வாகசோபம் இவைகீக்கும்.</p>
+<p>வெல்லத்தின் - குணம்.</p>
+<p>குன்பத்தம்போகுமதி கோழைதனயுண்டாக்கும்.</p>
+<p>துன் மலத்துக்கீடத்தைத் தோன் அவிக்கும் பன் வைபோன்</p>
+<p>மெல்லமதாரீரை விளக்கமாமது</p>
+<p>பெல்லமெனநாளும் விளம்பு. (இ-ள்.) நல்லவெல்லம் பித்தகுன்மத்தைகீக்கும் கெஞ்சிற் கபசட்டு ம் லாயசக்கிருமி மதுமேகம் இவைகளேயுண்டாக்கு மென்க. (கவு வ)</p>
+<p>தே, வுண்டைவெல்லத்தின் குணம்.</p>
+<p>மூலமேமேகங்குன்மமுட் சூலேவிக் துவுமாங்</p>
+<p>காலடர்குமட்டல்பித்தங் காசமும்போட்நீலவரிக</p>
+<p>கெண்டைவிழியாய் செளுமியமாணற்கன்ன</p>
+<p>லுண்டைவெல்லமிக்குண்பார்க் கோது. (இ-ள்.) க அக்குசெவ்வறிபொருந்திய மகாரோக்கியே காணற்கருப் பாஞ்சாற்றுலாகிய உண்டைவெல்லத் துக்கு மூலமுளே மதப்பிதமேச in வடிற்றகோய் பக்கரோய் சுக்கிலதிருத்தி இவையுண்டாம் வாத அ ோசமூரபித்தமும் இறமறங்போம்.</p>
+<p>(डज अ)</p>
+<p>தொகன்வெல்லம் பீனவெல்லம் பிவைகளின்குணம்.</p>
+<p>தெர்கின்வெல்லத்தாற் செரியாச்குணஞ்சோபை</p>
+<p>யங்கமுறு ீரு மதிகரிக்குர்தங்கு பண</p>
+<p>வெல்லத்தால்வாதபித்தம் விறுகபஞ்சங்கிரோய்</p>
+<p>வல்லரிசிகுண்மமறு மால். (இ-ன்.) தெங்கின்வெல்லத்தால் செரிய பந்தர் வீக்கப் நீரேற்றப்இ வை யதிகரிக்கும் பனவெல்லத்தால் வாதபித்த தொக்கம் கிலேஷ்ம தோஷம் சக்கிய சம் அரோசசும் வாதகுன்மம் இவையீங்கும். (களகூ)</p>
+<p>தே, ஈச்சவெல்லத்தின் குணம்.</p>
+<p>கீடுபேரீச்சி * னயிர் டின் மலபுத்தேக் குமர்த</p>
+<p>மோடுப்பலாத முட்சிதமாடுமத</p>
+<p>ித் தமூடனே பொருந்தமிர்நோய்யா தகளே</p>
+<p>யித்தறையிலுண்டாக்கு மெண். (இ-ன்.) பேரீச்சம்வெல்லம் புத்திமர்தம் கிலேஷ்மவாதம் உள்ளிற் சேகளம் பித்தசோபம் தமிர்வாயு இவையுண்டாக்கும்* அயிர்வெல்லம்</p>
+<p><em>Scan pages 81–85 of the <a href="https://archive.org/details/dli.rmrl.000771">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. இலேக்கள்ளிப்பாற் குணம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. இலேக்கள்ளிப்பாற் குணம்
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. சருக்கரை வகை">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. சருக்கரை வகை
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,842 @@
+
+<!doctype html>
+<html lang="ta" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-dli-rmrl-000493-images-text/chapter-10.html">
+<link rel="prev" href="chapter-9.html">
+<link rel="next" href="chapter-11.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. தியானம் - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. தியானம்
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">வாதசௌமியம் 1200 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+கடவுள் திரை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+வாதசௌமியம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. தாயான சிவயோக மூலங்காப்பு
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. வாதசௌமியம் - துஉள்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. சன்முகத்தியானம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. வைரவத்தியானம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. சதார்யுகம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. அகாரபூசை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ஆக்கிருஷ்ணம்
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. தியானம்
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-10.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. தியானம்
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 தியானம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ஆறுவகைமுத்திரை விபாம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. லங்கக்கட்டு
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. தங்கபற்பம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-14.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. அரிதாரமீயம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-15.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. சிவப்புவைப்பு
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-16.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. கஸ் தூரிவிபரம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-17.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. இருதயத்தரிசனம்
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-18.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. திரிகோண பூசை
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-19.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. முச்சுடர்கமக்கண்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 தியானம்
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8">Chapter 8: தியானம்<a class="headerlink" href="#chapter-8" title="Permanent link">&para;</a></h1>
+<h2 id="81">8.1 தியானம்<a class="headerlink" href="#81" title="Permanent link">&para;</a></h2>
+<p>தி யானம். கண்டுபார் தியானவகை பத்துஞ்சொல்வேள் கருணேபெற தேகமென்ற தியானமொன்று கின்றபார் சடாதார தியானமொன்று நிசமான மண்டத்தில் தியானமொன்ந விண்டுபார் பிரம்மத்தின் தியானமொன்று</p>
+<p>விபாமுடன் மாலுடைய தியானமொன்று சென்றபா ருத்தொரை தியானமொன்று சிவசிவா தேவாதி தியானமொன்றே.</p>
+<p>(2.(5).547) ஒன்றுக விஸ்வமென்ற தியானமொன்று</p>
+<p>வுத்தமனே பொணவத்தின் தியானமொன் ற ஞின்ருடும் நிராதார தியானமொன்று</p>
+<p>நிசமான தியானவகை பத்துமைந்தா அண்டர்தொழுஞ் சற்குருவைத் தியானம்பண்ணி</p>
+<p>யகண்டபரி பூரணமா யறிவில்ஙின் ற கன்றுக சிவயோகத் திருந்துகொண்டால்</p>
+<p>நாதாந்த முத்தனென நாடுவாரே.</p>
+<p>(2.Bor)</p>
+<p>சமாதிவகை. நாடவே சமாதியைக்துஞ் சொல்லக்கேளு</p>
+<p>நாதாந்தத் தத்துவலய சமாதியான்று கூடவே விகற்பமாஞ் சமாதியொன் ற</p>
+<p>குறியான நிர்விகற்பச் சமாதியொன்று தேடவே சஞ்சார .சமாதியான்ற</p>
+<p>தாக்கமுள்ள அருள்பெருகுஞ் சமாதியொன்று ஆடவே சமாதிவகை யைக்கும்பார்த்து</p>
+<p>அத்டாங்க யோகமென்ற தெட்டில் கில்லே.</p>
+<p>இயமவகை. கில்லப்பா வஷ்டாங்க மெட்டுமாச்சு</p>
+<p>மேளுக யியமமென்ற பத்துங்கேளு சொல்லப்பா லக்ஷணத்தைச் சொல்லு கிறேன்கேள்</p>
+<p>சுகமான நரமிருக பக்ஷியென்றும் விள்ளப்பா யுக்கனிட சுகதுக்கம்போல்</p>
+<p>மேன்மைபெற பார்க்கஅங் கிசையென்பார்கள்<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">1</a></sup> கல்லப்பா சித்தாதி சொல்லுவதுமைக்தா</p>
+<p>நாட்டமுடன் வேதாந்தி சொல்லுவதுங்கேளே. கேளடா கைகடங்கைப்பொறி வழியில்கின்ற</p>
+<p>கிருபையுட னகண்டமென்ற பூரணத்தைமைந்தா வாழடா வறிந்துபா சித்தனுகி</p>
+<p>வகைபான ஆதிவர்ஞச் சிரமத்தாலே கோளடா விகற்படெல்லாங் கண்டுகள்ளி</p>
+<p>கர்மையுடன் மாளும லங்கிசையாய்ச்சார்ந்து ஆளடா அல்லிஙின்ற நீரைப்போலே</p>
+<p>அமர்ந்திருந்த அங்கிசைதா னென்பாரப்பா மாளடா மயங்கினின்ற பொய்யை விட்டால்</p>
+<p>மகத்தான சத்தியர்தா னென்பார்தானே.</p>
+<p>(உசூல) தானென்ற வஸ்துவையும் தவிரவேறே</p>
+<p>சாதகந்தா னில்ஃபென்ற சஞ்சலித்து பானென்ற சத்தியமாம் வாக்குக்காயம்</p>
+<p>பத்தியுடன் சுத்தமதாய்ப் பதிவாய்கின்று ஆனென்றே யிருக்கிறதை யாற்றீகமென்பார்</p>
+<p>அன்னதசா சரீரத்தை சுபவமாக்க கோனென்ற நிதானித்து பின்னேயொன்று</p>
+<p>கூறுதே ஆற்றீக மென்றசொல்லே.</p>
+<p>பொம்மம். சொல்லாது ருதுகால மில்லாமேரம்</p>
+<p>சுகமான பெண்வெறுத்தால் பிரம்மமென்பார் உள்ளான சரீரமே சுபாவமாக</p>
+<p>வுத்தமனே லக்தனமா விருத்தியாலே கல்லான பிரம்மமதே சுபாவமென்று கன்மையுட னிரந்தரமு மாலோசித்தால் வில்லான திதுபிரம்ம சரீரமென்று விரிந்துரைப்பார் வேதாந்தி யறிவார்பாரே.</p>
+<p>(242) பாரப்பா சித்தாக்தி சொல்லுவாரும் பதிவான சமுசார மாகாதென்பர் சேரப்பா தன்னுடம்பில் வருத்தம்விட்டு கிசமாக சுகவருக்க லிதயக்கள்ளில் சாரப்பாத் தன்னனந்தம் வந்தாலுந்தான் சாதகமாய் சத்துருவுக் கிதமேசெய்யில் போப்பா ஆச்சூப மிதையென்பார்கள் பேய்மக்க ளிதுவல்ல சொல்லக்கேளே.</p>
+<p>(2.新版) சொல்லக்கேள் வேதாந்த சாஸ் தொமேசெம்மை</p>
+<p>குதென்றலேந்த சமயமெல்லாம் தொல்லயென்ற அல்லக்கேள் தடப்படுத்த ஆகேஷபமாகும் அடங்காத சத்துருவால் வியாதிபீடை விள்ளக்கே ளிதுகளிலே புத்திமலமற்று விபாமுட னிருக்கிறதே சமயமென்பார் சொல்லக்கேள் சுகதுக்க முதிரபந்தம்</p>
+<p>செகமாயகை மானு மானங்கேளே. காணடா அடுமான சொர்ப்பனத்தை</p>
+<p>கசடான மனதாலே தாங்கலற்று பேனடா தொய்தநிலப் பெற்று ராகில்</p>
+<p>பெருகின்ற சமயமிது பிலமாய்ப்பாரு ஹாணடா காரியத்தில் மனதிக்கோன</p>
+<p>உருகாம லிருக்கிறதே தரித்திரமென்பார் தோணடா வேதாந்தத் தாலேமுத்தி</p>
+<p>சுத்தமுட வமைத்தொன்று மில்லத்தானே. இல்லேயடா யிதைவிட்டால் முத்தியென்று</p>
+<p>யேகாந்த யெக்கியமா முனிதான்சொன்னர் தொல்லேயடா மற்றதெல்லா மென் றபூண</p>
+<p>சுகமான திருதியென்ற திதுவுமாச்சு சல்லயடா ஆகாரச் சுருக்கில்மைந்தா</p>
+<p>கருணயுடன் மிதாகார மென்பாளையோ, அல்லேயென்ற சொற்பனத்தில் பத்தைத்தான்கண்டு</p>
+<p>அடங்கிங்ளுற் பிரபஞ்ச மகிலக்கானே.</p>
+<p>(2.5r Jr) அகிலமெல்லாக் தானை அசைவுமற்று</p>
+<p>அகண்டபரி பூரணமா மிருந்தோம் நாம்தான் தகலமெல்லா முண்டசலம் போலேஙின்று</p>
+<p>கன்னேப்போல் ஊரைப்பார்க்கி எமிதாசாரங்தான் பகுலமென்றப் பிரதிகையும் நிறந்தன்னலே</p>
+<p>பாவிங்ன்ற பாசத்தைப் பருவமாக பெகிலமென்ற காமமொடு குரோகந்தன்னே</p>
+<p>உர்ச்சவு சம்பிரச்சவுச் மென்பார்காணே.</p>
+<p>(৪-৪ন হা) ்காணப்பா வேதாந்த சாரத்தாலே</p>
+<p>காலமென்ற திருதிகளே காணேனென்று வீனப்பா வந்ததில்லேப் போனதில்லே</p>
+<p>வேதார்த குருமுகத்தை தெரிர்துகொண்டு தோணப்பா யெக்கால வளித்துதானும்</p>
+<p>சுகமாக யிருப்பதுவே சவுசமரச்சு ஆணப்பா யீமமென்ற புதினென் மஞ்சொன்னேன்</p>
+<p>அரிந்துகொண்டு நியமமதை அருளக்கேளே.</p>
+<p>(உசாஅ)</p>
+<p>நிய்ம வகை. அரிவான மளையினுள்ளே பிரிந்ததென்னும்</p>
+<p>அப்பனே நிஷ்களமாஞ் சந்திராயணத்தை நெரியான விரதமதாய் சரீரம்வத்தி</p>
+<p>நேர்மையுட னிருப்பதையோ துசென்பார்கள் விரிவான சத்தியந்தா னென்பதேது</p>
+<p>விபாமெல்லாம் வித்தையென்று சொல்வதேது சரியாக தானென்னப் பட்டதாரு</p>
+<p>சங்கையுடன் நானென்ற சொல்தானுா.</p>
+<p>( 2_Fr Fo) சொல்லான நமக்குவந்த சொந்தமேது</p>
+<p>சோத்தியந்தான் வந்தவகை யெதுதானென்றும் நல்லான வருத்தமதாய்ப் பார்த்துபாத்து</p>
+<p>ான்மையுட நிறக்தாமு மாலோசித்து பொல்லாது பூணதெல்லாம் விருத்திபண்ணி</p>
+<p>புக்தியுடன் திடப்படுகல் தபசாச்சப்பா ஙில்லாமல் கிடைத்தமட்டும் சங்தோஷித்து</p>
+<p>நன்மையுட னிருப்பதுவே சந்தோஷங்காணே.</p>
+<p>(දබى) காணடா பிர்ம்மாதி லோகத்துள்ளே</p>
+<p>கலந்தகாாள் பீடமுதற் சிந்தத்தெண்ணி தோணடா நாகம்போல் வெருப்புவந்து சொற்பனம்போல் சத்தென்று தவிரத்தள்ளி ஊணடா உண்மைபென்ற வேதாந்தத்தை உணர்ந்து சச்சுதாநந்த மயமாகனின்று பூணடா தடையற்றுக் தெளிக்துகின்றுல் புத்தயுட னைந்த வடிவுமாமே. வடிவாக யிருப்பதுவே சங்கோஷ்மாகும் வரிசையுட குகம் புராணந்தன்ன படிவாக விட்டுவட நின்றுகொண்டு பத்தியுடன் வேதாந்த பொருளென்றெண்ணி முடிவாக அத்திஉரித் தடிமேல்கீன்று</p>
+<p>முன்பின்னையாகுகிற முறையாதென்று அடியார்கள் சொல்லுகிர கருவைக்கேளு</p>
+<p>அவர்சொல்லும் பூரண்மு மறிந்துபாரே.</p>
+<p>(এলগ্র) அரிந்துகொண்டால் ஆற்றீக மிதுவேயாச்சு</p>
+<p>அருள்பெருகத் தெரிகின்றப் பொருளேயெல்லாக் தெரிந்துகொண்டுபுண்ணியமாம் காலகோஷ்ஞ்</p>
+<p>செயலறிக்துகொடுப்பதுவே தானமென்பார் அரிந்து கின்ற கருச்சொல்லேத் தானுள்கொண்டு</p>
+<p>மார்க்கமுடன் முத்தனுப் மனமொன்ளுக சொரிந்து மிக தன்னுடைய சொத்தையெல்லாம்</p>
+<p>சுகமாக குருபதத்தில் தியானம்பண்ணே.</p>
+<p>(2.575上) பண்ணடா சிவனயன்மால் வேதியோர்க்கும்</p>
+<p>பதிவான அரதேசி பாதேசிக்கும் ாண்ணடா கூத்தரியர் வைசியரோடு</p>
+<p>கலப்பெறவே தறணிதன்னில் பொருக்கெல்லாம் ஊணியே தானதற்மஞ் செய்யென்றேதான்</p>
+<p>உத்தமனே உலகத்தோர் சொல்வா ரய்யா துண்ணியே தனந்தேகம் சுகபோகம்போலே</p>
+<p>சுகமாக சகலமெல்லாந் துல ங்கக்கேளே</p>
+<p>(2.57か) கேளடா சகலசித்தும் பொசித்ததெல்லாம்</p>
+<p>்கிருபையுடன் நமக்கெனவே திருக்திக்கொண்டு நாண்டா வொருமித்துக் கவுனிப்பார்க்கு</p>
+<p>புண்ணிபம் நன்மையுட ஞச்சுதென்று அறிந்துகொள்ளு</p>
+<p>வாதசௌமியம் தூ. ରୀ ଫଳ வாணடா சாஸ்தாத்தின் பயலேடப்பா வரிசையாய்க் கோர்க்கிறதே சிரவணமாகும் ஆணடா சாஸ்தரங்க ளெல்லாம்விட்டு அசைந்தாடும் விருத்தியெல்லாம் பிடித்துத்தள்ளே.(உஎடு) தள்ளியுக்தன் னிழல்போலே குருவானபின்னே சச்சிதா எந்தமயந் தரனென்றெண்ணி தெள்ளிமையாய் தெளிவுக்குச் சித்தாந்தத்தில் சேர்ந்துகொண்டு கேட்கிறதே சிரவணமாகும் கள்ளினமாம் பொவீர்த்தி நிலாத்திபண்ணி கள்மையுட னிருக்கின்ற பொஜைகளெல்லாம் அள்ளிமனப் புரணமே தெய்வமென்று</p>
+<p>அரிவிக்கும் புத்தியடா சொவணமாமே.</p>
+<p>(2.57 Fr) ஆமப்பா சத்தான வியாபாரத்தில்</p>
+<p>ஆதாரம் வெகுகோடி யமர்ந்தாலுக்தால் தாமப்பா அதின்மேலே அபேனக்ஷ விட்டால்</p>
+<p>சங்கையுடன் மரியாதை இலட்சையென்பார் சாமப்பா கேட்டிருந்த ஞானமெல்லாம்</p>
+<p>சங்கையில்லா நிலேகுலேந்து தானேசந்தி நாமப்பா சலியாமல் பெண்டிர்பின்ளே</p>
+<p>நன்மையுள்ள பாசவெல்லாம் ரேசிச்செண்ணே.</p>
+<p>(এলল) எண்ணியதோர் மாபாதி வர்தாலுர்தான்</p>
+<p>பென்மகனே அனிசகத்தி லிருந்துகொண்டு தாண்ணியாத சித்தார்த கிலேயில் கின்று வ</p>
+<p>துலங்கின்ற வகைபென்று சொல்லலாகும் உண்ணிபந்த சோளேவிட்டு தெளிவுவந்தால்</p>
+<p>உத்தமனே மதியென்பா ருண்மையாக குண்ணியந்த வேதாந்த நிலேயில்நின்று</p>
+<p>குருவான பூரணத்தைக் குவிந்து நோக்கே,</p>
+<p>(२ज्म) மோக்கென்று சொன்ன தலே ேசாக்கமோக்கு</p>
+<p>நோக்கினதால் மதிபென் று சொல்லலாகும் வாக்கென் றம் குருசொன்ன மர்தாத்தைசெவித்து<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">2</a></sup></p>
+<p>வாதசௌமியம் - கூஉா. போக்கென்று மனதற்று வேதாந்தம்பார்த்து</p>
+<p>புக்தியுடன் பூரணமாய் தள்ளியெல்லாக் தூக்குகின்ற மோனமுற்றுல் சிவமுமாச்சு</p>
+<p>சுகமாக மற்றதெல்லாஞ் சிவமல்லபாரே.</p>
+<p>(ഉണകം) பாரப்பா கருசொன்ன சாஸ்திரத்தின்படியே</p>
+<p>பத்தியுடன் நடக்கிறதே விரதமென்பார் மோப்பா யெந்தெந்தக் காரியங்கள்வந்தும்</p>
+<p>ேநர்மையுள்ள துக்கம்வந்துநாம் பிர்மமென்று தேரப்பா நிறந்தரமும் வேதம்பார்த்து</p>
+<p>செம்மையுடன் நிற்பதுவே விரதமென்பார் சாரப்பா மேமவென்ற பத்துஞ்சொன்னேன்</p>
+<p>சங்கையுட னிருவகையுர் தானேகாணே.</p>
+<p>(2 - AW) காணவே யிருவகையும் பார்ப்பானைகல்</p>
+<p>கலங்கிமனஞ் சுவரில்லாச் சித்தொம்போலாம் பூணவே அடிப்படையை வைக்குமுன்னே</p>
+<p>பூட்டுகின்ற குளிகைக்கு மொக்குமொக்கு பேனவே காயசித்தி பண்ணுமுன்னே பேறுன சதார்புகங் கண்டபேர்க்கும் தேணவே செடத்தோடே முத்திகாணன் சொக்கினபின் முத்தியன்ற சொல்லுங்காணே.</p>
+<p>(2.21万)</p>
+<p>ஆசனமொன்பது விபாம். காணடா ஆசனத்தை விரத்துச்சொல்வேன் கருவாக கோற்றிக ஆசனத்தைக்கேளு தோணடா முழந்தாட்கு எச்சி சென்டில் சுகமான பதமிருக்க கொற்றிகமாச்சு பூணடா சிங்கா சனத்தைக்கேளு பூரணமாய் ஒட்டியான பந்தம்பண்ணி டேணடா முழந்தாள்மேல் கரங்கள் டீட்டி பொணனைற் தாரணேயைப் பார்ப்பார்பாரே. பாரப்பா பத்திரா சனத்தைக்கேளு பதிலாகத் தானறிக்து காலேரெண்டும் காரப்பா பிரசாலே கையால் கட்டி கண்ணறிந்து காறேக்க ஆசனமுமாச்சு சாரப்பா முத்தான ஆசனத்தைக் கேளு சங்கையுடன் பரடுமேல் பரடுபோட்டு சேரப்பா குதத்துக்குள் குதிகால்வைத்து செம்மையுடன் தானிருக்கத் திறக்தானமே.</p>
+<p>(2-21m) ஆமப்பா கோமுகா சனத்தைக்கேளு அங்கமுடன் முழங்கால்மேல் முழங்கால்போட்டு தாமப்பா பாதம்ொண்டில் கையைபூணித் தானிருக்க கோமுகா சனமதாச்சு நாமப்பா வீ ரமென்ற ஆசனத்தைக்கேளு நாட்டமுட னிடக்கால்மேல் வலக்கால்போட்டு ஒமப்பா கோமுகம்போ லிருந்துகொண்டால் உத்தமனே வீ ரமென்ற உருதிபாரே.</p>
+<p>(드႕판) உருதியுள்ள பத்மமதை சொல்லக்கேளு உண்மையுடன் பாதம்ொண்டும் துடைமேலேற்றி சுருதியுடன் கைொண்டும் முழங்காள் வைத்து சத்தமுடன் தன்னகத்தை சுகமாய்ப்பார்க்க பரிதியுள்ள பத்மாசன மிதென்ற பதிவான வேதாந்தப் பெரியோ ரெல்லாம் வரிதியுடன் யெக்கியமா முனிதாஞ் சொல்ல மகத்தான ஆசனத்தை மகிழ்ந்தார்காணே.</p>
+<p>(2-2B) காணவே மயூருசனத்தைக் கேளு கருணயுடன் கைசொண்டுக் தளையிலான்றி ஊணவே முழங்கையை உர்தியிலேவைத்து உகந்து கின்ற சிம்மம்போ லாரத கொள்ளு பேணவே சுகமுத்தாசனத் தைசொல்வேன் பேணிமனங் கொண்டு பிருக்கான்று பூணவே யொன்பதுக்கும் விபாஞ்சொன்னேன்</p>
+<p>(२.२४ मा) பூறணமாய் பொருளக்கேளே.</p>
+<p>பாரையாமம் பொருளான ரேசகந்தான் விடுவதப்பா புக்தியுடன் பூரகந்தான் உள்ளேவாங்கல் அருளான கும்பகர்தான் அண்டத்தெல்லே அரகரா சவு சேம் மக்திரமார்க்கம்</p>
+<p>வாதசௌமியம் - தூ.</p>
+<p>51 Fm திருளான நிற்பீசம் மந்திரத்தைவிட்டு சிவசிவா வெழிகளிலே பூரிக்கேகில் உருவாக அஞ்சுவிதம் வெளியாய்ச்சொன்னேன் உத்தமனே ஆசனத்தி லிருந்துபாரே.</p>
+<p>(දි. අත) பாரப்பா மாத்திரைதான் முப்பத்தொண்டு பரிவாக பூரிப்பாய் மூலத்துள்ளே சாரப்பா மாத்திளைதான் அறுபத்தினு சங்கையுடன் கும்பித்தப் பாருபாரு காரப்பா மாத்திரைதான் பதின்குக கனிவாக பேசிப்பாய் தவுடடாமல் சேரப்பா யிம்முளையைப் பதனம்பண்ணி கோ்பையுடன் பொம்மதல மறிந்துஒதே.</p>
+<p>(२.भुभ) அறிந்து பாம்ம நிலேயறிந்து நன் ருயோது அதின் பிறகு விஷ்ணுவிலே அமக் துவோது தெரிந்துருத்தொ நிலையறிந்து தொமாயோது சிவசிவா மயேசுறத்தில் திரமாயோது வருக்திமன கிலயறிக்து மைக்தாமைக்தா மகத்தான சதாசிவத்தில் வந்துகூடி வரிந்ததலந் தன்யறிந்து ஓதியேற விள்ளுகிறேன் பிராணயம் ஒன்றுயாச்சே.</p>
+<p>(四子の) ஆச்சப்பா பொனுய மறிந்துசெய்தால் அனேகமென்ற பாவமெல்லா மகன்றபோகும் மூச்சப்பா பொறையஞ் செய்யசெய்ய முக்கியமுடன் தேகத்தில் வேர்வைகொள்ளும் நீச்சப்பா மும்மலமுங் களிந்துபோகும் கேர்மையுடன் தையெல்லாஞ் சித்தயாகும் காச்சப்பா திசைதைங் காதுற்கேழ்க்கும்</p>
+<p>கருணயுடன் பொணும் கருதக்கேளே.</p>
+<p>(දසාව) கோப்பா பெட்டுவகை பருவமுண்டு</p>
+<p>கிருபையுடன் புலத்தியனே சொல்லக்கேளு காளப்பா கழண்டுவெகு வேர்வையானுல்<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">3</a></sup> வாளப்பா அக்கினிதான் சொலித்து கின்று மகத்தான தீபனமா மூன்றபக்கும் கோப்பா யில்லாமல் வாசியேறி கூரபதியில் தபமுண்டாம் நாலாம்பக்கும். பட்சமுடன் தன்னறிவே சாட்சியானல் பரிந்து பிரகாசிக்கு மைந்தாம்பட்சம் யிச்சையு _ன் குண்டலியிற் சத்தங்கொள்ளும் பென்மகனே சொல்லுகிறேன் ஆரும்பட்சம் அச்சமற யேழுக்குள் மைந்தாகேளு</p>
+<p>ஆகாச கெவுனமடா அதிகமாகும் மெச்சவே தாரதிஷ்டி யறிபப்பண்ணும் மெய்ஞ்ஞான மெட்டி னுள் மேன்மைத்தானே.</p>
+<p>(252) காணவே பெட்டினிலே தட்டமானல்</p>
+<p>கர்மமென்ற தீவின்கள் காணதோடும் பூனவே ஆகாரஞ் சித்தியாகும்</p>
+<p>பூரனமும் காரணமும் பொருந்துமையா தோணவே சொருப்மதாய் சோதியாகும்</p>
+<p>சுகதீவ பிராணகலே சோபிக்குமபாரு பேணவே பொனுபம் பெலத்துதானல் போண்டஞ் சித்தண்டங் தான் தாஞச்சே.</p>
+<p>பிரத்தியாகார வகை் ஆச்சப்பா சொல்லுகிறேன் பிரத்தியாகாரம்</p>
+<p>அப்பனே வாசினயின் வழியிற்சென்ற மூச்சப்பா நடத்திவைக்கு மிக்திரியப்பாம்பு</p>
+<p>முன்யரிக்து மரிக்கிறதே பொத்தியாகாரம் நீச்சப்பா கிலேயான பொத்திபாகாரம்</p>
+<p>லிசமாகு மாறவித முண்டுபாரு பேச்சப்பா பேச்சரிக்து ஆருவிதக்தன்னப்</p>
+<p>பிலமான புலத்தியனே சொல்லக்கேளே. சொல்லக்கேள் சரீரமென்ற பிரத்தியாகாரஞ்</p>
+<p>சுகமாகச் சமாதியிலே யிருக்கலொன்று விள்ளக்கேள் அரிவென்ற சிவமதொன்று</p>
+<p>விபரமுடன் கண்டுணர்ந்து மேன்மையாகி அல்லக்கேள் நாடி சுத்தி யானபின்பு</p>
+<p>அப்பனே யிளமையெல்லாம் காட்பதென்றஞ் சொல்லக்கேள் ொண்டுவிதங் கண்டுகொள்ளு</p>
+<p>சிவசிவா யிந்திரியச் செயல்துன்பாரே. பாரப்பா யிந்திரியந் தன் தன்போக்காயப்</p>
+<p>பதியைவிட்டு போகாமற் சமாதுகள்ளில் மோபா பூட்டறத்து நின்ருல்மக்காள்</p>
+<p>கேர்மையுடன் பொண்னென்ற பொத்திபாகாரஞ் சேரப்பா நாடிகத்த செய்தபின்பு</p>
+<p>சிவசிவா வுச்சிமுதற் புருவங்கொட்டு காரப்பா தோத்திரமுக் தோக்குசச்சு</p>
+<p>சருவான சிங்குடனே ஆக்கிராணங்காணே.</p>
+<p>(2.Fo; Fr; காணவே அழஙாக்குக் கண்டம் வெக்குசு</p>
+<p>சருவான அதொமொடு நாம்பு நாபி தோணவே துடைமுழங்கால் பாதங்கேளு</p>
+<p>தொகுத்து நின்ற வங்குஷ்டங் களிலேமக்காள் பூணவே பொணனத்தான் தானம்விட்டு</p>
+<p>புக்தியுடன் அழைக்கிறது தலேகீழாகும் பேணவே பொணனைற் பிரத்தியாகாரம்</p>
+<p>பிரதான மானஙிலே பேசுவேனே.</p>
+<p>(2.55.57) பேசுவேன் அந்தாங்க கரணந்தன் கே பாபஞ்ச மாயகைதன்னே நீச்திமைந்தா தேசுவென்ற காரியமாம் வஸ்துதன்னேத் தெறிந்துகொண்டு சங்கற்ப விகற்பமெல்லாம் ஆசுவென்ற மனாப்பித்து பொணதாரை அங்கமுடன் பண்ணுகிற போகந்தன்னில் வீசுகிறேன் ஆகமென் மவேதார்தத்தை விபாமுடன் ஞானமதி நிருச்தல் நே.</p>
+<p>(2.50) மன்றுன காரிபந்தான் பிரத்தியாகாரம் கன்மையுடன் தனதான்னியம் பொன் னுமண்ணும் கின்றுடும் புக்திரருஞ் சகலவித்துங்கண்டால் மோன் மாகம்போல் காணுமக்காள்</p>
+<p>( cdot ) ஒன்றுன வைராக்கியம் வந்து தானுல்</p>
+<p>உத்தமனே விடுதல்மெத்த வுசத்திகன் ற பன்றுன சருவசங்கம் பிரத்தியாகாரம்</p>
+<p>பதிவித்து வாமவேதாக்த பலனேக்காரே.</p>
+<p>(2.55) காரப்பா சாக்ஷியெங்குங் நாமாய்நின் ஹ</p>
+<p>கவிழ்ந்து நின்ற மாயமெல்லாம் நமக்குக்கீழே சாரப்பா நிறந்தரமும் உரைத்து நின் அ</p>
+<p>சகலபிர பஞ்சமெல்லா மிருக்தவென் ற சோப்பா நின்றவனே அவன் தான் புத்தன்</p>
+<p>நினவாக ஆறுவகை யரிவித்தேதான் பேரப்பா ஆறவிதத் தாலணையைச் சொல்வேன்</p>
+<p>பெருகின்ற பூதமஞ்சு சமத்தாய்க்கேளே.</p>
+<p>( 15_M )</p>
+<p>தா ரணே வி ப ர ம். கேளப்பா சரீரத்தில் பஞ்சபூதங்</p>
+<p>கிறபையுட குடுகிற தானத்துள்ளே சூளப்பா மண்டலத்தில் வர்ணமூர்த்திச்</p>
+<p>சுகமாகத் தானிருக்க பிராணதாளை வாளப்பா பதிவான மூலத்துள்ளே</p>
+<p>வணக்கமுடன் பொணைத்தான் தரிக்கப்பண்ணி ஆளப்பா சிறமத்தோ டுண்ணப்பண்ணும்</p>
+<p>அப்பனோாப்பகலாய்க் காணுங்கானே.</p>
+<p>(厄加る) காணப்பா குருவசனம் தெரிந்துகொண்டு</p>
+<p>கலக்துகின்ற மாயகையொடு மாயாவின்பம் பேணப்பா சைதன்னிய மிந்தமூன்றும்</p>
+<p>பிலமான ஆபீசம் போலேபாரு தோணப்பா மறைக்திருக்கக் கண்டாலுக்தான் துகளருத்து தீர்க்கமுடன் முத்தியாக பேனப்பா அரிவுடனே யென்னோந்தான் பிலமாக நிற்கிறதோர் திறந்தான்பாரே.</p>
+<p>தியான விபாம். பாரப்பா லோகத்தில் பிரமந்தாபென்று பதிவாக நிச்சயித்து மனது பூண்டு சேநாப்பா அரிவல்லோ தாபணயுமாச்சு கிலேயான தியானமதன் சேர்மைகேளு காரப்பா அகிலமெல்லாம் போதமாக</p>
+<p>கன்கண்ட சடமெல்லாம் அகண்டமாக மோப்பா வெளியெல்லாம் நிர்மலமாய்க்காண</p>
+<p>சேர்மையுள்ள தியானமிது நிளேவாய்க்கானே.</p>
+<p>(EME) காணவே சமறபக்கும் பூர்வபக்ஷர்கள்ளில் கலக்துகின்ற ஆசனத்தில் கருணேவைத்து பூனவே குண்டலமுங் கிரீடமுஞ்சாத்தி</p>
+<p>புகாழன சாஸ்வதியும் வாமபாகம் பேணவே பரிவாரஞ் சூழ்ந்து நிற்க</p>
+<p>பெருமையுட விருதயத்தில் தியானம்பண்ணி ் தோணவே மானதமாய்ப் பூசைசெய்தால்</p>
+<p>சுத்தமுடன் தியானமடா சுகமாய்ப்பாரே.</p>
+<p>(5.118)</p>
+<p>மால் தியானம் பாரப்பா மாலுடைய தியானங்கேளு</p>
+<p>பத்தியுடன் பச்சைவரண ரூபமாக நோப்பா சங்கொடு சக்கா (புமாக</p>
+<p>கிசமான புஷ்பமொடு சக்கரங்கள் சாத்தி காரப்பா குண்டலமுக் கீரீடம்கைவத்து</p>
+<p>கண்ணரிந்த முத்திரையும் துளசிமாலே சோப்பா லக்ஷுமியும் வாமபாகம்</p>
+<p>தீர்க்கமுடன் தயானிக்கத் தியாமைாச்சே,</p>
+<p>( 15_1T (F) ) ஆச்சப்பா ருக்தொண் தயானஞ்செய்து</p>
+<p>அரகாா அஞ்செழுத்தும் ஆயுதங்களோடு சரீச்சப்பா குண்டலமுங் கிரீடம்வைத்து</p>
+<p>கருண்யுள்ள ருத்திரியும் வாமபாகம் பேச்சப்பா தானிருத்தி மவுனமாக</p>
+<p>பெருமையுடன் யிருதயத்தில் பேணிப்பார்க்க மூச்சப்பா அடங்கிலிறை திபானமாச்சு</p>
+<p>முத்தியுடனே தனித்து யிருந்துபாரே.</p>
+<p>(मि_ा कि) இருந்துகொண்டு மயேசு ஜனத் தியானம்பண்ணி</p>
+<p>யிருள்கண்ட வெளிபோலே யின்பங்கொண்டு வருந்திநின்ற குண்டலமுக் கிரீடஞ்சாற்றி</p>
+<p>மகத்தான மயேஸ்வரியை வாயம்வைத்து சொரிந்தமுர்தம் பூரணமாய் போதங்கொண்டு</p>
+<p>சுக்சீவ பிராணகலே சுத்தமாக அருக்தவமா யிருதயத்தில் நிணக்கமைக்தா</p>
+<p>( TE M 57 )</p>
+<p>அப்பனே மயேஸ்வானர் தியானங்காணே.</p>
+<p>சதா சிவத் தியானம். காணவே சதாசிவனர் தியானங்கேளு</p>
+<p>கருணேயுடன் பஞ்சவர்ண ரூபமாக ேகாணவே மனேன்மணியும் வாமபாகம்</p>
+<p>சுகமாக தேவகணஞ் சூழ்ந்து நிற்க பேணவே யிருகயமாங் கமலந்தன்னில்</p>
+<p>பிரியமுடன் தானினேந்து தியானித்தாக்கால் பூணவே நிணத்தவண்ணங் கண்ணிற்காணும்</p>
+<p>புனிதமுள்ள தியானமதை பூண்டுபாரே.</p>
+<p>( IFL M a) பாரப்பா யிப்படியே ஆறவகைத்தியானம்</p>
+<p>பதிவான மண்டலத்தில் மூன்றுவகைத்தியானம் நேரப்பா தானிருந்து வுபாசிப்பார்கள் ரேர்மையுள்ள தேவாதி தியானமாச்சு வேரப்பா விஸ்வமென்ற தியானஞ்சொல்வேன் விளங்கிலின்ற பிரபஞ்சர் தான் தானென்ற காரப்பா அகன்டவெளி ருபமாக கருணேயைனத் தானிருக்சத் தயானமாச்சே.</p>
+<p>( IFL M 500 )</p>
+<p>அத்தோயுதம். ஆச்சப்பா அத்தோய தியானங்கேளு அண்டாண்ட புவனமெல்லாம் தாமென்றெண்ணி மூச்சப்பா சகலவுயிர் தாமென்றெண்ணி புடிவில்லா மந்திரமுக் தாமென்றென்னி நீச்சப்பா பஞ்சகர்த்தாள் தாவென்றெண்ணி நிசமான பாம் வெளிதான் தானைறைண்ணி பேச்சப்பா பேசாது மவுனங்கானுப் ேரன்பத் தட்பொருளாய்த் தியானஞ்செய்யே.</p>
+<p>(ธ.ศพิ)</p>
+<p>சமாதி விபரம். செப்பப்பா தியானமது பந்துஞ்சொன்னேஞ் சிவர்சமாதபத்தாத் செப்பக்கேளு மெய்யப்பா தத்துவலய சமாதியப்பா</p>
+<p>விளங்கிக்ற பத்துமதை நன்றுய்ப்பார்த்து பொய்யப்பா வென்றறிந்து புருவமேவி</p>
+<p>பூரணமாய் கற்பூர தீபம்பார்த்து மெய்யப்பா மய்யத்தில் கின்றுயானுல்</p>
+<p>மகத்தான தத்துவலய சமாதியாச்சே.</p>
+<p>(15_M.D) ஆச்சப்பா தத்துவலய சமாதிசொன்னேன்</p>
+<p>அரகரா சவ்விகற்ப சமாதகேளு நீச்சப்பா நிலேயறிந்து வாசியாலே</p>
+<p>நிரைக்தபரி பூரணமாய்த் தீபம்பார்க்கில் காச்சப்பா கருவிகர ணுதியைன்ற</p>
+<p>கசடருத்து வெளியொளியாய்க் கண்டுகொண்டால் பேச்சப்பா சவ்விகற்ப சமாதியாச்சு</p>
+<p>பிலமான நிருவிகற்ப சமாதகேளே.</p>
+<p>(EMW2) கோடா நிருவிகற்ப சமாதிதன்ன</p>
+<p>கிருபையுள்ள புலத்தியனே சொல்லக்கேளு வாளடா தன்னரிவே சாக்கியாக · மகத்தான அண்டமெல்லாம் தான்தானுக கோடா சகலவஸ்தும் போதமாக கண்டதுவும் கேட்டதுவு மாயமாக ஆரடா ஆனந்தங் கொண்டாயானல் அரகரா நிருவிகற்ப மதுதான்காணே.</p>
+<p>( கால க) காணவே நிருவிகற்ப சமாதிசொன்னேன் பருண்யுள்ள சஞ்சார சமாதகேளு தோணவே அண்டசரா சரங்களெல்லாம் சுகமாக வேறல்ல நாமென்றெண்ணி பேணவே தானிருந்து கொகசூக்ஷம் பிரியமுடன் கண்டரிந்து வாசியுட்டு ஊணவே நடக்கும்போ திறக்கும்போ தும் வொடுக்கமுடன் மவுனமாய் வுலாவுவாயே.</p>
+<p>(កោលិខ) வாயான மேல்வாசல் பூட்டும்போது மகத்தானதிக்குயெட்டும் ஒடுக்கமாச்சு மாயாத ஒடுக்கமதல் ஒடுங்கியக்த மகத்தான அனுக்கிரகம் வலஞ்சென்றேறி HAn தாயான சிரமதே போதமாகத்</p>
+<p>தானிருக்க சஞ்சார சமாதியாச்சே தோயாக சஞ்சார சமாதகொண்டு</p>
+<p>சுகமாக ஆள்ட சமாதிகாணே. காணவே ஆளுட சமாதுகன்ன</p>
+<p>கரு?ணயுள்ள புலத்தியனே சொல்லக்கேளு பூணவே தத்துவலய சமாதிபெற்று</p>
+<p>புகழான சவ்விகற்ப சமா திபெற்று பேணவே நிருவிகற்ப சமா திபெற்று</p>
+<p>பிலமதாக சஞ்சார சமா தியாக கோணவே ஆருட சமாதிகொண்டால் சுத்தமென்ன அசுத்தமென்ன செண்டுமொன்றே. (நாலசு) ஒன்றுன ஆருட சமாதிகேளு உண்மையுள்ள புலக்தியனே யருமையாக கண்டதொரு காக்ஷியெல்லாமனத் தபமைன் ற கால்பிடித்து கடுவேரி முடிமேலாக விண்டதொரு பஞ்சரிவை யறிவால்கீக்கி வேதாந்த தருமவெளி வெளித்தன்னேடே நின்று ஒக் கொண்டு சிவ ஜோதியாகி ஙின்றதன் ஆருட சமாதயாச்சே.</p>
+<p>(IEMW oT) ஆச்சப்பா சமாதியஞ்சும் நன்ருய்ச்சொன்னேம் ஆதிதொடுத் தந்தவரை நன்றுப்ப்பாரு பேச்சப்பா தானிருந்த நன் இப்பாரு பருகிகின்ற அஷ்டாங்க திட்டம்பாரு மூச்சப்பா முன்னில்பாய் நிருத்திக்கொண்டு முத்தியுள்ள நவக்கிரக சூக்ஷங்கண்டு பாச்சப்பா அனுக்கொக பதியில் கின்று பாதாதி கேசமுதல் தன்னப்பாரே.</p>
+<p>(mathbf{m} mathbf{m} mathbf{w} mathbf{A}) தன்னேத்தான் தானரிந்து பார்க்கும்போது கத்துவமாய் நின்றதொரு தொண் னூற்று றம் யெண்ணத்தான் தூல்யாத ஆசாபாசம் யென்சொல்வேன் பஞ்சகற்த்தாள் பஞ்சபூகம் கண்ணத்தான் தானரிந்து கண்ணில்காணும் கலேயான ரவிமதியும் சுடர்கள் மூன் ஆம் உண்ணத்தா னுகந்துமன மூணிப்பார்க்க முண்மையென்ற நிச்சயத்தை வுரைக்கொண்ணுதே. ஒண்ணன நிச்சயத்தை உளாக்கவென்ருல் உண்ணக்கும் அண்ணக்கு மொன்றுங்காணேன் கண்ணு போளியை பென்னசொல்வேன் கருப்பல்ல வெளுப்பல்ல சிகப்புமல்ல കിഞ്ഞഞ്ഞ</p>
+<p>விளம்பு தற்கு வரி தான அண்டத்துள்ளே பண்ணன பாழ்வீட்டு யீராருக்குள்ளே பாய்ந்துதன்னே பார்க்கயெல்லா மிருளாய்ப்போச்சே. இருளான யிருளினிட ஒளியைப்பார்க்க</p>
+<p>யென்னசொல்வே னதனைடைய யின்பந்தன்னே மருளான மனம்நிருக்தி மனக்கண்கொண்டு மாசற்ற யிருலொளியை மகிழ்ந்தோர்தானும் அருளான பொருளிலே தானே தானுப் • அபந்துவெளி தனேயறிந்து ஒளியைப்பற்றி வெகுளாமலிரு லருளில் தானேதானுப்</p>
+<p>விளங்குமருள் பொருளெனவே பேலிப்பாரே. (காஉலக) மேவுகின்ற ஆதயாத மூர்த்தக்குமுன்னே</p>
+<p>மெய்ஞ்ஞான யிருளதிலே அருளுண்டாச்சு தாவுகின்ற அருளதிலே ஒளியுண்டாச்சு</p>
+<p>தன்னெளிவு தானதனை வெளியுண்டாச்சு கூவு கின்ற பரவெளியால் சதா சிவனே</p>
+<p>கூர்மையுடன் பேறண்டம் படைத்து கின்றுர் பாவுகின்ற மயேசுரஞர் சத்தத்தோடே</p>
+<p>பதிவான வாய்வு தனே படைத்தார்பாரே.</p>
+<p>(历史2) பாரப்பா ருத்திரனர் தவத்தாலக்த</p>
+<p>பக்குவமாய் அக்கினியை படைக் துடின்றுர் போப்பா பெற்றதொரு பொம்மாவுக்கான</p>
+<p>பொகில்ற பூமிதனேப்படைத்தாாப்பா ரோப்பா இருமால் தான் கருணையாலே</p>
+<p>கிச்சயமாய்ச் சலமதனே படைத்துகின்றூர் காரப்பா முன்சொன்ன சத்திசிவம் கெண்டும்</p>
+<p>கருணயுடன் ாவிமதியு மாஞர்தானே.</p>
+<p>(历2历) தானேதா கைஙின்ற பெழுவர்தானும்</p>
+<p>தனித் து கின்ற பாரபரமாஞ் சுழியினுள்ளே வானேதான் கெதியெனவே சகலசித்தும்</p>
+<p>வரிந்தவின் யாடிமிக வானமுட்டி ஊனேதான் தானெனவே முப்பாழுக்கப்பால்</p>
+<p>ஒடுங்கில்றை பாழ்வீட்டுக்குள்ளே சென்று. நானேதா கீயென்று அந்தகாரம்</p>
+<p>நலமான யிருளுகனில் நாடிப்பாரோ.</p>
+<p>(五二牙)</p>
+<p>இருள் ஒளி. பாரப்பா யிருளாளியும் வெளிமூன்றப்பா</p>
+<p>பதிவான தேகமதில் கண்டுகொள்ளு சாப்பா யிம்மூன்றி னிலேபைச்சொல்வேன்</p>
+<p>சரீரமென்ற சத்தியடா யிருள்தானப்பா ே கோப்பா அரிவான ஒளிவின்கண்ணு</p>
+<p>கிசமான வெளியத்த மாயாமாயம் காரப்பா மாய்கைவெளி கண்ணேசூகைங்</p>
+<p>கருவான எண்மறைந்தால் யிருள்தான்காணே, காணப்பா யிருளதினுல் ஒளிவுதான்தோற்றும்</p>
+<p>கருவான ஒளியதினுல் வெளிதான்தோற்றும் பேணப்பா வெளிபொளியு மெதுஙாலாச்சு</p>
+<p>பெருகிஙின்ற இருளதிலே உண்டாச்சப்பா ஊணப்பா தானுைக்கும் வகையைக்கேளு உத்தமனே வெளியதுவும் மொளியாய்ச்சேரும் பூணப்பா ஒளியதுவு மிருளில்சேரும் புத்தியுடன் கண்டரிலாய்த் தன்னுள்தானே.</p>
+<p>(15_2_J_r) தன்னுள்ளே தானரிந்து தன்னேப்பாக்க</p>
+<p>தனதான மண்டலங்கள் மூன்றினுள்ளே கண்ணுள்ளே பொரிதனிலே தன்னேக்கண்டேன்</p>
+<p>கருணவா வெளிதனிலே தன்னக்கண்டேன் விண்ணுள்ளே முச்சுடனாக் கண்டே யந்தவேதாந்த முச்சுடரின் ஒளியைப்பார்க்கில் பெண்ணுள்ளே யிருளதனில் நின் றபார்க்கில் எகாந்த நிராமபமா மருள்தானுச்சே.</p>
+<p>(15_25T) ஆச்சப்பா அருள் கிறைக்த புருவமத்தி அண்ட்பகி ாண்டமென்ற ஆதி வீடு பேச்சப்பா பெருகிரின்ற ஆதிவீட்டில் பிலமான பஞ்சகர்த்தாள் பஞ்சசத்தி மூச்சப்பா கிறைந்ததொரு கடர்கள் மூன் ற முன்யான சுழிமுனேதான் மோக்ஷமென்ற போச்சப்பா அந்துடமே சொந்தமாக</p>
+<p>புத்தியுடன் அந்திடத்தைப் பூசைபண்ணே. (நஉஅ). பண்ணப்பா பூசைவிதி கண்ணே சூக்கும்</p>
+<p>பாலகனே சூக்ஷவென்ற சுடரில் நின்று ுண்ணப்பா ஆகார மூலபாடம்</p>
+<p>நாதாந்த மூலமடா நந்திவீடு முண்ணப்பா பின்னை நந்திவீட்டில்</p>
+<p>மோகூதிமன்ற அகாரத்தைச் சொல்லக்கேளு விண்ணப்பா நிறைந்திருந்த புருவமேளி</p>
+<p>மேன்மைபெற ஒம் றீங் அம்மென்றேதே.</p>
+<p>(15 2 50) ஓதுவது புருவாடு சுழியில் நின்று</p>
+<p>உத்தமனே நூற்றெட்டு உருவேசெய்தால் மாதுவளர் ஆதார புசைதானும்</p>
+<p>மார்க்கமுடன் சுத்தமதாய் சித்தியாச்சு கோதுயழு தில்லாத ஆராதாரம்</p>
+<p>குருவான மூலமடா மேலாதாரம் நீ இயுள்ள ஆதார மீரா றக்கும்</p>
+<p>நிரஞ்சனமாய் நின்றபு எணந்தான்பாரே.</p>
+<p>(15.5.W) பாரப்பா பூரணமாஞ் சோதியுண்டு</p>
+<p>பத்திகொண்டு ஆதார பீடமானல் நேரப்பா ஆதார பட்டதேல்</p>
+<p>நிரஞ்சனமாய் நின்றதொரு வாலேதன்?ன காரப்பா கருணேவெளி கண்ணல்மேவி</p>
+<p>கமலாச அமுர்தமதை கணிந்துகொண்டால் போப்பா பெற்றதொரு சருவவாலே</p>
+<p>பெருகிலின்ற வாலேயடா கண்கொள்ளாதே.</p>
+<p>(后后步) கண்ணன கண்மூழக் கருத்தொன்றுகிக் கருணேபெறக் சேசாத்தில் மனக்கண்சாற்றி விண்ணன நேத்தொத்தை விரலாலாட்டு விளங்கிங்ற ரவிபோலே காந்திவீசும் ஒண்ணைகாந்திபிர காசங் கண்டால் உத்தமனே அப்பிருக்து ஒடிப்போச்சு முன்னை சோதியிலே மனக்கண்சாற்றி முத்தியுடன் சுத்தமதாய்த் தன்னப்பாரே.</p>
+<p>(EE2) பாரப்பா சிவபோக வாலேபெண் தான் பத்திகின்ற தசதைக் தானேகொண்டான் காரப்பா வாலயவ ளிருந்தவீடு</p>
+<p>கருணவளர் கேசரியாங் கமலந்தன்னில் கோப்பா சுழிசுழியாம் புருவமீதில்</p>
+<p>கின்றிலங்கும் கற்பூர தீபக்கானய் சோப்பா அக்தீபச் சுடரிலேதான்</p>
+<p>தெளிந்துகொண்டு சுவஞான சுவத்தைத்தேடே.(ந. ந. ந.) தேடப்பா கண்மூ விழியைத்தானே</p>
+<p>தருவான சுழிமுனேயில் கருக்கைவைத்து நாடப்பா நேத்திரத்தைச் சூட்டிப்பாரு</p>
+<p>நாதாந்த சுடர்விழியில் விரலாலாட்ட கட்டப்பா பிறபையொளி யென்னசொல்வேன்</p>
+<p>கோடான கோடிரவி பிறபைவீசும் சூடப்பா அப்பிறபை தானேகண்டால்</p>
+<p>சுகமான சிவரூபம் தான்தாஞச்சே.</p>
+<p>(历历罗) ஆச்சப்பா சிவகளே யிதுதானப்பா</p>
+<p>ஆதியந்த மானதுவும் யிதுதானப்பா பேச்சப்பா பேசாத மவுனமையா</p>
+<p>பெருகிகின்ற சாயுச்சிய பதமிதையா மூச்சப்பா கிறைக்ததரு வாசிபாலே</p>
+<p>முத்தில் மாக்கிரகம் சூக்ஷம்பார்த்து காச்சப்பா அக்கினிகொண் டாறுகாரங்</p>
+<p>கருவான வெளிப்பூசை கண்கண்டேனே. கண்கண்ட சிவருப மிதுதானப்பா கருணேவார் சாயுச்சிய பதமீதையா விண்கண்ட வெளிப்பூச்சை சரிதைமார்க்கம் வேதாந்த சுழிமுணயில் மேவிப்பாரு முன்கண்ட காகூதியெல்லாம் அங்கேகண்டேன் முத்தியுள்ள பிறப்பிறப்பு முன்னேகண்டேன் கண்கண்ட ஒங்கார அட்டந்தன்னில் காணுதடா பெட்டி ரண்டுங் கருவாய்க்காணே.</p>
+<p>(版版新)</p>
+<p>நாதவிந்து. காணப்பா புலத்தியனே உனக்காய்ச்சொன்னேன்</p>
+<p>கருவான பெட்டி எண்டும் நாகவிந்து பேணப்பா நாதவிந்து சத்திசிலமாச்சு</p>
+<p>பெருகிநின்ற சத்திசிவர் தான்தானென்று பூணப்பா அறிவுகளுல் மனமேயூண்டு</p>
+<p>புத்திடன் சத்திசிவ முளைக்கக்சேளு தோணப்பா தனேயறிந்து பூசை செய்ய</p>
+<p>சொல்லுகிறேன் கருமானஞ் சூக்ஷந்தானே.</p>
+<p>(15_15_6T) தானை சூக்ஷமது பென்னவென்றுல்</p>
+<p>தன்மையுடன் போம்வாய்வு சிவமதாகும் ஊனை உட்புகுகல் சத்தியாகும்</p>
+<p>உண்மையுடன் யிதுவறிக்து தன்னப்பார்த்து கோனை கருபீடம் புருவமக்தி</p>
+<p>குருவான அனுக்கொக சுழின் மீதில் வானை கேசரமே தானேதானுப்</p>
+<p>மனங்குவிக்து பூசைசெய்யும் வகையைக்கேளே. (நநஅ) வகையான பூரகந்தான் வங்கென்றேது</p>
+<p>மகத்தான கும்பகந்தான் அங்கென்றேது தகையான ரேசகந்தான் சிங்கென்றப்பா</p>
+<p>சுத்தமுடன் யோகசா தின்பைக்கேளு பகையான பூரகந்தான் வங்கென்றேது</p>
+<p>புத்தியுடன் தானிருக்க மாத்திரை ொண்டாச்சு கையாதே நாலு தாம் அங்கென்றுக்கால்</p>
+<p>மன்மையுள்ள மாத்திரைதான் நாலுமாச்சே.</p>
+<p>( IE IE Jo) ஆச்சப்பா ரேசகஞ்செய் சிங்கென்றேதான்</p>
+<p>அணத்துமிக ஊதிவிடு தள்ளாடாமல் மூச்சப்பா தானிருந்து யிப்படியேசெய்தால்</p>
+<p>முக்கியமடா சிவயோகம் பூசைதானும் பேச்சப்பா பேசாமல் மவுனங்கொண்டு</p>
+<p>பெருகிகின்ற வாசிதா ரணையைப்பற்றி காச்சப்பா யிப்படியே வருஷம்ஒன்றில்</p>
+<p>கருணேபெற சிவயோகம் கருதப்பாரே.</p>
+<p>（后子の）</p>
+<p>மயேஸ்வரிபூசை. பாரப்பா யிர்தவிகர் தேவி பூசை</p>
+<p>பதாரமல் செப்துசில யோகம்பார்த்தால் சேரப்பா நின்றவனும் மகனேயென்று</p>
+<p>ஙினேத்தவாக் தான்கொடுப்பாள் ஙிலேயைப்பற்றி சாரப்பா வாசுசிவ போகத்தாலே</p>
+<p>சார்ந்திருந்து பூரணியைப் பூசைசெய்ய காரப்பா ஆகாரம் நன்றுப்ப்பார்த்து</p>
+<p>கருக்தைவைத்து பூசைசெய்யக் கருவைக்கேளே. (ந.சக) கேளப்பா மயேஸ்வரிக்கு வாமபூசை</p>
+<p>கிருபையுடன் செய்யுகின்ற முறையேதென்றுல் வாளப்பா அன்னமுடன் பலகாரங்கள்</p>
+<p>வர்க்கவகை செய்யுடனே பால்ரசங்கள் ஆளப்பா வெண்தயிரு பண்டக்தோடு</p>
+<p>அருள்பெருக வஸ்துவொடு சுக்திவைத்து காளப்பா தானறிக்து நைவேத்தியஞ்செய்து கருணேபுற தாபமுடன் திபங்காட்டே.</p>
+<p>(后于2) காட்டா தாபமொடு தீபங்காட்டிக்</p>
+<p>கருணேபெற மானதமாய்த் தியானஞ் செய்து மூட்டடா மணியோசை சங்கினேசை முழுக்கடா சகதை வோசையோடு கட்டடா சங்கீத மேளவாத்தியம் குமறவே நாக்சுர சாமத்தாளஞ் சூட்டடா சோடசமா யுபசாரங்கள் சுக்கமுடன் செய்துகெடங் தன்னவாங்கே.</p>
+<p>(历历历) வாங்கியிரு மார்பினிடை அணேத்துமைந்தா வணக்கமுடன் சிம் றிங் கிலி யென் றேதான் ஓங்கியொரு மனதாக தியானம் பண்ணி உத்தமனே பருவாடுக் கமலத்தேகி தாங்கிமிக ஓம் றீங் அம் மென்றேதி சங்கையுடன் மூலகண பதியைப்பார்த்து பாங்குபெற வசி வசி பென் றமுர்கமூட்டி பத்தியுடன் சற்குருவே நம வென்றேதே. ஒதிமன பூரணமாய் மைந்தா நீயும் உண்மையுடன் அமுதுகறி வர்க்கமெல்லாம் நீதியுடன் மூலமதுக் கற்புதமேசெய்து</p>
+<p>ரேர்மையுடன் சிஷர்கள அருகழைத்து சோதயென்ற புருவமதில் திருநீறிட்டு</p>
+<p>சுகசேவ பொணிகளே அமுர்தமீய்க்து ஆதபாஞ் சோததணத் தயானம்பண்ணி</p>
+<p>அமுதுகறி வர்க்கமெல்லாம் அவர்கட்கீயே.</p>
+<p>(后于历) ஈய்ந்து மிக னின் மாலிய மெல்லா ந்கூட்டி</p>
+<p>யின்பமுடன் தாபதிபங்கள் காட்டி ஆய்க்து கின்ற அசதேசி பாதேசிக்கும்</p>
+<p>அன்னமொடு பலகாரம் அன்பாயீந்து சாய்ந்துமனம் போகாமல் நிலேயில் நின் ற</p>
+<p>சங்கையுடன் வாசிதா ரணேயைப்பற்றி பாய்ந்து மிக ஆதாரத் துள்ளேசென்று</p>
+<p>பாபரையே காரணியே அம்பரையேபெண்ணே, (ந.சசு)</p>
+<p>தோத்திரம். அம்பரமே அகண்டமே ஆதிக் தாயே</p>
+<p>ஆதியாக மில்லாத அரூபத்தாயே சம்பளையே சமாச மவுனஞான</p>
+<p>சச்சிதா னக்தவெளி தாயேதாயே நம்பரையே நாதாந்த கருணவித்தே</p>
+<p>நானென் முட் நீ வென்றும் யில்லா தாளே உம்பரையே உம்பருக்கும் அரியயற்குமெட்டா</p>
+<p>ஓங்காரங் கடந்துநின்ற யொளியையெண்ணே. (நசஎ) ஒளியாக ஒளிகிறைந்த வெளியுமாகி ஒன்றுகி செண்டாக உறகியாகி வளியாகிக் தீயாகி வானுமாகி மவுனரச யோகமென்னு ஞானமாகித் கௌவாக தெளிவினுள்ளே ஒளியுமாக சித்தா தி ரிஷிகள் சித்தர் மனமுமாகி கௌிவாக சுழிவாகித் தெளிவினுள்ளே</p>
+<p>நேத்தாத்துக் கடங்காத பூரணனே கண்ணே.</p>
+<p>(도무귀) பூரணமே கருணேவளர் போதத்தாயே போதமய மானசிவ யோகத்தாயே காரணமே கண்கிறைந்த சமலத்தாயே</p>
+<p>கமலாச பூரணமாய் கின்றமாதே மாரணமாய் சகலசித்துக் தானேதானுப்</p>
+<p>மகாமக்திர சொருபமதாய் நின்றதாயே தாரணமாய் சகலவுயிர் வாசியாலே சத்தசுத்த சித்தமுமாய்த் தானேகாணே.</p>
+<p>(历,500) காணுகின்ற கர்ப்பூர திபமாதே கயிலாச வாசமுள்ள கமலத்தாயே பூணுகின்ற சத்தாகி சித்துமாகிப்</p>
+<p>பானமா யானந்த மயமுமாகி ஊணுகின்ற சித்த சுத்தமுமாகி</p>
+<p>ஊஞ்சையுள்ள நாதவிந்து காண்யாகித் தோணுகின்ற வெளியொளியின் சோதியாகி</p>
+<p>சோதியைன்ற ஆதியந்த வடிவுமாமே.</p>
+<p>（后面的 வடிவாகி முடிவாகி மாலுங்காண</p>
+<p>மன்னுயிர்தாக் தானை மயமுமாகி அடியாக கடுவாத வானுந்தாண்டி.</p>
+<p>அவை சராசரங்களுட நினவுமாகி ுடிவாக நாகுக நீயுமாகி</p>
+<p>மூச்சாக குச்சற்றப் பொருளுமாக ை வரவாக அஸ்தமுமாய்ச் சுழியுமாகி</p>
+<p>வழங்கிகின்ற ஆனந்தப் பொருளுமாமே பொருளான வேதாந்தஞ் சித்தாந்தமாகி புகழ்ந்து நின்ற சமாசத்தின் போக்குமாகி அருளாகி அருளிருந்த அகண்டமாகி அளவற்ற ஆகாச ளுபமாகி மருளாகி மருள்கண்டு அறிவுமாகி மகத்தான சோதிசிவ சாக்ஷியாகி இருளாக யொளியாக வெளியுமாகி யேத்தரிய பூரணமா யிருந்தகாபே. தாயாகி தங்தையுமாய்ச் சேயுமாகி</p>
+<p>சகலஉயிர் பொணிகள் சேவனுகி காயாக கனியாகி ரச(முமாகி</p>
+<p>கண்ணுகி விண்ணுகி காந்தியாகி ஓபாத மணிகெவுன நாதமாகி</p>
+<p>யொன்றுக்கு மடங்காத ஊமையாகிப் பேயாகி பேர்பெரிய கண்டங்களாகிப்</p>
+<p>போண்டமான பூரணமே யென்கணே, பூரணமாய்க் காரணமாய் புத்தியாகி</p>
+<p>போக்காகி வாத்தாகி புகழ்ந்துயெங்கும் காரனமாய் நிற்குணமாய்க் கருணேயாகிக்</p>
+<p>கண்ணடங்கா விண்ணுகி கருத்துமாகி வாரணமாய் அதுவாகி யிதுவுமாகி</p>
+<p>மருவியபின் அதுவற்ற யிதுவுமற்று தோணமாய் அண்டமுதற் பதமுமாகிச்</p>
+<p>சொல்லாகி குறியாகி நின்றவாறே.</p>
+<p>(瓦历5) குறியாக வேதாந்த சாக்ஷிபாகி</p>
+<p>குணமாகி மனமாகி யதுவுக்தாண்டி. ெறியாதி ஆதியந்த சூக்ஷமாகி</p>
+<p>மோன வாசிதிரு வாசியாகி சிறிதாகிப் பெரிதாகிச் சிவனுகிச்</p>
+<p>சீவநிலே காலாகித் தெளிவுமாகி பெறிதாகி பெட்டுடனோ நாலுமாகி</p>
+<p>பேரொளியாய்ச் சித்தொளியாய் நின்றதாயே.</p>
+<p>ROJA MUTHIAH</p>
+<p>AETISTI</p>
+<p>KOTTAIYUR P. O</p>
+<p>Accearch Jibrary தாயாகி ஆதார மூலமாகித் தன்னெளிவும் விண்ணெளிவுந் தான்ருனுகி தீயாகி காற்றுகி வானுமாகி செயலாகி மண்ணுகிப் புண்ணுமாகி வாயாக கண்ணுகி முக்குமாகி வானிறைந்த காற்று கிப் பருசமாகி சேயாகித் திருவாகிச் செல்வமாகி தேவி மனியான கண்ணே யென்னே.</p>
+<p>(ந_ருசு) கண்ணுக் கண்ணிறைந்த சாகூதிபாக கருணேவளர் கற்பூர தீபமாகி ஒண்ணை சத்திசிலம் செண்டுமாகி பூத்தகலே எவிமதியுஞ் சுடர்மூன் அகி விண்ணுகி வேதமென்ற நாலுமாகி வேதாந்த பஞ்சகர்த்தா எஞ்சுமாகி முண்மைபெற சடாக்ஷாங்க ளாறு மாகி முத்தியுள்ள வகைதோற்ற மேழுமாமே.</p>
+<p>(நடிரை) ஆமென்ற அஷ்டாக்ஷாங்க ளெட்டுமாகி ஆதிகவக் கிரகமுடன் திகையாக ஒமென்ற திகைத்தனக் குயிராய்நின்ற ஒங்கார றீங்கார உருவுமாகி நாமென்ற நவ்வுடனே மவ்வுமாகி</p>
+<p>ரஸமான சிவ்வுடனே வவ்வும் யவ்வாய்த் தாமென்ற அய்யுடனே கலியுமாகி சகலவுயிர் சவ்வாக நின்றதாயே.</p>
+<p>(匠历み) தாயாகி மூலகண பதியுமாகி தண்மையுள்ள நான் முகனு மாலுமாகித் தீயாகி ரூத்திரனும் மயேஸ்பரனுமாகி</p>
+<p>சிவசிவா சதாசிலனு மணியுமாகி ஓயாதமுச்சுடரு மொளியுமாகி</p>
+<p>ஒன் அமற் அ நின்றபொருள் தானுமாகி வாயாற ஒதுகிற மக்தொமாகி</p>
+<p>மந்தாமெல்லா மடங்குள் சோததானே.</p>
+<p>(厄历枥)</p>
+<p><em>Scan pages 75–100 of the <a href="https://archive.org/details/dli.rmrl.000493_images">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p75-1">
+<p>Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>மார்க்கமுட னின்றதால் சிவமதாச்சு</p>
+<p>Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>கருத்துடனே தம்பிக்கும் செண்டாம் பக்ஷம்</p>
+<p>Digitized By Roja Muthiah Research Library&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-9.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. ஆக்கிருஷ்ணம்">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. ஆக்கிருஷ்ணம்
+</div>
+</div>
+</a>
+<a href="chapter-11.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. ஆறுவகைமுத்திரை விபாம்">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. ஆறுவகைமுத்திரை விபாம்
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
