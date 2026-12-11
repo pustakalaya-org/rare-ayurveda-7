@@ -1,0 +1,1153 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-in-ernet-dli-2015-369682-text/chapter-4.html">
+<link rel="prev" href="chapter-3.html">
+<link rel="next" href="chapter-5.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. कल्पस्थानम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. कल्पस्थानम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sushruta San’hitaa Muulamaatraa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="susrutasamhita.html" class="md-nav__link">
+<span class="md-ellipsis">
+SUŚRUTASAMHITĀ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धातः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रकाशकीयं निवेदनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+सुश्रुतसंहिताविषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. कल्पस्थानम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-4.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. कल्पस्थानम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 कल्पस्थानम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. उत्तरतन्त्रम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. सूत्रस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. निदानस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. शारीरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. चिकित्सास्थानम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 कल्पस्थानम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1">Chapter 1: कल्पस्थानम्<a class="headerlink" href="#chapter-1" title="Permanent link">&para;</a></h1>
+<h2 id="11">1.1 कल्पस्थानम्<a class="headerlink" href="#11" title="Permanent link">&para;</a></h2>
+<p>कल्पस्थानम्।</p>
+<p>924 विषयाः</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>पृष्ठं ५८-६० चतुर्विधकवलानां</p>
+<p>६५-६६ कवलस्य योगायोगा-</p>
+<p>द्रव्याणि</p>
+<p>523</p>
+<p>तियोगलक्षणम् ६८४ ६१ कफहरस्निकदुकादि-</p>
+<p>६७-६८ दाहनाशन स्तिलादि-</p>
+<p>523</p>
+<p>कवलः</p>
+<p>कवलः</p>
+<p>828 ६२ कवलगण्डूषमात्रा ६८३</p>
+<p>६९ मुखरोगे प्रतिसारण- ६३ गण्डूषधारणकाला-</p>
+<p>विधिः</p>
+<p>868</p>
+<p>वधिः</p>
+<p>७०-७१ प्रतिसारणे पश्चा- ६८४</p>
+<p>523 ६४ दोषविशेषेण कवल-</p>
+<p>त्कर्म</p>
+<p>808</p>
+<p>विशेषाः</p>
+<p>इति चिकित्सास्थानं समासम् ।</p>
+<p>663</p>
+<p>अथ कल्पस्थानम् । प्रथमोऽध्यायः १</p>
+<p>१६ महानसे वैद्यस्य सा- १-३ अन्नपानरक्षाकल्पो-</p>
+<p>वधानत्वकथनम् ६८६</p>
+<p>564</p>
+<p>पक्रमः</p>
+<p>१७ महानसिकपरिकर्मिणां ४-६ राजा विषाद्रक्ष्यः ६८५</p>
+<p>वैद्याधीनत्वम् ६८६</p>
+<p>७ राज्ञा कदाऽपि कस्य-</p>
+<p>१८-२२ विषदातृलक्षणानि ६८६</p>
+<p>चिदपि विश्वासो न</p>
+<p>२३-२४ विषदपरीक्षणे राज्ञा</p>
+<p>विधेयः</p>
+<p>564</p>
+<p>यलवता भाव्यम् ६८६ ८-११ कीदशं वैद्यं महानसे</p>
+<p>२५-२७ गरविषाधि-</p>
+<p>नियुज्जीत ?</p>
+<p>564</p>
+<p>ष्ठानानि</p>
+<p>660 १२-- १३ महानसं कीदशं</p>
+<p>२८-३२ सविषाचलक्षणम् ६८७</p>
+<p>विधेयम् ?</p>
+<p>202 १४-१५ राजसेवायोग्याः</p>
+<p>३३-३७ सविषान्नबा-</p>
+<p>परिकर्मिणः</p>
+<p>ष्पकार्यम् ६८७-६८८</p>
+<p>222</p>
+<p>सुश्रतसंहिताविषयानुक्रमः । 926</p>
+<p>विषयाः</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>प्रष्ठं ३८-३९ सविषान्नभोजन-</p>
+<p>६०-६१ सविषमुखलेपलक्षणं 🚽</p>
+<p>दोषाः</p>
+<p>233</p>
+<p>तचिकित्सा च ६९० ४०-४१ आमाशयगतविष-</p>
+<p>६२ विषजुष्ट-</p>
+<p>लक्षणं</p>
+<p>वाहनलक्षणं</p>
+<p>,, ६९०</p>
+<p>तचिकित्सा च ६८८</p>
+<p>६३-६४ सविषनस्य- ४२-४३ पकाशयप्राप्त-</p>
+<p>धूमलक्षणं</p>
+<p>,, ६९०</p>
+<p>विषलक्षणम् „६८८</p>
+<p>६५-६६ सविषपुष्प- ४४-४५ सविषद्रव-</p>
+<p>लक्षणं</p>
+<p>द्रव्यलक्षणम्</p>
+<p>६७-६८ सविषकर्ण- ४६-४७ सविषशाकसूपभक्ष्य-</p>
+<p>तैललक्षणं</p>
+<p>,, ६९०</p>
+<p>फललक्षणम्</p>
+<p>522 ४८-५० सविषदन्तकाष्ठादिल-</p>
+<p>६९-७१ सविषाजन-</p>
+<p>लक्षणं</p>
+<p>,, ६९०</p>
+<p>क्षणं तच्चिकित्सा च६८९</p>
+<p>७२-७३ सविषपादु- ५१-५४ सविषाभ्यज्ञलक्षणं</p>
+<p>तचिकित्सा च ६८९</p>
+<p>कालक्षणं</p>
+<p>,, ६९१</p>
+<p>५५ सविषोत्सादन-परि-</p>
+<p>७४ सविषभूषण-</p>
+<p>षेककषायानुलेपन-</p>
+<p>लक्षणं</p>
+<p>,, ६९१</p>
+<p>शय्यावस्त्र-तनुत्राणां</p>
+<p>७५-७८ पूर्वोत्तविषो-</p>
+<p>लक्षणं</p>
+<p>पसर्गेषु आवस्थिकी</p>
+<p>चिकित्सा च ६८९</p>
+<p>क्रिया</p>
+<p>589 ५६-५८ संविषावलेखनलक्षणं</p>
+<p>७९-८१ चित्ते विषव्याप्ति-</p>
+<p>तचिकित्सा च</p>
+<p>823</p>
+<p>प्रतिषेधः</p>
+<p>889<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">1</a></sup><sup id="fnref:p179-2"><a class="footnote-ref" href="#fn:p179-2">2</a></sup></p>
+<p>कल्पस्थानम् ।</p>
+<p>920</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>३०-३२ दूषीविषस्य</p>
+<p>द्वितीयोऽध्यायः २</p>
+<p>कार्याणि</p>
+<p>894</p>
+<p>१-२ स्थावरविषविज्ञानी-</p>
+<p>३३ दूषीविषनिरुक्ति ६९५</p>
+<p>योपक्रमः</p>
+<p>592</p>
+<p>३४-३९ स्थावरविषस्य सप्त-</p>
+<p>३ विषस्य द्वैविध्यम् ६९२</p>
+<p>वेगानां लक्षणानि ६९५</p>
+<p>४ स्थावरविषस्य दशा-</p>
+<p>४०-४३ तेषा यथाक्रमं</p>
+<p>धिष्ठानानि</p>
+<p>583</p>
+<p>चिकित्सा</p>
+<p>५ पञ्चपञ्चाज्ञात्स्थावर-</p>
+<p>585</p>
+<p>विषाणि ६९२-६९३</p>
+<p>४४-४६ वेगान्तरेषु काल-</p>
+<p>६ कन्दविषाणामवा-</p>
+<p>घातिनो विषस्य</p>
+<p>न्तरमेदाः</p>
+<p>583</p>
+<p>प्रतीकारः</p>
+<p>ĘSĘ ७-१० स्थावरविषाणा पत्रा-</p>
+<p>४७-४९ विषद्ममजेयं</p>
+<p>दिविशेषेण गुण-</p>
+<p>घृतम्</p>
+<p>विशेषाः</p>
+<p>५०-५२ दूषीविषारि- ११-१८ कन्दविषाणा</p>
+<p>रगदः ६९६-६९७</p>
+<p>लक्षणानि ६९३-६९४</p>
+<p>५३-५४ दूषीविषोपद्रव- १९-२३ विषाणां दशगुणा-</p>
+<p>चिकित्सा</p>
+<p>690</p>
+<p>स्तत्कार्य च</p>
+<p>658</p>
+<p>५५ दूषीविषस्य साध्या-</p>
+<p>२४ दशगुणयुक्तविषस्य</p>
+<p>साध्यत्वलक्षणम् ६९७</p>
+<p>सद्योव्यापाद-</p>
+<p>तृतीयोऽध्यायः ३</p>
+<p>कत्वम्</p>
+<p>688 २५-२६ दूषीविषलक्षणम् ६९४</p>
+<p>१-२ जङ्गमविषविज्ञानी- २७-२९ शरीरावयवविशेष-</p>
+<p>योपऋमः</p>
+<p>590</p>
+<p>गतदूषीविष-</p>
+<p>३-५ जङ्गमविषस्य षोडशाः</p>
+<p>लक्षणानि ६९४-६९५</p>
+<p>धिष्ठानानि ६९७-६९८</p>
+<p>सुश्रतसंहिताविषयानुकमः । 926</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>६ तृणादीनां विषदूषि-</p>
+<p>३२-३४ सविषमांसभक्षण-</p>
+<p>दोषाः ७००-७०१</p>
+<p>तत्वज्ञाना-</p>
+<p>586</p>
+<p>वरयकता</p>
+<p>३५-३७ विषपीत-</p>
+<p>७-८ विषदूषितजलस्क्षणं</p>
+<p>लक्षणम् ७००-७०१</p>
+<p>तचिकित्सा च ६९८</p>
+<p>३८ विशिष्टदेशादौ दष्टानां</p>
+<p>९ दुष्टवारिप्रशोध-</p>
+<p>वर्ज्यत्वम</p>
+<p>800</p>
+<p>नौषधम्</p>
+<p>880</p>
+<p>३९ अवस्थाविशेषे विष- १०-१२ विषदूषितभूमिलक्षणं</p>
+<p>वृद्धिकथनम् ७०१</p>
+<p>तचिकित्सा च</p>
+<p>४०-४४ विषाभिभूतस्यासा-</p>
+<p>596-595</p>
+<p>ध्यलक्षणानि ७०१ १३-१५ विषदूषिततृण-भक्त-</p>
+<p>चतर्थोऽध्यायः ४</p>
+<p>योर्लक्षणं</p>
+<p>589</p>
+<p>१-४ सर्पदष्टविषविज्ञानी- १६-१७ विषद्षितधूमानि-</p>
+<p>योपक्रमः ७०१-७०२</p>
+<p>लयोर्लक्षणं ६९९</p>
+<p>५-८ सर्पाणा महाविषत्व- १८-२२ विषोत्पत्तौ पुरावृत्त-</p>
+<p>कथनम् ७०२</p>
+<p>कथनम्</p>
+<p>588</p>
+<p>९-१२ सर्पाणां पश्चमेदाः ७०२ २३-२४ विषस्य नानावीर्यत्वे</p>
+<p>१३ सर्पाणां दंशने</p>
+<p>हेतः ६९९-७००</p>
+<p>हेतुः</p>
+<p>500 २५-२७ विषस्य सर्वदोष-</p>
+<p>१४-१९ सर्पदंशस्य त्रैवि-</p>
+<p>प्रकोपकत्वम् ७०० २८-२९ दंशकाले सर्पाः कथं</p>
+<p>ध्यम्</p>
+<p>503</p>
+<p>२०-२१ सर्पविषस्यावस्था-</p>
+<p>विषं मुच्चन्ति १ ७०० ३०-३१ सर्वविषेषु शीतकि-</p>
+<p>विशेषेणाल्प-</p>
+<p>योपदेशः</p>
+<p>विषत्वम् ७०३</p>
+<p>900</p>
+<p>करपस्थानम् ।</p>
+<p>925</p>
+<p>विषयाः</p>
+<p>विषयाः</p>
+<p>पृष्ठं २२-- २४ दवींकरमण्डलिराजि-</p>
+<p>३५ सर्पाणां पुरुषादि-</p>
+<p>लानां लक्षणानि ७०३</p>
+<p>जातिलक्षणम् ७०५ २५-२८ सर्पाणां ब्राह्मणादि-</p>
+<p>३६ सामान्यतः सर्पदष्ट-</p>
+<p>जातिनिरूपणं ७०४</p>
+<p>लक्षणम् ७०६</p>
+<p>२९ दवींकरादीनां वाता-</p>
+<p>३७ दवींकरादिसर्पविशेष-</p>
+<p>दिप्रकोपकत्वं ७०४</p>
+<p>दष्टलक्षणम् ३०-३१ त्रिविधसर्पाणां विच-</p>
+<p>३८ पुरुषादिदष्ट-</p>
+<p>रणकालः</p>
+<p>500</p>
+<p>लक्षणम्</p>
+<p>605</p>
+<p>३२ अवस्थाविशेषेण सर्पा-</p>
+<p>३९ सर्पविषस्य सप्त-</p>
+<p>णामुप्रविषत्वं ७०४</p>
+<p>वेगानां लक्ष-</p>
+<p>३३ सर्पाणामल्पविषत्वे</p>
+<p>णानि</p>
+<p>909</p>
+<p>४० सर्पविषवेगस्य सप्त-</p>
+<p>हेतुः</p>
+<p>800</p>
+<p>(१) दवींकरसर्पाणां ना-</p>
+<p>त्वे हेतुः</p>
+<p>500</p>
+<p>मतो निर्देशः</p>
+<p>४१ वेगान्तरलक्षणम् ७०८</p>
+<p>400-800</p>
+<p>४२-४५ पद्यपक्षिषु विष-</p>
+<p>(२) मण्डलिनां नामतो</p>
+<p>वेगानां लक्षणानि ७०८</p>
+<p>निर्देशः</p>
+<p>004</p>
+<p>पञ्चमोऽध्यायः ५</p>
+<p>(३) राजीमतां नामतो</p>
+<p>१-२ सर्पदष्टविषचिकित्सि-</p>
+<p>निर्देश: ७०५</p>
+<p>तोपक्रमः</p>
+<p>(४) निर्विषाणां नामतो</p>
+<p>200</p>
+<p>३-४ सर्पदंशे अरिष्टा-</p>
+<p>निर्देशः</p>
+<p>904</p>
+<p>बन्धनम् ७०८-७०९</p>
+<p>(५) वैकरज्ञानां नामतो</p>
+<p>५ सर्वदष्टे आचूषण-</p>
+<p>निर्देशः ७०५</p>
+<p>च्छेददाहाः</p>
+<p>1009</p>
+<p>३४ वैकरजानां खयोनि.</p>
+<p>६ आचूषणविधिः</p>
+<p>समविषत्वम्</p>
+<p>400</p>
+<p>900</p>
+<p>सुश्रुतसंहिताविषयानुक्रमः । 930</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>७ मण्डलिदष्टे दाइ-</p>
+<p>३१ पशुनां विषचिकि-</p>
+<p>निषेधः</p>
+<p>त्सायां मात्रायां</p>
+<p>200</p>
+<p>८ सर्पदष्टे मन्त्रैररिष्टा-</p>
+<p>विशेषः</p>
+<p>099</p>
+<p>३२-३३ पक्षिणां विषचि-</p>
+<p>बन्धनम्</p>
+<p>200 ९-१० मन्त्रशक्तेः प्रशंसा ७०९</p>
+<p>कित्सितम</p>
+<p>690</p>
+<p>३४ विषचिकित्सायां ११-१२ मन्त्रप्रहणविधिः ७०९</p>
+<p>देशाद्यवेक्षणावरय-</p>
+<p>१३ हीनखरादेर्मन्त्रस्या-</p>
+<p>कता</p>
+<p>499</p>
+<p>सिद्धावगदकमः ७०९</p>
+<p>३५-३८ अवस्थाविशेषेण १४-१६ सर्पदंशे रक्तहरण-</p>
+<p>विषचिकित्सायां</p>
+<p>विधिः ७०९-७१०</p>
+<p>विशेषः ७११-७१२</p>
+<p>१७ सर्पदंशे वल्मीक-</p>
+<p>३९ कफविषात्ररे</p>
+<p>मृत्तिकादियोगः ७१०</p>
+<p>वमनम् ७७१२</p>
+<p>१८ सर्पदंशे तैलादि-</p>
+<p>४० वातपित्तविषात्ररे</p>
+<p>द्रवनिषेधः ७१०</p>
+<p>विरेकबस्ती</p>
+<p>692</p>
+<p>१९ सर्पविषे वमनम् ७१०</p>
+<p>४१ विषे अजनयोग्या- २०--२३ दवींकरविषस्य सप्त-</p>
+<p>वस्था</p>
+<p>590</p>
+<p>वेगानां चिकित्सा ७१०</p>
+<p>४२ विषे शिरोविरेचन. २४-२७ मण्डलि-</p>
+<p>योग्यावस्था</p>
+<p>692</p>
+<p>विषस्य</p>
+<p>190</p>
+<p>४३-४९ नष्टसज्ञस्य विषार्तस्य २८-२९ राजिल-</p>
+<p>चिकित्सा ७१२-७१३</p>
+<p>विषस्य</p>
+<p>499</p>
+<p>५० अरिष्टाबन्धनद्षित-</p>
+<p>३० गर्भिणीप्रभृतीनां</p>
+<p>शोणितचिकित्सा ७१३</p>
+<p>विषचिकित्सायां</p>
+<p>५१-५४ हृतगुणे विषे पश्चा-</p>
+<p>विशेषः</p>
+<p>त्कर्म</p>
+<p>690</p>
+<p>590</p>
+<p>कल्पस्थोनम् ।</p>
+<p>93,9</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>५५ नष्टसंज्ञचिकित्सित-</p>
+<p>८४-८६ सर्वविषे एकसरो</p>
+<p>स्यान्यत्राप्यति-</p>
+<p>गणः</p>
+<p>390</p>
+<p>देश:</p>
+<p>590</p>
+<p>षष्ठोऽध्यायः ६ ५६-६० विषेण पूतीभूतस्य</p>
+<p>१-२ दुन्दुभिखनीय-</p>
+<p>कल्पोपक्रमः</p>
+<p>मांसस्य चिकित्सा</p>
+<p>390</p>
+<p>३-७ सर्वविषे क्षारा-</p>
+<p>693-698 ६१-६२ सर्वविषे महागदः ७१४</p>
+<p>गदः ७१६-७१७</p>
+<p>८-११ सर्वविषे कल्याणकं</p>
+<p>अजितो-</p>
+<p>सर्पिः</p>
+<p>090</p>
+<p>Sगद· ७१४</p>
+<p>१२-१३ सर्वविषे अमृतं</p>
+<p>तार्क्यों-<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">3</a></sup><sup id="fnref:p184-2"><a class="footnote-ref" href="#fn:p184-2">4</a></sup><sup id="fnref:p184-3"><a class="footnote-ref" href="#fn:p184-3">5</a></sup><sup id="fnref:p184-4"><a class="footnote-ref" href="#fn:p184-4">6</a></sup><sup id="fnref:p184-5"><a class="footnote-ref" href="#fn:p184-5">7</a></sup></p>
+<p>सुश्रुतसंहिताविषयानुक्रमः । 932</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>* पृष्टं</p>
+<p>७-९ सामान्यमूषकदष्ट-</p>
+<p>२३ कपिलदष्ट-</p>
+<p>लक्षणं</p>
+<p>लक्षणम्</p>
+<p>520</p>
+<p>,, 022</p>
+<p>१० लालनदछलक्षणं त-</p>
+<p>२४ कोकिलदष्ट-</p>
+<p>लक्षणं</p>
+<p>622</p>
+<p>चिकित्सा च</p>
+<p>७२०</p>
+<p>२५-३२ अरुणादीनां पद्यानां ११-१२ पुत्रकदष्टलक्षणं</p>
+<p>दष्टलक्षणं चिकित्सा</p>
+<p>तचिकित्सा च</p>
+<p>450-050</p>
+<p>622-023</p>
+<p>१३ कृष्णदष्टलक्षणं</p>
+<p>३३ मूषकविषे दाह-विसा-</p>
+<p>तचिकित्सा च ७२१</p>
+<p>वण-प्रलेप-</p>
+<p>१४ हंसिरदछ-</p>
+<p>नानि ७२३</p>
+<p>लक्षणं</p>
+<p>,, 629</p>
+<p>হ্যকাदি-</p>
+<p>38-34</p>
+<p>१५ चिकिरदष्ट-</p>
+<p>योगः</p>
+<p>७२३</p>
+<p>लक्षणं</p>
+<p>,, ७२१</p>
+<p>फलादि- १६-१७ छुछुन्दुरदष्ट-</p>
+<p>योगः</p>
+<p>650</p>
+<p>लक्षणं</p>
+<p>,, v29</p>
+<p>शिरोविरे-<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">8</a></sup><sup id="fnref:p185-2"><a class="footnote-ref" href="#fn:p185-2">9</a></sup><sup id="fnref:p185-3"><a class="footnote-ref" href="#fn:p185-3">10</a></sup><sup id="fnref:p185-4"><a class="footnote-ref" href="#fn:p185-4">11</a></sup><sup id="fnref:p185-5"><a class="footnote-ref" href="#fn:p185-5">12</a></sup><sup id="fnref:p185-6"><a class="footnote-ref" href="#fn:p185-6">13</a></sup><sup id="fnref:p185-7"><a class="footnote-ref" href="#fn:p185-7">14</a></sup><sup id="fnref:p185-8"><a class="footnote-ref" href="#fn:p185-8">15</a></sup></p>
+<p>कल्पस्थानम् ।</p>
+<p>933</p>
+<p>विषयाः</p>
+<p>विषयाः ५०-५८ तचिकित्सा</p>
+<p>२४ गरलक्षणम्</p>
+<p>426</p>
+<p>628-624</p>
+<p>२५-२७ चतुर्विधकणभनामा- ५९-६१ अलर्कविषे दैवव्यपा-</p>
+<p>नि तद्दष्टलक्षणं च७२८</p>
+<p>श्रयचिकित्सा७२५</p>
+<p>२८ पञ्चविधगोधेरक-</p>
+<p>., तीक्ष्णसं-</p>
+<p>नामानि</p>
+<p>, 198</p>
+<p>शोधनम् ७२५</p>
+<p>२९ षड्विधगलगोली- ६३-६४ उन्मत्तव्यालदष्ट-</p>
+<p>नामानि</p>
+<p>, 125</p>
+<p>लक्षणं तचि-</p>
+<p>३० अष्टविधशतपदी-</p>
+<p>कित्सा च</p>
+<p>425</p>
+<p>नामानि</p>
+<p>.. 625</p>
+<p>अष्टमोऽध्यायः ८</p>
+<p>३१ अष्टविधमण्डूक-</p>
+<p>१-२ कीटकल्पोपक्रमः ७२६</p>
+<p>नामानि</p>
+<p>,, 628</p>
+<p>३-४ कीटानामुत्पत्तिः ७२६</p>
+<p>३२ विश्वम्भरादष्ट-</p>
+<p>५-७ अष्टाद्शवायव्य-</p>
+<p>लक्षणम्</p>
+<p>625</p>
+<p>कीटनामानि</p>
+<p>VRE</p>
+<p>३३ अहिण्डुका-कण्डूम- ८-११ चतुर्विंशत्याप्नेय-</p>
+<p>काश्रकवृन्तादष्ट-</p>
+<p>कीटनामानि</p>
+<p>650</p>
+<p>लक्षणम्</p>
+<p>1990 १२-१४ त्रयोदशसौम्य-</p>
+<p>३४ षड्विधपिपीलिका-</p>
+<p>कीटनामानि</p>
+<p>020</p>
+<p>नामानि दृष्ट- १५-१८ द्वादशसान्निपातिक-</p>
+<p>लक्षणं च</p>
+<p>030</p>
+<p>कीटनामानि</p>
+<p>670</p>
+<p>३५ षड्विधमक्षिका- १९-२२ तीक्ष्णविषकीट-</p>
+<p>नामानि</p>
+<p>,, 630</p>
+<p>लक्षणम्</p>
+<p>550</p>
+<p>२३ मन्दविषकीटन</p>
+<p>३६ पश्चविधमशक-</p>
+<p>नामानि</p>
+<p>लक्षणम्</p>
+<p>420 vzo</p>
+<p>सुश्रुतसंहिताविषयानुक्रमः । 938 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः ३७ नखावकृष्टविष-</p>
+<p>५३ कण्डूमकाविष-</p>
+<p>लक्षणम्</p>
+<p>७३०</p>
+<p>चिकित्सा</p>
+<p>७३२ ३८ एकजातिष्व-</p>
+<p>५४ शूकच्चन्तविष-</p>
+<p>साध्यानि</p>
+<p>৩২০</p>
+<p>चिकित्सा</p>
+<p>७३२ ३९-४० शवमूत्रपुरीषविष-</p>
+<p>५५ पिपीलिका-मक्किका-</p>
+<p>कीटावमर्शनलक्षणं</p>
+<p>मशकविष-</p>
+<p>चिकित्सा च</p>
+<p>0 Z O</p>
+<p>चिकित्सा</p>
+<p>550 ४१ सुसाध्यकीटदृष्ट-</p>
+<p>५६ प्रतिसूर्यकदष्ट-</p>
+<p>लक्षणम्</p>
+<p>৩ই০</p>
+<p>चिकित्सा</p>
+<p>७३२ ४२ उग्रविषकीट-</p>
+<p>५७ वृश्चिकोत्पत्ति</p>
+<p>550</p>
+<p>चिकित्सा</p>
+<p>650</p>
+<p>५८ वृश्चिकसंख्या</p>
+<p>V32 ४३-४५ कीटदष्टे सामा-</p>
+<p>५९-६० मन्दविषबृश्चिकानां</p>
+<p>न्यचिकित्सा</p>
+<p>650</p>
+<p>नामलक्षणकर्माणि७३२ ४६-४७ त्रिकण्टकविषे-</p>
+<p>६१-६२ मध्यविष-</p>
+<p>कुष्ठागदः</p>
+<p>650</p>
+<p>वृश्चिकानां ,, ४८ गलगोलीविषे रज-</p>
+<p>650-550</p>
+<p>न्याद्यगदः</p>
+<p>६३-६६ तीक्ष्णविषवृश्चिकानां ४९ शतपदीविषे कुङ्क-</p>
+<p>नामलक्षणकर्माणि ७३३</p>
+<p>माद्यगदः</p>
+<p>1950</p>
+<p>६७-६९ उग्रमध्यविषवृश्चिक- ५० मण्डूकविषे मेष-</p>
+<p>दष्टचिकित्सा ७३३</p>
+<p>शुङ्ग्याद्यगदः</p>
+<p>650</p>
+<p>७०-७४ मन्द्विषवृश्विकदंश- ५१ विश्वम्भराविषे</p>
+<p>चिकित्सा ७३३-७३४</p>
+<p>650</p>
+<p>वचाद्यगदः</p>
+<p>७५-७६ छताविषस्य घोर- ५२ अहिण्डुकाविषे शिरी-</p>
+<p>तरत्वकथनम् ७३४</p>
+<p>षाद्यगदः</p>
+<p>७३२</p>
+<p>कल्पस्थानम् ।</p>
+<p>934</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>व्रष्ठे ७७-७८ अगदप्रयोगार्थं विष-</p>
+<p>१०५-१०६ कपिलादष्टलक्षणं</p>
+<p>निश्चयज्ञानावरय-</p>
+<p>चिकित्सा च ७३७</p>
+<p>कता</p>
+<p>৬ই४</p>
+<p>१०७-१०८ पीतिका-</p>
+<p>७९ ऌताविषस्य दुर्वि-</p>
+<p>दष्टलक्षणं ,, ७३७</p>
+<p>ज्ञेयत्वम्</p>
+<p>৬ই४</p>
+<p>१०९–११० आलावि- ८०-८२ ऌताविषस्य सप्त-</p>
+<p>षलक्षणं</p>
+<p>,, ७३७</p>
+<p>दिनेषु पृथग्-</p>
+<p>१११-११२ मूत्रविषा-</p>
+<p>लक्षणानि ७३४-७३५</p>
+<p>दष्टलक्षणं ,, ७३७ ८३-८४ तीक्ष्णमध्यमन्दवि-</p>
+<p>११३-११४ रक्तादष्ट-</p>
+<p>षाणा ऌतानां</p>
+<p>लक्षणं</p>
+<p>कालावधिः ७३५</p>
+<p>११५ कसनादष्ट- ८५-८७ अधिष्ठानविशेषेण</p>
+<p>लक्षणं</p>
+<p>,, ७३८</p>
+<p>ऌताविषस्य विशेष-</p>
+<p>लक्षणानि</p>
+<p>११६-११७ कृष्णा-</p>
+<p>534</p>
+<p>दष्टलक्षणं ,, ७३८ ८८-९३ ऌतायाः प्रागु-</p>
+<p>११८-११९ अम्निवर्णा-</p>
+<p>त्पत्तिः ७३५-७३६</p>
+<p>दष्टलक्षणं ,, ७३८ ९४-९९ क्रुच्छसाध्यासाध्य-</p>
+<p>१२० सर्वछतानां</p>
+<p>ल्ततादंशलक्षणम् ७३६</p>
+<p>सामान्य- १००-१०२ त्रिमण्डला-</p>
+<p>चिकित्सितम् ७३८</p>
+<p>दष्टलक्षणं</p>
+<p>१२१-१२७ असाध्यविषाणा</p>
+<p>तचिकित्सा च ७३६</p>
+<p>ऌतानां दष्टलक्ष- १०३-१०४ श्वेतादष्ट-</p>
+<p>लक्षणं चिकित्सा</p>
+<p>णानि ७३८-७३९</p>
+<p>१२८ असाध्याखपि</p>
+<p>च ৬३६-৬३७</p>
+<p>सुश्रुतसंहिताविषयानुक्रमः । 936</p>
+<p>पृष्ठं विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>त्सायाः कीटदृष्ट-</p>
+<p>प्रखाख्याय</p>
+<p>चिकित्सा</p>
+<p>व्रणादिष्वति-</p>
+<p>विधेया</p>
+<p>देशः</p>
+<p>635</p>
+<p>133</p>
+<p>१३६-१३८ निवृत्तदाहादौ</p>
+<p>१२९ साध्यादंशे ता-</p>
+<p>व्रणे विषोत्पन्न-</p>
+<p>त्कालिकी</p>
+<p>कर्णिकाया-</p>
+<p>चिकित्सा</p>
+<p>133</p>
+<p>श्चिकित्सा १३०-१३३ ऌताविषे</p>
+<p>980</p>
+<p>१३९-१४० कीटकल्पोप-</p>
+<p>दशस्योत्कर्तनं</p>
+<p>तत्पश्चा-</p>
+<p>संहारः</p>
+<p>980</p>
+<p>त्कर्म च</p>
+<p>133</p>
+<p>१४१-१४३ चिकित्सितस्य</p>
+<p>१३४ ऌतासु दश-</p>
+<p>पुण्यतमत्व-</p>
+<p>विधोपक्रमः ७३९</p>
+<p>480</p>
+<p>कथनम्</p>
+<p>१३५ दुष्टव्रणचिकि-</p>
+<p>इति कल्पस्थानं समाप्तम् ।</p>
+<p>अथोत्तरतन्त्रम् । प्रथमोऽध्यायः १</p>
+<p>१२-१३ दष्टिमण्डल- १-३ औपद्रविका-</p>
+<p>विवरणम् ७४१-७४२</p>
+<p>ध्यायोपक्रमः</p>
+<p>१४ नेत्रमण्डलसन्धि-</p>
+<p>480</p>
+<p>पटलानां संख्यानं ७४२ ४-७ उत्तरतन्त्रप्रशंसा ७४१</p>
+<p>१५ नेत्रगतपश्चमण्ड- ८-९ उत्तरतन्त्रसादावु-</p>
+<p>लानि</p>
+<p>त्तमाइरोग-</p>
+<p>682</p>
+<p>१६ नेत्रसंधीनां वर्ण-</p>
+<p>कथनम्</p>
+<p>980 १० नयनबुद्धदवर्णनम्७४१</p>
+<p>नम्</p>
+<p>682 ११ नेत्रस्य पाश्चभौति-</p>
+<p>१७ नेत्रपटलानां</p>
+<p>वर्णनम्</p>
+<p>कत्वकथनम्</p>
+<p>680</p>
+<p>682</p>
+<p><em>Scan pages 178–189 of the <a href="https://archive.org/details/in.ernet.dli.2015.369682">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p179-1">
+<p>सविषशिरोभ्यज्ञशिर-</p>
+<p>८२-८४ भक्ष्यभोज्येषु विषझ-</p>
+<p>स्ताणोष्णीषस्रजा</p>
+<p>द्रव्ययोगविधिः ६९१</p>
+<p>लक्षणं&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-2">
+<p>विषभक्षणे वमनम्६९२</p>
+<p>तचिकित्सा च</p>
+<p>669&#160;<a class="footnote-backref" href="#fnref:p179-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>सर्पिः</p>
+<p>390</p>
+<p>Sगदः ७१४</p>
+<p>महासुगन्धि-</p>
+<p>98-20 ,,</p>
+<p>ऋषभोऽगदः</p>
+<p>82-02</p>
+<p>नामाऽगदराजः</p>
+<p>098-094</p>
+<p>096-099</p>
+<p>संजीवनो-</p>
+<p>80-50&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-2">
+<p>विषातीनां खेद-</p>
+<p>ऽगदः ७१५</p>
+<p>निषेधः</p>
+<p>1998&#160;<a class="footnote-backref" href="#fnref:p184-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-3">
+<p>दर्वीकरराजिलविषे-</p>
+<p>२९-३१ विषार्तस्य पथ्या-</p>
+<p>ऽगदयोगः</p>
+<p>294</p>
+<p>पथ्यानि</p>
+<p>695</p>
+<p>७६-७८ मण्डलिविषे-&#160;<a class="footnote-backref" href="#fnref:p184-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-4">
+<p>विषमुक्तलक्षणम् ७१९</p>
+<p>ऽगदयोग·</p>
+<p>694</p>
+<p>७९-८० ऌतादिविषे वंशत्व-</p>
+<p>सप्तमोऽध्यायः ७</p>
+<p>494</p>
+<p>त्वगाद्यगदः</p>
+<p>१-२ मूषककल्पोपक्रमः ७२०&#160;<a class="footnote-backref" href="#fnref:p184-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-5">
+<p>विषे शिरीषयोगः ७१५</p>
+<p>३-६ अष्टादशविधमूष-</p>
+<p>८२-८३ मूषकविषे-</p>
+<p>काणां नामतो</p>
+<p>ऽगदयोगः</p>
+<p>निर्देशः</p>
+<p>390</p>
+<p>420&#160;<a class="footnote-backref" href="#fnref:p184-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>अलसदछ-</p>
+<p>चनयोगः ७२३</p>
+<p>लक्षणं</p>
+<p>680</p>
+<p>संशमन-</p>
+<p>35-20&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-2">
+<p>कषायदन्तदष्ट-</p>
+<p>योगाः</p>
+<p>623</p>
+<p>लक्षणं</p>
+<p>650&#160;<a class="footnote-backref" href="#fnref:p185-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-3">
+<p>प्रशान्तेऽपि मूषक-&#160;<a class="footnote-backref" href="#fnref:p185-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-4">
+<p>कुलिङ्गदृष्ट-</p>
+<p>विषे शोधनं</p>
+<p>लक्षणं</p>
+<p>,, 429</p>
+<p>कार्यम्</p>
+<p>623&#160;<a class="footnote-backref" href="#fnref:p185-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-5">
+<p>अजितदष्ट-&#160;<a class="footnote-backref" href="#fnref:p185-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-6">
+<p>आखुविषकर्णिका-</p>
+<p>लक्षणं</p>
+<p>650</p>
+<p>चिकित्सा</p>
+<p>७२४&#160;<a class="footnote-backref" href="#fnref:p185-6" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-7">
+<p>चपलदछ-&#160;<a class="footnote-backref" href="#fnref:p185-7" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-8">
+<p>उन्मत्तश्वस्रगालादि-</p>
+<p>लक्षणं</p>
+<p>622</p>
+<p>दष्टलक्षणम्</p>
+<p>580&#160;<a class="footnote-backref" href="#fnref:p185-8" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-3.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: सुश्रुतसंहिताविषयानुक्रमः">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+सुश्रुतसंहिताविषयानुक्रमः
+</div>
+</div>
+</a>
+<a href="chapter-5.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. उत्तरतन्त्रम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. उत्तरतन्त्रम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

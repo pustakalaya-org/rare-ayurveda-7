@@ -1,0 +1,3012 @@
+
+<!doctype html>
+<html lang="sa" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-ayurveda-7/rare-ayurveda-7/lib-in-ernet-dli-2015-369682-text/chapter-5.html">
+<link rel="prev" href="chapter-4.html">
+<link rel="next" href="chapter-6.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a4ab3f827c"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. उत्तरतन्त्रम् - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-400.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../../assets/vendor/fonts/noto-serif-devanagari-700.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. उत्तरतन्त्रम्
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Sushruta San’hitaa Muulamaatraa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="susrutasamhita.html" class="md-nav__link">
+<span class="md-ellipsis">
+SUŚRUTASAMHITĀ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter.html" class="md-nav__link">
+<span class="md-ellipsis">
+उपोद्धातः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+प्रकाशकीयं निवेदनम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+सुश्रुतसंहिताविषयानुक्रमः
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. कल्पस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. उत्तरतन्त्रम्
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-5.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. उत्तरतन्त्रम्
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 उत्तरतन्त्रम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. सूत्रस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. निदानस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. शारीरस्थानम्
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. चिकित्सास्थानम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 उत्तरतन्त्रम्
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2">Chapter 2: उत्तरतन्त्रम्<a class="headerlink" href="#chapter-2" title="Permanent link">&para;</a></h1>
+<h2 id="21">2.1 उत्तरतन्त्रम्<a class="headerlink" href="#21" title="Permanent link">&para;</a></h2>
+<p>उत्तरतन्त्रम् ।</p>
+<p>विषयाः</p>
+<p>पृष्ठ</p>
+<p>विषयाः</p>
+<p>ष्ट्रष्ठं</p>
+<p>४४-४५ आश्रयमेदेन नेत्र- १८-१९ नेत्रपटलानामाश्रय-</p>
+<p>भूतो धातुः</p>
+<p>रोगसंख्यानम</p>
+<p>682</p>
+<p>२० नेत्ररोगाणां सामान्या</p>
+<p>480-880</p>
+<p>संप्राप्तिः</p>
+<p>७४२</p>
+<p>द्वितीयोऽध्यायः २ २१-२३ नेत्ररोगाणां पूर्व-</p>
+<p>१-२ संधिगतरोगविज्ञानी-</p>
+<p>रूपम</p>
+<p>580</p>
+<p>योपक्रमः</p>
+<p>684</p>
+<p>२४ नेत्ररोगे पूर्वरूपे एव</p>
+<p>३ संधिगतनेत्ररोगाणां</p>
+<p>किया कार्या ७४३</p>
+<p>संख्या</p>
+<p>480</p>
+<p>२५ संक्षेपतो नेत्ररोग-</p>
+<p>४ पूर्यालसोपनाहयो-</p>
+<p>चि कित्सा</p>
+<p>680</p>
+<p>र्लक्षणम्</p>
+<p>७४५ २६-२७ नेत्ररोगनिदानानि ७४३</p>
+<p>५-७ नेत्रसावाणां लक्ष-</p>
+<p>२८ नेत्ररोगाणां</p>
+<p>णानि</p>
+<p>480</p>
+<p>संख्या</p>
+<p>680</p>
+<p>८ पर्वण्यलज्योः लक्ष- २९-३० वातजनेत्ररोगाणां</p>
+<p>णम्</p>
+<p>480</p>
+<p>साध्यासाध्यत्व-</p>
+<p>९ कृमिग्रन्थि-</p>
+<p>विचारः</p>
+<p>680</p>
+<p>लक्षणम्</p>
+<p>७४५ ३१-३२ पित्तजनेत्ररोगाणां</p>
+<p>तृतीयोऽध्यायः ३</p>
+<p>साध्यासाध्यत्वं ७४३</p>
+<p>१-२ वर्त्मगतरोगविज्ञानी- ३३-३५ श्लेष्मजनेत्ररोगाणां</p>
+<p>योपक्रमः</p>
+<p>380</p>
+<p>साध्यासाध्यत्वं</p>
+<p>३-४ वर्त्मरोगाणां</p>
+<p>880-580</p>
+<p>संप्राप्तिः ३६-३८ रक्तजनेत्ररोगाणां</p>
+<p>580</p>
+<p>साध्यासाध्यत्वं ७४४</p>
+<p>५-८ वर्त्मरोगाणां नामतो ३९-४३ सांनिपातिकनेत्र-</p>
+<p>निर्देशः</p>
+<p>७४६</p>
+<p>रोगाणां संख्या ७४४</p>
+<p>९ उत्सङ्गिनीलक्षणम् ७४६</p>
+<p>सुश्रुतसंहिताविषयानुक्रमः । 930 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः १० कुम्भीकालक्षणम् ७४६</p>
+<p>चतुर्थोऽध्यायः ४ ११ पोथकीलक्षणम्</p>
+<p>७४६</p>
+<p>१-२ शुक्रगतरोगविज्ञानी- १२ वर्त्मशर्करा-</p>
+<p>योपक्रमः</p>
+<p>580</p>
+<p>लक्षणम्</p>
+<p>७४७</p>
+<p>३ नेत्रशुक्रगतरोगाणां १३ अशोंवर्त्मलक्षणम् ७४७</p>
+<p>नामतो निर्देशः ७४९ १४ शुष्काशोलक्षणम् ७४७</p>
+<p>४ प्रस्तार्यमेलक्षणम् ७४९ १५ अज्जननामिका-</p>
+<p>५ शुक्रामेलोहितामेणो-</p>
+<p>लक्षणम्</p>
+<p>080</p>
+<p>र्लक्षणम्</p>
+<p>580 १६ बहलवत्मेलक्षणम् ७४७</p>
+<p>६ अधिमांसजार्मस्नाय्व- १७ वर्त्मबन्धलक्षणम् ७४७</p>
+<p>र्मणोर्लक्षणम्</p>
+<p>580 १८ क्रिष्टवर्त्मलक्षणम् ७४७</p>
+<p>७ द्युक्तिकार्जुनयो- १९ वर्त्मकर्दमलक्षणम्७४७</p>
+<p>र्रुक्षणम्</p>
+<p>680 २० इयाववर्त्मलक्षणम् ७४७</p>
+<p>८ पिष्टकसिराजालयो- २१ क्रिन्नवर्त्मलक्षणम्७४७</p>
+<p>र्लक्षणम</p>
+<p>580 २२ अक्तिजनतमे-</p>
+<p>९ सिराजपिडका-बला-</p>
+<p>लक्षणम्</p>
+<p>980</p>
+<p>सकयोर्रुक्षणम् ७५० २३ वातहतवत्म-</p>
+<p>पञ्चमोऽध्यायः ५</p>
+<p>लक्षणम्</p>
+<p>580</p>
+<p>१-२ कृष्णगतरोगविज्ञानी- २४ वर्त्मार्बुदलक्षणम् ७४८</p>
+<p>योपक्रमः</p>
+<p>640 २५ निमेषलक्षणम्</p>
+<p>580</p>
+<p>३ नेत्रकृष्णगतरोगाणां २६ शोणितार्शो-</p>
+<p>नामतो निर्देशः ७५०</p>
+<p>लक्षणम्</p>
+<p>580</p>
+<p>४ सत्रणशुकलक्षणम् ७५० २७ लगणलक्षणम्</p>
+<p>986</p>
+<p>५ सवणशुक्रस्य कादा- 'े २८ बिशवर्त्मलक्षणम् ७४८</p>
+<p>चित्कं साध्यत्वं ७५० २९--३० पक्ष्मकोपलक्षणम् ७४८</p>
+<p>उत्तरतन्त्रम् ।</p>
+<p>विषयाः विषयाः</p>
+<p>पृष्ठं</p>
+<p>१० अधिमन्थानामसि- ६-७ सनणग्रकस्यासाध्य-</p>
+<p>ष्यन्दमूलकत्व-</p>
+<p>त्वलक्षणम्</p>
+<p>440</p>
+<p>642</p>
+<p>कथनम्</p>
+<p>८ अत्रणशुक्रसाध्यत्व-</p>
+<p>११ अधिमन्थानां सामा-</p>
+<p>लक्षणम्</p>
+<p>640</p>
+<p>न्यलक्षणम्</p>
+<p>642</p>
+<p>९ अक्षिपाकाल्यय-</p>
+<p>१२-१३ वाताधिमन्थ-</p>
+<p>लक्षणम्</p>
+<p>649</p>
+<p>लक्षणम्</p>
+<p>642 १० अजकाजात-</p>
+<p>१४-१५ पित्ताधिमन्थ-</p>
+<p>लक्षणम्</p>
+<p>649</p>
+<p>लक्षणम्</p>
+<p>642</p>
+<p>षष्ठोऽध्यायः ६</p>
+<p>१६-१७ श्लेष्माधिमन्थ- १-२ सर्वगतरोगविज्ञानी-</p>
+<p>लक्षणम्</p>
+<p>642</p>
+<p>योपक्रमः</p>
+<p>640</p>
+<p>१८-१९ रक्ताधिमन्थ- ३-४ सर्वगतरोगाणां ना-</p>
+<p>लक्षणम्</p>
+<p>642</p>
+<p>मतो निर्देशः</p>
+<p>640</p>
+<p>२० अधिमन्थाना</p>
+<p>५ अभिष्यन्दस्य सर्व-</p>
+<p>दृष्टिविनाशकत्वे</p>
+<p>नेत्ररोगमूलत्वम् ७५१</p>
+<p>कालावधिः</p>
+<p>७५२</p>
+<p>६ वाताभिष्यन्द-</p>
+<p>२१-२२ सशोफाशोफनेत्र-</p>
+<p>लक्षणम्</p>
+<p>649</p>
+<p>पाकलक्षणम्</p>
+<p>643</p>
+<p>७ पित्ताभिष्यन्द-</p>
+<p>२३-- २४ हताधिमन्थ-</p>
+<p>लक्षणम्</p>
+<p>649</p>
+<p>लक्षणम्</p>
+<p>540</p>
+<p>८ कफाभिष्यन्द-</p>
+<p>२५ वातपर्याय-</p>
+<p>लक्षणम्</p>
+<p>649</p>
+<p>लक्षणम्</p>
+<p>643</p>
+<p>९ रक्ताभिष्यन्द-</p>
+<p>२६ ज्ञुष्काक्षिपाक-</p>
+<p>लक्षणम्</p>
+<p>643</p>
+<p>लक्षणम्</p>
+<p>510</p>
+<p>सुश्रतसंहिताविषयानुकमः । 980</p>
+<p>विषयाः</p>
+<p>प्रष्ठ</p>
+<p>विषयाः</p>
+<p>२७ अन्यतोवात-</p>
+<p>१९ पित्तजतिमिर-</p>
+<p>लक्षणम</p>
+<p>७५३</p>
+<p>लक्षणम्</p>
+<p>644</p>
+<p>२०-२१ श्लेष्मजतिमिर-</p>
+<p>२८ अम्लाध्युषित-</p>
+<p>लक्षणम्</p>
+<p>644</p>
+<p>लक्षणम्</p>
+<p>643</p>
+<p>२२ रक्तजतिमिर-</p>
+<p>२९ सिरोत्पात-</p>
+<p>लक्षणम्</p>
+<p>644</p>
+<p>लक्षणम्</p>
+<p>હપર્</p>
+<p>३० सिराहर्षलक्षणम् ७५३</p>
+<p>२३-२४ सांनिपातिकतिमिर-</p>
+<p>लक्षणम् ७५५-७५६</p>
+<p>सप्तमोऽध्यायः ७</p>
+<p>२५-२६ परिम्लायि-</p>
+<p>१-२ दष्टिगतरोगविज्ञानी-</p>
+<p>लक्षणम्</p>
+<p>648</p>
+<p>योपक्रमः</p>
+<p>640</p>
+<p>२७ दोषमेदेन तिमिर-</p>
+<p>३-४ प्रमाणाकारखलक्षे-</p>
+<p>रागकथनम्</p>
+<p>७५६</p>
+<p>र्द्टष्टिकथनम्</p>
+<p>648</p>
+<p>५ दृष्टिगतरोगाणां</p>
+<p>२८ परिम्लायिलक्षणम्७५६</p>
+<p>संख्या</p>
+<p>२९-३३ दोषमेदेन लिज्जनाश-</p>
+<p>648</p>
+<p>६ प्रथमपटलगततिमिर-</p>
+<p>लक्षणानि</p>
+<p>340</p>
+<p>लक्षणम्</p>
+<p>३४ दुष्ट्याश्रया द्वादश</p>
+<p>648</p>
+<p>रोगा. ७-१० द्वितीयपटलगत-</p>
+<p>1040</p>
+<p>तिमिरलक्षणम् ७५४</p>
+<p>३५-३६ पित्तविदग्धदष्टि- ११-१४ तृतीयपटलगततिमिर-</p>
+<p>लक्षणम्</p>
+<p>640</p>
+<p>३७-३८ कफविदग्धहष्टि-</p>
+<p>लक्षणम् ७५४-७५५ १५-१७ चतुर्थपटलगततिमिर-</p>
+<p>640</p>
+<p>लक्षणम्</p>
+<p>544</p>
+<p>३९ धूमदर्शिलक्षणम् ७५७</p>
+<p>लक्षणम् . १८ वातजतिमिर-</p>
+<p>४० हखजाड्य-नकुला-</p>
+<p>न्ध्ययोर्रुक्षणम् ७५७</p>
+<p>लक्षणम्</p>
+<p>טעע</p>
+<p>उत्तरतन्त्रम्।</p>
+<p>989 विषयाः</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>४१ गम्भीरिका-</p>
+<p>नवमोऽध्यायः ९</p>
+<p>१-२ वाताभिष्यन्दप्रति-</p>
+<p>640</p>
+<p>लक्षणम्</p>
+<p>षेधोपक्रमः</p>
+<p>1960</p>
+<p>४२ आगन्तुतिमिर-</p>
+<p>३-४ अभिष्यन्दाऽधि-</p>
+<p>लक्षणम्</p>
+<p>640</p>
+<p>मन्थयोः सामान्य- ४३-४४ अनिमित्तलिज्ञनाश-</p>
+<p>चिकित्सा</p>
+<p>300</p>
+<p>लक्षणम् ७५७-७५८</p>
+<p>५-१३ वाताभिष्यन्दाऽधि-</p>
+<p>४५ अभिघातजलिङ्गनाश-</p>
+<p>मन्थयोर्विशेष-</p>
+<p>640</p>
+<p>लक्षणम्</p>
+<p>चिकित्सा ७६०-७६१</p>
+<p>४६ नेत्ररोगनिदानोप-</p>
+<p>१४-१६ वाताभिष्यन्दे मध-</p>
+<p>संहारः</p>
+<p>1940</p>
+<p>काद्यज्ञनम्</p>
+<p>690</p>
+<p>अष्टमोऽध्यायः ८</p>
+<p>१७-१९ अन्यतोवात-माहत-</p>
+<p>पर्ययोश्चिकित्सा ७६१ १-३ चिकित्सितप्रविभाग-</p>
+<p>२०-२४ शुष्कपाक-</p>
+<p>विज्ञानीयोपक्रमः ७५८</p>
+<p>चिकित्सा ७६१-७६२ ४-५ नेत्ररोगाणां साध्या-</p>
+<p>२५ सर्ववातजनेत्ररोगेषु</p>
+<p>साध्यविचारः</p>
+<p>1946</p>
+<p>वाताभिष्यन्द-</p>
+<p>६ छेद्या नेत्ररोगाः ७५९</p>
+<p>चिकित्सा कार्या ७६२</p>
+<p>७ लेख्या नेत्ररोगाः ७५९</p>
+<p>दशमोऽध्यायः १०</p>
+<p>८ मेद्या वेध्याश्व</p>
+<p>१-२ पित्ताभिष्यन्दप्रति-</p>
+<p>नेत्ररोगाः</p>
+<p>649</p>
+<p>षेधोपकमः</p>
+<p>530 ९-१० अशस्त्रकृत्या नेत्र-</p>
+<p>३-१२ पित्ताभिष्यन्द-</p>
+<p>649</p>
+<p>रोगाः</p>
+<p>चिकित्सा ७६२-७६३</p>
+<p>११ याप्या असाध्याश्व</p>
+<p>१३-१५ अम्लाध्युषितशुत्तयोः</p>
+<p>. श्विकित्सा, अध्य र</p>
+<p>नेत्ररोगाः ७५९-७६०</p>
+<p>सुश्रृतसंहिताविषयानुक्रमः । 988</p>
+<p>प्रष्ठं</p>
+<p>विषयाः विषयाः १६ धूमदाईांन-</p>
+<p>हर्षाणां सामान्य-</p>
+<p>श्चिकित्सा</p>
+<p>230</p>
+<p>चिकित्सा ७६६-७६७</p>
+<p>१५-१६ सिरोत्पाते विशेष- एकाद्शोऽध्यायः ११</p>
+<p>चिकित्सितम् ७६७ १-२ श्लेष्माभिष्यन्दप्रति-</p>
+<p>१७-१८ सिराहर्षे अज्ञन-</p>
+<p>षेधोपक्रमः</p>
+<p>७६४</p>
+<p>योगः</p>
+<p>७६७ ३-९ श्लेष्मजाभिष्यन्दाधि-</p>
+<p>१९-२३ अर्जुन-</p>
+<p>मन्थयोश्विकित्सा ७६४</p>
+<p>चिकित्सा ७६७-७६८ १०-१२ बलासप्रथिते अज्ज-</p>
+<p>२४-२६ अर्जुने लेख्या-</p>
+<p>नयोगः ७६४-७६५</p>
+<p>जनम्</p>
+<p>530 १३-१४ पिष्टके अज्ञ-</p>
+<p>२७-३५ सवणशुक-</p>
+<p>नयोगः</p>
+<p>430</p>
+<p>चिकित्सा ७६८-७६९ १५ प्रक्तिन्नवत्मीनि अञ्ज-</p>
+<p>३६-३७ अजकाजात-</p>
+<p>नयोगः</p>
+<p>564</p>
+<p>चिकित्सा</p>
+<p>589 १६-१७ नेत्रकण्डू-</p>
+<p>३८-४४ नेत्रपाक-</p>
+<p>चिकित्सा</p>
+<p>549</p>
+<p>चिकित्सा</p>
+<p>683 १८ बलासप्रथितपिष्टक-</p>
+<p>४५-४६ पूयालसक-</p>
+<p>प्रक्तिन्नवर्त्मसु श्लेष्मा-</p>
+<p>चिकित्सा ७६९-७७०</p>
+<p>भिष्यन्दचिकित्सा-</p>
+<p>४७-४९ प्रक्तिज्ञवत्म-</p>
+<p>तिदेश. ७६५</p>
+<p>चिकित्सा</p>
+<p>000 द्वादशोऽध्यायः १२<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">1</a></sup></p>
+<p>उत्तरतन्त्रम् ।</p>
+<p>983 विषया:</p>
+<p>प्रष्टं</p>
+<p>विषयाः त्रयोदशोऽध्यायः १३</p>
+<p>५ लगणे भेदन- १-२ लेख्यरोगप्रतिषेधो-</p>
+<p>विधिः</p>
+<p>500</p>
+<p>६ अजननामिकायां</p>
+<p>पक्रमः</p>
+<p>000 ३-८ वर्त्मलेखनविधिः ७७१</p>
+<p>भेदनविधिः</p>
+<p>500</p>
+<p>९ सम्यग्लिखितस्य</p>
+<p>७ अभिन्नाजननामि-</p>
+<p>वर्त्मनो लक्षणम् ७७१</p>
+<p>काचिकित्सा</p>
+<p>500 १०-१२ दुर्लिखितस्य</p>
+<p>८ कृमिम्रन्थि-</p>
+<p>वर्त्मनो लक्षणम् ७७१</p>
+<p>चिकित्सा</p>
+<p>६७७ १३ अतिलिखित-</p>
+<p>९ उपनाहचिकित्सा ७७३</p>
+<p>वर्त्मनो लक्षणम ७७२</p>
+<p>१०-११ पञ्चस भेचरोगेष १४ अवस्थाविशेषे प्र-</p>
+<p>सामान्यविधिः</p>
+<p>500</p>
+<p>च्छानपूर्वकं</p>
+<p>पञ्चदशोऽध्यायः १५</p>
+<p>लेखनम्</p>
+<p>500</p>
+<p>१-२ छेद्यरोगप्रति- १५ रयावकर्दमवत्मनो.</p>
+<p>षेधोपऋम. ७७३</p>
+<p>समलेखनोपदेशः ७७२</p>
+<p>३ छेदनस्य प्राक्तर्म ७७४ १६ कुत्रचिच्छेदनपूर्वकं</p>
+<p>४-१० अर्मणरछेदनविधि ७७४</p>
+<p>लेखनम्</p>
+<p>७७२</p>
+<p>११-१३ छेदनानन्तरं प्रति- १७-१८ कचिद्धेदनपूर्वकं</p>
+<p>सारणविधिः</p>
+<p>800</p>
+<p>लेखनम</p>
+<p>500</p>
+<p>१४-१५ आवस्थिकशूल- चतुर्द्शोऽध्यायः १४</p>
+<p>चिकित्सा</p>
+<p>400 १-२ मेचरोगप्रतिषेधो-</p>
+<p>१६ अर्ममेदचिकित्सा ७५५</p>
+<p>पक्रमः</p>
+<p>१७ शुक्रचिकित्साया</p>
+<p>500 ३-४ मेदने सामान्यो</p>
+<p>अर्मण्यप्यतिदेश ७७५</p>
+<p>विधिः</p>
+<p>१८ छेदनाई मर्म</p>
+<p>७७२</p>
+<p>900</p>
+<p>सुश्रतसंहिताविषयानुकमः । 988</p>
+<p>प्रष्ठं विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः १९ सम्यविछन्नस्यामणो</p>
+<p>९ पक्ष्मोपरोधचिकि-</p>
+<p>त्सितोपसंहारः ७७७</p>
+<p>लक्षणम</p>
+<p>400 २० सिराजालच्छेदन-</p>
+<p>सप्तदशोऽध्यायः १७</p>
+<p>विधिः</p>
+<p>१-२ दृष्टिगतरोगप्रति-</p>
+<p>७७५</p>
+<p>षेधोपक्रमः २१ सिराजपिडकाच्छे-</p>
+<p>000</p>
+<p>दनविधिः ७७५</p>
+<p>३ दृष्टिगतरोगाणां सा- २२ सिराजालसिराजपिड-</p>
+<p>ध्यासाध्यत्व-</p>
+<p>विचारः</p>
+<p>कयोः प्रति-</p>
+<p>200</p>
+<p>४-५ पित्तविदग्धदष्टि-</p>
+<p>सारणम् ७७५</p>
+<p>चिकित्सा</p>
+<p>200 २३-२४ पर्वणिकाच्छेदन-</p>
+<p>६-७ पित्तविदग्धदृष्टौ</p>
+<p>विधिः</p>
+<p>400</p>
+<p>चत्वारोऽजन- २५-२८ अर्मणि लेखनीय-</p>
+<p>योगाः</p>
+<p>चुर्णानि ७७५-७७६</p>
+<p>996 २९-३३ वत्मीर्शआदीनां</p>
+<p>८-११ दिनरात्र्यन्धयो-</p>
+<p>रज्जनयोगाः</p>
+<p>996</p>
+<p>छेदनविधिः ७७६</p>
+<p>१२-१४ दिवान्ध्ये चूर्णा- षोडशोऽध्यायः १६</p>
+<p>जनम्</p>
+<p>300 १-२ पक्ष्मकोपप्रतिषे-</p>
+<p>१५ दिवान्ध्ये कल्का-</p>
+<p>धोपक्रमः ७७६</p>
+<p>जनम</p>
+<p>200 ३-६ पक्ष्मकोपे शस्त्रकर्म-</p>
+<p>१६-१८ नक्तान्ध्ये वर्खजन-</p>
+<p>योगाः</p>
+<p>विधिः ७७७</p>
+<p>200</p>
+<p>,, रसकिया-</p>
+<p>अमिक्षार-</p>
+<p>95-22</p>
+<p>विधिः ७७७</p>
+<p>जनम्</p>
+<p>200</p>
+<p>,, यक्तयोगाः</p>
+<p>प्रतिसारण-</p>
+<p>23-26</p>
+<p>વિધિ: ૭૭૭</p>
+<p>1009-460 विषयाः प्रष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं २७ दिवान्ध्ये गुटिका- ४८-५१ तिमिरे आहार- जनम ७७९-७८०</p>
+<p>विधिः</p>
+<p>665 २८ याप्यतिमिर-</p>
+<p>५२ रागप्राप्ते तिमिरे चिकित्सा 020</p>
+<p>सिरामोक्षनिषेधः ७८२ २९-३० वाततिमिर-</p>
+<p>५३ तिमिरस्य साध्यासा- चिकित्सा 020</p>
+<p>ध्यविचारः</p>
+<p>530 ३१ तिमिरे त्रिफला-</p>
+<p>५४ याप्यतिसिर- प्रयोगः 020</p>
+<p>चिकित्सा</p>
+<p>362 ३२-३४ तिमिरे दोषमेदेन ५५-६० श्हेेब्मिके लिङ्गनाशे नस्ययोगाः 920</p>
+<p>शस्त्रकर्म-<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">2</a></sup><sup id="fnref:p198-2"><a class="footnote-ref" href="#fn:p198-2">3</a></sup><sup id="fnref:p198-3"><a class="footnote-ref" href="#fn:p198-3">4</a></sup> 986</p>
+<p>सुश्रतसंहिताविषयानुकमः ।</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>८१ निर्लिखितस्यापि</p>
+<p>१७ तर्पणविषयः</p>
+<p>966</p>
+<p>दोषस्य पुनरावृत्ति-</p>
+<p>१८ तर्पणाविषयः</p>
+<p>520</p>
+<p>कारणम्</p>
+<p>664</p>
+<p>१९ पुटपाकस्य विषया-</p>
+<p>८२ दुष्टशलाकाजनि-</p>
+<p>विषयौ</p>
+<p>220</p>
+<p>तन्यापदः</p>
+<p>420</p>
+<p>२०-२१ पुटंपाकस्यावस्थिकः &lt;३-८४ शस्त्रकर्मयोग्यशला-</p>
+<p>कालः</p>
+<p>966</p>
+<p>काकथनम्</p>
+<p>924</p>
+<p>२२ त्रिविधपुटपाक- ८५-८६ दुष्टव्यधाहाराचारजा</p>
+<p>विषयाः</p>
+<p>966</p>
+<p>व्यापदः</p>
+<p>664</p>
+<p>२३ लेहनपुटपाक- ८७-९५ तासां</p>
+<p>विधिः</p>
+<p>920</p>
+<p>चिकित्सा ७८५-७८६</p>
+<p>२४-२५ लेखनपुटपाक- ९६-१०० अवधिष्टदोषप्रसाद-</p>
+<p>विधिः</p>
+<p>नार्थमजनम् ७८६</p>
+<p>968</p>
+<p>२६ रोपणपुटपाक-</p>
+<p>अष्टादशोऽध्यायः १८</p>
+<p>विधि.</p>
+<p>969</p>
+<p>१-४ कियाकल्पोपक्रमः ७८७</p>
+<p>२७ स्नेहनलेहनयोः ५-११ नेत्रे तर्पणविधिः ७८७</p>
+<p>पूर्वकर्म</p>
+<p>928 १२-१३ सम्यक्त प्तनेत्र-</p>
+<p>२८ तर्पणपुटपाकयोः</p>
+<p>लक्षणम् ७८७-७८८</p>
+<p>परिहारकालः ७८९<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">5</a></sup><sup id="fnref:p199-2"><a class="footnote-ref" href="#fn:p199-2">6</a></sup><sup id="fnref:p199-3"><a class="footnote-ref" href="#fn:p199-3">7</a></sup><sup id="fnref:p199-4"><a class="footnote-ref" href="#fn:p199-4">8</a></sup></p>
+<p>उत्तरतन्त्रम् । 'विषयाः</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>५३ लेखनाजनविधा- ३२ पुटपाकस्य अति-</p>
+<p>1089</p>
+<p>नम्</p>
+<p>योगहीन-</p>
+<p>५४ छेखनाजनगुणः</p>
+<p>489</p>
+<p>योगयोर्लक्षणम् ७८९</p>
+<p>५५ रोपणाजन- ३३-३८ पुटपाक-</p>
+<p>विधानम्</p>
+<p>विधिः</p>
+<p>069-090</p>
+<p>५६ प्रसादनाजन- ३९-४० तर्पणपुटपाकयो-</p>
+<p>विधानम्</p>
+<p>490</p>
+<p>र्ब्यापदः</p>
+<p>490</p>
+<p>५७ पूर्वोक्ताज्जनानां *४१ तर्पणपुटपाकयो-</p>
+<p>प्रयोगकालः</p>
+<p>489</p>
+<p>र्गुणाः</p>
+<p>490</p>
+<p>५८ गुटिकारसचूर्णभेदेन ं४२ तयोर्व्याप-</p>
+<p>त्रैविध्यम्</p>
+<p>089</p>
+<p>चिकित्सा</p>
+<p>090</p>
+<p>५९ गुटिकाज्जन- ४३ तर्पणपुटपाकयोः</p>
+<p>प्रमाणम्</p>
+<p>490</p>
+<p>पूर्वकर्म पश्चात्कर्म</p>
+<p>६० रसकियाजनचूर्णा-</p>
+<p>090</p>
+<p>ज्जनयो. प्रमाणम् ७९२ ४४ आश्वोतनसेकयो-</p>
+<p>६१ अज्ञनस्थांपनाहे-</p>
+<p>र्गुणाः</p>
+<p>690</p>
+<p>पात्राणि</p>
+<p>692 ४५ आश्वयोतने बिन्दु-</p>
+<p>६२-६३ अजनशलाका-</p>
+<p>संख्या</p>
+<p>490</p>
+<p>कृतिः</p>
+<p>692 ४६ परिषेकधारण-</p>
+<p>६४-६५ अज्जनविधिः</p>
+<p>692</p>
+<p>काल.</p>
+<p>490</p>
+<p>६६ अकालप्रक्षा- ४७ आश्वयोतनसेकयोः</p>
+<p>लनदोषाः</p>
+<p>692</p>
+<p>प्रयोगकाल.</p>
+<p>६७ प्रक्षालनाईमक्षि</p>
+<p>190</p>
+<p>580</p>
+<p>६८-६९ अजनानहाः ४८-५० शिरोबस्तिविधिः ७९१</p>
+<p>७९३ ५१-५२ अज्जनभेदाः</p>
+<p>७०-७३ अज्जनवैगुण्ये</p>
+<p>490</p>
+<p>व्यापदः ७९२-७९३</p>
+<p>কান্তপ্থ,</p>
+<p>सुश्रृतसंहिताविषयानुकमः । 986 विषयाः</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>९४-९७ भदोदयाजनम् ७९५ ७४ अजनव्यापदां</p>
+<p>चिकित्सा</p>
+<p>९८-९९ तगराद्यझनं</p>
+<p>520</p>
+<p>084 ७५ लेखनाज्जनस्य सम-</p>
+<p>१००-१०२ मनःश्विलाद्यज्ञ-</p>
+<p>योगलक्षणम् ७९३</p>
+<p>490</p>
+<p>अतियोग-</p>
+<p>१०३-१०४ कांस्यायजनम्७९५</p>
+<p>लक्षणम् ७९३</p>
+<p>१०५-१०६ पथ्याद्यज्ञनम् ७९६</p>
+<p>अतियोग-</p>
+<p>एकोनविंशतितमोऽ-</p>
+<p>प्रतिकारः ७९३</p>
+<p>ध्यायः १९</p>
+<p>हीनयोगल-</p>
+<p>क्षणं तत्प्रती-</p>
+<p>१-२ नयनाभिधातप्रतिषे-</p>
+<p>कारश्व ७९३</p>
+<p>धोपक्रमः</p>
+<p>320 ७९ प्रसादनाजनस्य</p>
+<p>३-५ नयनाभिघाते सामा-</p>
+<p>समयोग-</p>
+<p>न्यचिकित्सा</p>
+<p>320</p>
+<p>लक्षणं ७९३</p>
+<p>६ नयनाभिघातस्य</p>
+<p>,, अतियोगलक्षणं</p>
+<p>साध्यासाध्यत्व-</p>
+<p>तचिकित्सा</p>
+<p>विचारः</p>
+<p>690</p>
+<p>683</p>
+<p>७ अतिप्रविष्टनयन- ८१ रोपणाज्जनस्य समयो-</p>
+<p>चिकित्सा</p>
+<p>090</p>
+<p>गातियोगलक्षणम् ७९३<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">9</a></sup><sup id="fnref:p201-2"><a class="footnote-ref" href="#fn:p201-2">10</a></sup><sup id="fnref:p201-3"><a class="footnote-ref" href="#fn:p201-3">11</a></sup><sup id="fnref:p201-4"><a class="footnote-ref" href="#fn:p201-4">12</a></sup></p>
+<p>उत्तरतन्त्रम् । विषयाः</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>प्रष्ठं १७-२० नेत्रचिकित्सितोप-</p>
+<p>एकविंशतितमोऽ-</p>
+<p>संहार: ७९८-७९९</p>
+<p>ध्यायः २१ विंशतितमोऽध्यायः २०</p>
+<p>१-२ कर्णगतरोगप्रतिषेधो- १-२ कर्णगतरोगविज्ञानी-</p>
+<p>पक्रमः</p>
+<p>609</p>
+<p>योपक्रमः ७९९</p>
+<p>३ कर्णरोगे सामान्य- ३-५ कर्णरोगाणां नामतो</p>
+<p>चिकित्सा ८०१</p>
+<p>निर्देश:</p>
+<p>390</p>
+<p>४-५ कर्णशूल-प्रणाद-बा-</p>
+<p>६ कर्णशूललक्षणम् ७९९</p>
+<p>धिर्य-क्षेवेडानां सामा-</p>
+<p>७ कर्णप्रणादलक्षणम् ७९९</p>
+<p>न्यचिकित्सा</p>
+<p>609</p>
+<p>८ बाधिर्यलक्षणम ७९९</p>
+<p>६- ) कर्णशले नाडी-</p>
+<p>९ कर्णक्ष्वेडलक्षणम् ८००</p>
+<p>खेदः ८०१</p>
+<p>१० कर्णसंस्राव-</p>
+<p>,, पिण्डस्वेदः ८०१</p>
+<p>९-१० ,, स्नेहसेदः ८०१</p>
+<p>लक्षणम्</p>
+<p>600</p>
+<p>११ कर्णकण्डु-कर्णग्रथक-</p>
+<p>११ कर्णस्वेदस्य पश्चा-</p>
+<p>योर्रुक्षणम्</p>
+<p>त्कर्म</p>
+<p>603</p>
+<p>600</p>
+<p>१२ कर्णरोगे बला-</p>
+<p>१२ कर्णप्रतिनाह-</p>
+<p>लक्षणम्</p>
+<p>तैलम्</p>
+<p>600</p>
+<p>603</p>
+<p>१३ कृमिकर्णक-</p>
+<p>१३-१९ कतिपये कर्णपूरण-</p>
+<p>योगाः</p>
+<p>लक्षणम्</p>
+<p>600</p>
+<p>602</p>
+<p>१४ कर्णविद्रधि-</p>
+<p>२०-२२ कर्णरोगे दीपिका-</p>
+<p>लक्षणम्</p>
+<p>600</p>
+<p>तैलम्</p>
+<p>602</p>
+<p>१५ कर्णपाकपूतीकर्ण-</p>
+<p>,, कतिपये</p>
+<p>२३–२८</p>
+<p>योर्लक्षणम् ८००</p>
+<p>योगाः</p>
+<p>603</p>
+<p>१६ कर्णगतान्यरोग-</p>
+<p>२९-३० पित्तजकर्णशूले विशे-</p>
+<p>लक्षणातिदेशा. ८००</p>
+<p>षचिकित्सितं</p>
+<p>603 940</p>
+<p>सुश्रतसंहिताविषयानुक्रमः ।</p>
+<p>विषयाः</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>प्रष्ठं ३१-३३ श्ळेष्मजकर्णशुले विशे-</p>
+<p>द्वाविंशतितमोऽध्यायः २२</p>
+<p>षचिकित्सितं</p>
+<p>603</p>
+<p>१-२' नासागतरोगविज्ञानी- ३४-३८ बाधिर्ये कतिपये</p>
+<p>योपक्रमः</p>
+<p>205</p>
+<p>योगाः</p>
+<p>608</p>
+<p>३-५ नासारोगाणां नामतो ३९-४१ कर्णस्राव-पूतिकर्ण-</p>
+<p>निर्देशः</p>
+<p>205</p>
+<p>किमिकर्णकेषु सामा-</p>
+<p>६-७ अपीनसलक्षणम् ८०७</p>
+<p>न्यचिकित्सा</p>
+<p>८ पूतिनस्यलक्षणम् ८०७</p>
+<p>608</p>
+<p>९ नासापाकलक्षणेम् ८०७ ४२-४८ कर्णसावे कतिपये</p>
+<p>१० पूयरक्तलक्षणम्</p>
+<p>600</p>
+<p>कर्णपूरणयोगाः</p>
+<p>११-१२ क्षवथुलक्षणम् '</p>
+<p>608-604</p>
+<p>600 ४९-५० प्तिकर्णचिकित्सा ८०५</p>
+<p>१३ अंशथुलक्षणम् ८०७</p>
+<p>५१ क्रिमिकर्ण-</p>
+<p>१४ दीप्तलक्षणम्</p>
+<p>600</p>
+<p>चिकित्सा</p>
+<p>े१५ नासाप्रतीनाह-</p>
+<p>604 ५२-५३ किमिकृतदौर्गन्ध्य-</p>
+<p>लक्षणम्</p>
+<p>600</p>
+<p>१६ नासासावलक्षणम् ८०८</p>
+<p>चिकित्सा</p>
+<p>604</p>
+<p>१७ नासाशोषलक्षणम् ८०८</p>
+<p>५४ कर्णक्ष्वेड-</p>
+<p>१८-२१ अनुक्तरोगलवणाति-</p>
+<p>चिकित्सा</p>
+<p>604</p>
+<p>देशः</p>
+<p>५५ कर्णगूश्वचिकित्सा ८०५</p>
+<p>606</p>
+<p>त्रयोविंशतितमोऽ-</p>
+<p>५६ कर्णकण्डुचिकित्सा८०६</p>
+<p>ध्यायः २३</p>
+<p>५७ कर्णप्रतिनाह-</p>
+<p>चिकित्सा</p>
+<p>१-२ नासागतरोगप्रतिषे-</p>
+<p>205</p>
+<p>५८ कर्णपाकचिकित्सा८०६</p>
+<p>धोपक्रम•</p>
+<p>606</p>
+<p>३-४ पीनस-पूतिनस्ययो-</p>
+<p>„५९ कर्णगतकीटादि-</p>
+<p>चिकित्सा 🕖</p>
+<p>श्चिकित्सा.</p>
+<p>608</p>
+<p>606</p>
+<p>949 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>१४-१५ दुष्टंप्रतिश्याय-</p>
+<p>५ नासापाक-</p>
+<p>चिकित्सा</p>
+<p>लक्षणम्</p>
+<p>603</p>
+<p>699</p>
+<p>६ पूयरक्तचिकित्सा ८०९</p>
+<p>१६-१७ प्रतिश्यायोपद्रवाः ८११</p>
+<p>७ क्षवधु-भ्रंशथ्वो-</p>
+<p>१८ प्रतिश्यायानां सामा-</p>
+<p>श्चिकित्सा</p>
+<p>605</p>
+<p>न्यचिकित्सितम् ८११</p>
+<p>८ दीप्तचिकित्सा</p>
+<p>605</p>
+<p>१९ नवप्रतिश्याये</p>
+<p>९ नासानाह-</p>
+<p>पाचनम्</p>
+<p>699</p>
+<p>चिकित्सा</p>
+<p>603</p>
+<p>२० पकप्रतिश्यायस्य</p>
+<p>१० नासास्नाव-</p>
+<p>निर्हरणम्</p>
+<p>699</p>
+<p>चिकित्सा</p>
+<p>603</p>
+<p>२१ पक्तप्रतिश्याये ११-१२ नासाशोष-</p>
+<p>सेव्यानि</p>
+<p>699</p>
+<p>चिकित्सा</p>
+<p>609</p>
+<p>२२ प्रतिश्याये चतुर्विंशतितमोऽध्यायः२४</p>
+<p>वर्ज्यानि</p>
+<p>699</p>
+<p>२३-२४ पकप्रतिश्याये १-२ प्रतिश्यायप्रतिषे-</p>
+<p>वमनम् ८११-८१२</p>
+<p>धोपक्रमः</p>
+<p>690</p>
+<p>२५ वातिकप्रतिइयाय-</p>
+<p>३ प्रतिश्याय-</p>
+<p>चिकित्सा</p>
+<p>निदानम्</p>
+<p>692</p>
+<p>690</p>
+<p>४ प्रतिश्यायसं-</p>
+<p>२६-२९ पैत्तिकरक्तोत्थप्रति-</p>
+<p>इयायचिकित्सा ८१२</p>
+<p>সামি:</p>
+<p>690</p>
+<p>५ प्रतिश्यायपूर्व-</p>
+<p>३०-३३ कफजप्रतिश्याय-</p>
+<p>रूपम्</p>
+<p>चिकित्सा</p>
+<p>690</p>
+<p>692</p>
+<p>३४-३५ सांनिपातिकप्रति- ६-१३ प्रतिश्यायस्य दोष-</p>
+<p>इयायचिकित्सा</p>
+<p>भेदेन लक्षणानि</p>
+<p>492-693</p>
+<p>690-699</p>
+<p>सुश्रृतसंहिताविषयानुकमः । 942</p>
+<p>विषयाः</p>
+<p>प्रष्टं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं ३६-३७ प्रतिश्याये मुस्तादि-</p>
+<p>११-१२ सर्यावर्तलक्षणम् ८१४</p>
+<p>योगः</p>
+<p>693</p>
+<p>१३-१४ अनन्तवात- ३८-४१ प्रतिश्याये दशक्षीरं</p>
+<p>लक्षणम्</p>
+<p>694</p>
+<p>१५ अर्धावमेद-</p>
+<p>ग्टतम्</p>
+<p>693</p>
+<p>४२ प्रतिइयाये किमिन्नो</p>
+<p>लक्षणम्</p>
+<p>694</p>
+<p>विधिः</p>
+<p>693</p>
+<p>१६-१८ शङ्क कलक्षणम् ८१५</p>
+<p>षड्विंशतितमोऽध्यायः २६ पञ्चविंदातितमोऽध्यायः२५</p>
+<p>१-२ शिरोरोगविज्ञानी-</p>
+<p>१-२ शिरोरोगप्रतिषेधोप-</p>
+<p>योपक्रमः</p>
+<p>कमः</p>
+<p>694</p>
+<p>३-११ वातिकद्वीरोरोग-</p>
+<p>३-४ बिरोरोगाणां नामतो</p>
+<p>चिकित्सा ८१५-८१६</p>
+<p>निर्देशः</p>
+<p>५ वातिकविरोरोग-</p>
+<p>१२-१७ पित्तरक्तजञिरोरोग-</p>
+<p>योश्चिकित्सा</p>
+<p>लक्षणम्</p>
+<p>६ पैत्तिकबिरोरोग-</p>
+<p>695-690</p>
+<p>लक्षणम् ८१४</p>
+<p>१८-२३ कफजजिरोरोग-</p>
+<p>७ कफजबिरोरोग-</p>
+<p>चिकित्सा</p>
+<p>690</p>
+<p>लक्षणम् ८१४</p>
+<p>२४ सान्निपातिकविरो-</p>
+<p>८ सांनिपातिकरक्तज-</p>
+<p>रोगचिकित्सा ८१७</p>
+<p>शिरोरोगयो-<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">13</a></sup><sup id="fnref:p205-2"><a class="footnote-ref" href="#fn:p205-2">14</a></sup><sup id="fnref:p205-3"><a class="footnote-ref" href="#fn:p205-3">15</a></sup><sup id="fnref:p205-4"><a class="footnote-ref" href="#fn:p205-4">16</a></sup></p>
+<p>उत्तरतन्त्रम् ।</p>
+<p>943</p>
+<p>विषयाः</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>प्रष्ठं ३१-३५ अर्धावमेदक-</p>
+<p>११ रेवतीप्रहाते-</p>
+<p>चिकित्सा</p>
+<p>लक्षणम्</p>
+<p>629</p>
+<p>696</p>
+<p>१२ पूतनाग्रहार्त- ३६-३७ अनन्तवात-</p>
+<p>लक्षणम्</p>
+<p>629</p>
+<p>चिकित्सा</p>
+<p>696</p>
+<p>१३ अन्धपूतनार्त- ३८-४३ राज्ञक-</p>
+<p>लक्षणम्</p>
+<p>629</p>
+<p>चिकित्सा ८१८-८१९</p>
+<p>१४ शीतपूतनार्त- ४४-४६ शालाक्यतन्त्रोप-</p>
+<p>लक्षणम्</p>
+<p>623</p>
+<p>संहारः</p>
+<p>699</p>
+<p>१५ 'मुखमण्डिकार्त- मप्तविंशतितमोऽध्यायः२७</p>
+<p>लक्षणम् ८२१-८२२</p>
+<p>१-३ नवप्रहाकृतिविज्ञानी-</p>
+<p>१६ नैगमेषार्तलक्षणम्८२२</p>
+<p>योपक्रमः ८१९-८२०</p>
+<p>१७ असाध्यग्रहार्त-</p>
+<p>४-५ बालग्रहाणां नामतो</p>
+<p>लक्षणम्</p>
+<p>८२२</p>
+<p>निर्देशः</p>
+<p>१८-२१ साध्यग्रहार्त-</p>
+<p>620</p>
+<p>चिकित्सा</p>
+<p>६ प्रहाणां बालावेशे</p>
+<p>622</p>
+<p>हेतुः</p>
+<p>अष्टाविंशतितमोऽ-</p>
+<p>620<sup id="fnref:p206-1"><a class="footnote-ref" href="#fn:p206-1">17</a></sup><sup id="fnref:p206-2"><a class="footnote-ref" href="#fn:p206-2">18</a></sup><sup id="fnref:p206-3"><a class="footnote-ref" href="#fn:p206-3">19</a></sup><sup id="fnref:p206-4"><a class="footnote-ref" href="#fn:p206-4">20</a></sup><sup id="fnref:p206-5"><a class="footnote-ref" href="#fn:p206-5">21</a></sup></p>
+<p>सुश्रतसंहिताविषयानुकमः । 948</p>
+<p>पृष्ठं</p>
+<p>पृष्ठं</p>
+<p>विषयाः विषयाः</p>
+<p>४-५ शकुनिप्रहार्ते अभ्यजन-</p>
+<p>७ स्कन्दग्रहे धारण-</p>
+<p>तैलप्रदेहौँ ८२५</p>
+<p>द्रव्याणि</p>
+<p>623</p>
+<p>,, बलिः ८२३</p>
+<p>,, धूपनं धारणी-</p>
+<p>,, स्नानम् ८२३</p>
+<p>यानि च ८२५</p>
+<p>„ रक्षाविधानम्</p>
+<p>,, बलिः 90-98</p>
+<p>624</p>
+<p>623-628</p>
+<p>,, स्नानम् ८२५</p>
+<p>पूजा</p>
+<p>624 एकोनत्रिंशत्तमोऽ-</p>
+<p>,, रक्षाविधानं ८२६</p>
+<p>90-99</p>
+<p>ध्यायः २९</p>
+<p>एकत्रिंशत्तमोऽध्यायः ३१ १-२ स्कन्दापंस्मारप्रति-</p>
+<p>१-२ रेवतीप्रतिषेधो-</p>
+<p>षेधोपक्रमः</p>
+<p>628</p>
+<p>पक्रमः</p>
+<p>628</p>
+<p>३ स्कन्दापस्मारार्ते</p>
+<p>३ रेवतीमहातें</p>
+<p>परिषेकः ८२४</p>
+<p>सेचनम् ८२६</p>
+<p>४ ,, तैलघृते</p>
+<p>628 ५-६ ,, उत्सादन-</p>
+<p>,, अभ्यज्ञनं</p>
+<p>धपने ८२४</p>
+<p>तैलम्</p>
+<p>625 ७-८ स्कन्दापसारातें बलिः</p>
+<p>,, पानार्थं</p>
+<p>स्नानं च८२४-८२५</p>
+<p>घृतम्</p>
+<p>625</p>
+<p>९ ,, रक्षाविधानम् ८२५</p>
+<p>,, धूपनम् ८२६</p>
+<p>„धारणीयानि८२७ त्रिंशत्तमोऽध्यायः ३०</p>
+<p>,, बलिः</p>
+<p>630 १-२ शकुनिप्रतिषेधो-</p>
+<p>,, स्नानम्</p>
+<p>620</p>
+<p>पक्रमः</p>
+<p>624</p>
+<p>३ शकुनिमहातें</p>
+<p>,, रक्षावि-</p>
+<p>90-99</p>
+<p>परिषेकः</p>
+<p>624</p>
+<p>धानम्</p>
+<p>634</p>
+<p>उत्तरतन्त्रम् । विषयाः</p>
+<p>विषयाः</p>
+<p>पृष्ठं द्वात्रिंशत्तमोऽध्यायः ३२</p>
+<p>८ अन्धपूतनातें</p>
+<p>स्नानम् ८२९ १-२ पूतनाप्रतिषेधो-</p>
+<p>,, रक्षाविधानम्८२९</p>
+<p>पक्रमः</p>
+<p>620</p>
+<p>३ पूतनाग्रहार्ते परि-</p>
+<p>चतुस्त्रिंशत्तमोऽध्यायः ३४</p>
+<p>षेचनम् ८२७</p>
+<p>१-२ शीतपूतनाप्रतिषे-</p>
+<p>,, अभ्यजनम्</p>
+<p>धोपक्रमः</p>
+<p>629</p>
+<p>तैलम्</p>
+<p>८२७</p>
+<p>३ श्रीतपूतनातें</p>
+<p>परिषेकः</p>
+<p>,, घृतम्</p>
+<p>220</p>
+<p>625</p>
+<p>,, तैलं</p>
+<p>625</p>
+<p>,, धूपनम् ८२८</p>
+<p>घृतं</p>
+<p>बलिः</p>
+<p>625</p>
+<p>626</p>
+<p>630</p>
+<p>,, धूपः</p>
+<p>,, स्नानम्</p>
+<p>626</p>
+<p>७-८ ,, बलिः</p>
+<p>,, रक्षावि- 90-99</p>
+<p>स्नानं च</p>
+<p>630</p>
+<p>धानम</p>
+<p>626</p>
+<p>रक्षाविधानम्८३० व्यस्त्रिशत्तमोऽध्यायः ३३</p>
+<p>पञ्चत्रिंशत्तमोऽध्यायः ३५ १-२ अन्धपूतनाप्रतिषे-</p>
+<p>१-२ मुखमण्डिकाप्रति-</p>
+<p>धोपक्रमः</p>
+<p>626</p>
+<p>षेधोपक्रमः ८३०</p>
+<p>३ अन्धपूतनार्ते परिषे-</p>
+<p>३ मुखमण्डिकार्ते परि-</p>
+<p>636</p>
+<p>चनम्</p>
+<p>षेचनम् ८३० ३-४ अन्धपूतनार्ते तैलं</p>
+<p>„तैलम् ८३०</p>
+<p>घृतं च ८२८</p>
+<p>घृतम् ८३•</p>
+<p>,, प्रदेहः</p>
+<p>225</p>
+<p>,, धूपः ८३०</p>
+<p>,, बलिः स्नानं</p>
+<p>„धूपनम् ८२९</p>
+<p>,, बलि: ८२९</p>
+<p>639</p>
+<p>सुश्र तसंहिताविषयानुकमः । 948 विषयाः</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>९ मुखमण्डिकार्ते रक्षा-</p>
+<p>३-५ योनिरोग-</p>
+<p>विधानम्</p>
+<p>639</p>
+<p>निदानम् ८३४-८३५ षट्रत्रिंशत्तमोऽध्यायः ३६</p>
+<p>६-८ दोषमेदेन योनि- १-२ नैगमेषप्रतिषेधो-</p>
+<p>रोगसंख्या ८३५</p>
+<p>पक्रमः</p>
+<p>639</p>
+<p>९-११ वातजयोनिरोगाणां</p>
+<p>३ नैगमेषार्ते</p>
+<p>लक्षणानि</p>
+<p>234</p>
+<p>परिषेकः ८३१</p>
+<p>१२-१४ पित्तजयोनिरोगाणां</p>
+<p>„ तैलम्</p>
+<p>639</p>
+<p>लक्षणानि</p>
+<p>634</p>
+<p>,, घृतम्</p>
+<p>639</p>
+<p>१५-१७ कफजयोनि रोगाणां</p>
+<p>,, धारणीयानि८३१</p>
+<p>लक्षणानि ८३६</p>
+<p>,, धूपः ८३२</p>
+<p>१८-२० सांनिपातिकयोनि-</p>
+<p>बलिः स्नानं</p>
+<p>रोगाणां 9-90</p>
+<p>८३२</p>
+<p>लक्षणानि</p>
+<p>235</p>
+<p>रक्षावि-</p>
+<p>२१-२३ वातजयोनिरोग-</p>
+<p>चिकित्सा</p>
+<p>धानम्</p>
+<p>८३२</p>
+<p>635 सप्तत्रिंशत्तमोऽध्यायः३७</p>
+<p>२४-२६ पित्तजयोनिरोग- १-२ महोत्पत्त्यध्या-</p>
+<p>चिकित्सा ८३६-८३७</p>
+<p>२७-३० कफजयोनिरोग-</p>
+<p>योपत्रमः</p>
+<p>८३२</p>
+<p>चिकित्सा ३-१६ नवबालप्रहाणामुत्प-</p>
+<p>630</p>
+<p>त्तिवर्णनम् ८३२-८३३</p>
+<p>३१-३२ कौमारतन्त्रोप- १७-२२ किंभूतान् बालान्</p>
+<p>संहारः</p>
+<p>630</p>
+<p>प्रहा आविशन्ति2८३४</p>
+<p>एकोनचत्वारिंशत्तमोऽ· अष्टत्रिंशत्तमोऽध्यायः ३८</p>
+<p>ध्यायः ३९</p>
+<p>१-२ योनिव्यापतप्रतिषे-</p>
+<p>१-२ ज्वरप्रतिषेधो-</p>
+<p>धोपक्रसः</p>
+<p>638</p>
+<p>पक्रमः</p>
+<p>636</p>
+<p>940</p>
+<p>उत्तरतन्त्रम् ।</p>
+<p>विषयाः</p>
+<p>विषयाः</p>
+<p>ि प्रष्ठं</p>
+<p>पृष्ठं</p>
+<p>४८-४९ वातश्ठेष्मज्वर-</p>
+<p>३-७ कायचिकित्सो-</p>
+<p>पक्रमः</p>
+<p>लक्षणम्</p>
+<p>685 ८-१२ रोगेषु ज्वरस्य</p>
+<p>५० श्ठेष्मपित्तज्वर-</p>
+<p>प्राधान्यम् ८३८-८३९</p>
+<p>लक्षणम्</p>
+<p>८४रे</p>
+<p>१३ ज्वरखरूपम्</p>
+<p>८३९</p>
+<p>५१-५३ विषमज्वरसंप्राप्तिः</p>
+<p>१४ ज्वरमेदाः</p>
+<p>८३९</p>
+<p>५४ प्रलेपक- १५-२२ ज्वरसंप्राप्तिः</p>
+<p>635</p>
+<p>लक्षणम्</p>
+<p>683 २३-२४ ज्वरे गात्रीण्ये</p>
+<p>५५ चतुर्थकादिविपर्यंय-</p>
+<p>हेतुः</p>
+<p>680</p>
+<p>ज्वरलक्षणम्</p>
+<p>683 २५-२८ ज्वरपूर्वरूपम् ८४०</p>
+<p>५६ विषमस्यैकीयमतेना- २९-३० वातज्वरलक्षणम् ८४०</p>
+<p>गन्तुकत्वम्</p>
+<p>683 ३१-३२ पित्तज्वरलक्षणम् ८४०</p>
+<p>५७-५८ विषमज्वराणामा- ३३-३४ कफज्वरलक्षणम्</p>
+<p>रम्भकदोषाः</p>
+<p>683</p>
+<p>680-689</p>
+<p>५९-६१ शीतपूर्वदाहपूर्व- ३५-३७ सांनिपातिकज्वर-</p>
+<p>ज्वरयोर्लक्षणम् ८४३</p>
+<p>लक्षणम्</p>
+<p>689</p>
+<p>६२ विषमज्वराणां ३८-४० अभिन्यासज्वर-</p>
+<p>खकालेषूद्रमः</p>
+<p>683</p>
+<p>लक्षणम्</p>
+<p>689</p>
+<p>६३-६५ विषमज्वराणामुप- ४१-४४ संनिपातज्वर-</p>
+<p>शान्तवेगानामपि</p>
+<p>मेदाः</p>
+<p>683</p>
+<p>देहेऽवस्थानम् ८४४</p>
+<p>४५ संनिपातज्वर-</p>
+<p>मर्यादा</p>
+<p>६६ कायचिकित्साविदां</p>
+<p>683</p>
+<p>मतेन विषमज्वर- ४६-४७ वातपित्तज्वर-</p>
+<p>संप्राप्तिः</p>
+<p>लक्षणम्</p>
+<p>683</p>
+<p>688</p>
+<p>सुश्रुतसंहिताविषयानुक्रमः । 946 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं ६७ विषमज्वराणामा-</p>
+<p>१०४ सुलङ्कितलक्षणम् ८४७</p>
+<p>श्रयभूता धातवः ८४४</p>
+<p>१०५ अतिलङ्घित- ६८ एकीयमते विषमस्य</p>
+<p>लक्षणम्</p>
+<p>686</p>
+<p>भूताभिषत-</p>
+<p>१०६ ज्वरे उष्णोदकम् ८४८</p>
+<p>जत्वम्</p>
+<p>688</p>
+<p>१०७-१०८ ,, अवस्थाविशेषे ६९-७० विषमज्वराणां</p>
+<p>शीतोदकम् ८४८</p>
+<p>लक्षणानि</p>
+<p>688</p>
+<p>,, यवागूः</p>
+<p>905</p>
+<p>686 ७१-७४ विषमज्वराणां</p>
+<p>११०-११४ आमज्वरे</p>
+<p>नियतकालाग-</p>
+<p>पाचनयोगाः</p>
+<p>686</p>
+<p>मने हेतुः ८४४-८४५</p>
+<p>११५ पकज्वरलक्षणम् ८४८ ७५-८२ विविधागन्तुज्व-</p>
+<p>११६-११८ आमज्बर-</p>
+<p>राणां लक्षणानि ८४५</p>
+<p>लक्षणम्</p>
+<p>685 ८३-९१ धातुगतज्वराणां</p>
+<p>११९–१२० ज्वरे औषध-</p>
+<p>लक्षणानि ८४५-८४६</p>
+<p>दानकालः</p>
+<p>683 ९२-९६ ज्वराणां साध्या-</p>
+<p>१२१ आमज्वरे</p>
+<p>साध्यलक्षणम्</p>
+<p>औषधदाने</p>
+<p>685-680</p>
+<p>दोषाः</p>
+<p>285 ९७-९९ ज्वरपूर्वरूपे</p>
+<p>१२२ ज्वरे आवस्थिकं</p>
+<p>चिकित्सा</p>
+<p>८४७</p>
+<p>कर्तव्यम</p>
+<p>685 १००-१०१ आमज्वरे</p>
+<p>१२३-१२५ ज्वरे शोध-</p>
+<p>लङ्घनम्</p>
+<p>680</p>
+<p>नावस्था</p>
+<p>683 १०२ लङ्घनानहों</p>
+<p>१२६-१२९ ज्वरे वसना-</p>
+<p>ज्वरिणः</p>
+<p>८४७ ३०३ ज्वरे लङ्घनगुणाः ८४७</p>
+<p>दिक्रमः</p>
+<p>689-640</p>
+<p>उत्तरतन्त्रम् ।</p>
+<p>943</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>१३० ज्वरे आध्माने</p>
+<p>१६४ शान्तज्वरेऽपि</p>
+<p>उदरलेपः ८५०</p>
+<p>शोधनम्</p>
+<p>643</p>
+<p>१३१ ,, ऊर्ध्ववाते</p>
+<p>१६५ ज्वरे स्नाननिषेधः ८५३</p>
+<p>फलवर्तिः ८५०</p>
+<p>१६६-१६७ संक्षेपतः सर्व-</p>
+<p>१३२,, ,, यवागूः ८५०</p>
+<p>ज्वरचिकित्सितम् ८५३</p>
+<p>१३३ इक्षस्य ज्वरे सर्पिः८५०</p>
+<p>१६८-१७० वातज्वरे</p>
+<p>१३४ ज्वरे संशमनम् ८५०</p>
+<p>सशमनकषायाः १३५-१३७ ज्वरे तर्पणम् ८५०</p>
+<p>643-644 १३८-१४० द्वन्द्वजज्वराणां</p>
+<p>१७१-१८३ पित्तज्वरे</p>
+<p>पथ्यम् ८५०-८५१</p>
+<p>शमनकषायाः</p>
+<p>१४१ ज्वरे येषां</p>
+<p>648-648</p>
+<p>यवागूरहिता</p>
+<p>649</p>
+<p>१८४ पित्तज्वरे मुर्ध-</p>
+<p>१४२ ज्वरे तकप्रयोगः ८५१</p>
+<p>प्रलेपः</p>
+<p>644 १४३-१४४ ज्वरे क्षीर-</p>
+<p>१८५ पित्तज्वरे गण्डूब-</p>
+<p>प्रयोगः ८५१</p>
+<p>योगः</p>
+<p>244 १४५-१४९ ,, हितमोजनो-</p>
+<p>१८६-१९२ कफज्वरे</p>
+<p>पदेशः</p>
+<p>649</p>
+<p>शमनयोगाः</p>
+<p>644 १५०-१५५ ,, आहारोप-</p>
+<p>१९३-२०० द्वन्द्वजज्बरे</p>
+<p>योगीनि</p>
+<p>शमनयोगाः</p>
+<p>646</p>
+<p>द्रव्याणि ८५२</p>
+<p>२०१ संनिपाते सामा- १५६-१६२ ,, असेव्यानि</p>
+<p>न्यचिकित्सा</p>
+<p>648</p>
+<p>642-643</p>
+<p>२०२-२०३ संनिपाते क्षीर-</p>
+<p>१६३ ज्वरे आयास-</p>
+<p>निषेधः</p>
+<p>योगाः</p>
+<p>643</p>
+<p>646</p>
+<p>सुश्रुतसंहिताविषयानुक्रमः । 980 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः २०४-२१४ संनिपाते कतिपय-</p>
+<p>२८२-- २९४ ज्वरे दाहप्रती-</p>
+<p>योगाः ८५६-८५७</p>
+<p>663-668</p>
+<p>कारः</p>
+<p>२९५-३०७ ज्वरोपद्रव- २१५-२१७ विषमज्बरे</p>
+<p>चिकित्सा</p>
+<p>८६५-८६६</p>
+<p>विशेषचिकि-</p>
+<p>३०८ वातज्वरे</p>
+<p>त्सितम् ८५७-८५८</p>
+<p>निरूहानुवासने ८६६ २१८-२५३ विषमज्वर-</p>
+<p>३०९-३१२ पितज्वरे ,, ८६६</p>
+<p>जीर्णज्वरयोर्धृत-</p>
+<p>३१३ कफज्वरे</p>
+<p>,, 644</p>
+<p>योगाः ८५८-८६०</p>
+<p>३१४ संसर्गसंनिपा- २५४-२५५ पश्चसारम् ८६१</p>
+<p>तयोः</p>
+<p>,, ८६६</p>
+<p>३१५-३१८ ज्वरे स्नेहो- २५६ जीर्णज्वरे लाक्षा-</p>
+<p>पयोगः ८६६</p>
+<p>दितैलम्</p>
+<p>632</p>
+<p>३१८-३१९ ,, हृतावशेष- २५७-२५८ क्षीरिवृक्षादि-</p>
+<p>पित्तचि-</p>
+<p>तैलम्</p>
+<p>693</p>
+<p>कित्सा ८६७ २५९-२६४ विषमज्वरे</p>
+<p>३२०</p>
+<p>,, घृतदान-</p>
+<p>विशेषचिकि-</p>
+<p>योग्यः कालः८६७</p>
+<p>त्सितम् ८६१-८६२</p>
+<p>३२१ सुच्यमानज्वर-</p>
+<p>लक्षणम्</p>
+<p>660 २६५ भूताभिषज्ञोत्थ-</p>
+<p>३२२ ज्वरमुक्तलक्षणम् ८६७</p>
+<p>ज्वरचिकि-</p>
+<p>३२३-३२४ ज्वरस्यान्य-</p>
+<p>त्सितम्</p>
+<p>622</p>
+<p>रोगेभ्यो गरी- २६६-२७० विविधागन्तु-</p>
+<p>यस्त्वम्</p>
+<p>635</p>
+<p>ज्वरचिकित्सा ८६२</p>
+<p>चत्वारिंशत्तमोऽध्यायः ४० २७१-२८१ ज्वरे शीतप्र-</p>
+<p>१-२ अतिसारप्रतिषे-</p>
+<p>धोपक्रमः</p>
+<p>तीकारः ८६२-८६३</p>
+<p>620 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं ३-५ अतिसारनिदा-</p>
+<p>२४-३४ अतिसारचिकित्सा-</p>
+<p>नम्</p>
+<p>680-686</p>
+<p>सत्रम् ८६९-८७० ६-७ अतिसारसंप्राप्तिः ८६८</p>
+<p>३५-५१ आमातिसारे पाच-</p>
+<p>८ अतिसारपूर्व-</p>
+<p>नयोगाः ८७०-८७२</p>
+<p>रूपाणि</p>
+<p>५२-५७ सशुले अतिसारे</p>
+<p>686</p>
+<p>कतिपययोगाः ८७२</p>
+<p>९ वातातिसार-</p>
+<p>५८-५९ आमातिसारे आहां-</p>
+<p>लक्षणम्</p>
+<p>686 १० पित्तातिसार-</p>
+<p>रकल्पना</p>
+<p>603</p>
+<p>६०-६६ पैत्तिके आमाति-</p>
+<p>लक्षणम्</p>
+<p>333 ११ कफातिसार-</p>
+<p>सारे पाचन-</p>
+<p>योगः</p>
+<p>लक्षणम्</p>
+<p>603</p>
+<p>686</p>
+<p>६७-७९ पक्तपित्तातिसारे १२ संनिपातातिसार-</p>
+<p>शमनयोगाः</p>
+<p>लक्षणम्</p>
+<p>686</p>
+<p>643-644 9३-9४ शोकजातिसार-</p>
+<p>८०-८८ अतिसारे पुटपा-</p>
+<p>लक्षणम्</p>
+<p>280</p>
+<p>कयोगाः ८७५ १५-१६ आमातिसार-</p>
+<p>८९-९० ,, कौटजं फाणि-</p>
+<p>लक्षणम् ८६८-८६९</p>
+<p>तम् ८७५-८७६ १७-१८ आमपकमल-</p>
+<p>९१-९२ ,, यवागूयोगाः ८७६</p>
+<p>लक्षणम्</p>
+<p>683</p>
+<p>९३-९८ ,, कतिपया १९-२१ अतिसारस्यासा-</p>
+<p>योगाः</p>
+<p>ध्यलक्षणानि</p>
+<p>683</p>
+<p>608</p>
+<p>९९-१०२ ,, क्षीरयोगा ८०७ २२--२३ अनुक्तातिसाराणां</p>
+<p>दोषजेष्वेवान्त-</p>
+<p>१०३-१०५ सरक्ते अतिखारे</p>
+<p>र्भावः</p>
+<p>कतिपये योगाः ८७७</p>
+<p>683 सुश्रुतसंहिताविषयानुक्रमः । 962 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>पृष्ठं १०६ अतिसारे वमनम्८७७</p>
+<p>१५८ अतिसारे यवागू- १०७-१११ अतिसारे</p>
+<p>प्रशंसा ८८२ बस्तियोगाः</p>
+<p>१५९-१६० ,, हेतुविपरीत- 600-606</p>
+<p>चिकित्सा</p>
+<p>662 ,, गुददौर्बल्य- 992</p>
+<p>१६१ अतिसारे दोष- चिकित्सा८७८</p>
+<p>संसर्गे पूर्व पित्त- ,, शूलोपद्रव- 993</p>
+<p>सुपाचरेत् ८८२ चिकित्सा ८७८</p>
+<p>१६२ अतिसारनिवृत्ति- 998-994 ,, आहारोप-</p>
+<p>लक्षणम्</p>
+<p>663 योगिद्रव्याणि८७८</p>
+<p>१६३-- १६५ कर्मजदोषज- ११६ रक्तातिसार-</p>
+<p>मेदेन रोगद्वैवि- लक्षणम्</p>
+<p>696</p>
+<p>ध्यम् ८८२-८८३ ११७-१२८ रक्तातिसार- चिकित्सा ८७८-८७९</p>
+<p>१६६-१६८ प्रहणीनि- १२९ अतिसारे पुनः</p>
+<p>दानम्</p>
+<p>七七夏 पिच्छाबस्तिः</p>
+<p>205</p>
+<p>१६९ महण्याः स्थान- १३०-१३१ अतिसारे अव-</p>
+<p>निरूपणम्</p>
+<p>683 स्थापेक्षं विरे-</p>
+<p>१७०-१७२ ग्रहणी- चनम्</p>
+<p>203</p>
+<p>लक्षणम्</p>
+<p>663 १३२-१३७ निःसारकलक्षणं</p>
+<p>१७३ प्रहणीपूर्व- चिकित्सा च</p>
+<p>ৰূদাগি</p>
+<p>663 209-260</p>
+<p>१७४-१७७ ग्रहण्या विश्विष्ट- १३८-१३९ प्रवाहिका-</p>
+<p>लक्षणानि ८८३-८८४ लक्षणम्</p>
+<p>660</p>
+<p>१७८-१८२ प्रहणीचि- १४०-१५७ प्रवाहिका- चिकित्सा ८८०-८८२</p>
+<p>कित्सा</p>
+<p>668</p>
+<p>963</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>पृष्ठं पकचत्वारिंशोऽध्यायः ४१</p>
+<p>२३ वणशोष-</p>
+<p>१-२ शोषप्रतिषेधो-</p>
+<p>लक्षणम्</p>
+<p>668</p>
+<p>२४-- २५ उरःक्षतशोष-</p>
+<p>पक्रमः</p>
+<p>833</p>
+<p>३-५ शोषस्य रोगराज-</p>
+<p>लक्षणम्</p>
+<p>660</p>
+<p>खनिरूपणम्८८५</p>
+<p>२६-२८ पूर्वोक्तशोषाणां</p>
+<p>६-७,, सांनिपातिक-</p>
+<p>खमते धातक्षय-</p>
+<p>त्वनिरूपणम् ८८५</p>
+<p>संज्ञत्वम्</p>
+<p>660</p>
+<p>८ ,, चतुर्विधो</p>
+<p>२९-३० शोषपूर्वरूपाणि</p>
+<p>660</p>
+<p>हेतः</p>
+<p>664</p>
+<p>३१ शोषस्यासाध्य-</p>
+<p>लक्षणानि</p>
+<p>९-१० धातुक्षयाद्राज-</p>
+<p>660</p>
+<p>३२-३५ शोषे सामान्य-</p>
+<p>यक्ष्मसंभवः</p>
+<p>664</p>
+<p>चिकित्सा ८८७-८८८ ११-१५ शोषलक्ष-</p>
+<p>३६-३९ शोषिणां देयानि</p>
+<p>णानि ८८५-८८६</p>
+<p>मांसानि</p>
+<p>१६ एकीयमतेन</p>
+<p>666</p>
+<p>४०-४२ शोषे कतिपय-</p>
+<p>शोषभेदाः</p>
+<p>222</p>
+<p>योगाः</p>
+<p>१७ व्यवायशोष-</p>
+<p>666</p>
+<p>लक्षणम्</p>
+<p>,, वासाघृतम् ८८८</p>
+<p>668</p>
+<p>४४-४९ ,, घृतयोगाः</p>
+<p>१८ शोकशोष-</p>
+<p>663</p>
+<p>५०-५४ ,, एलादि-</p>
+<p>लक्षणम्</p>
+<p>688 १९-२० जराशोष-</p>
+<p>रसायनं</p>
+<p>669</p>
+<p>५५ शोषोपद्रव-</p>
+<p>लक्षणम्</p>
+<p>668</p>
+<p>चिकित्सा</p>
+<p>663 २१ अध्वशोष-</p>
+<p>५६ शोषे अजाया</p>
+<p>लक्षणम्</p>
+<p>668</p>
+<p>सर्वथोपयो- २२ व्यायामशोष-</p>
+<p>गित्वम्</p>
+<p>लक्षणम्</p>
+<p>668</p>
+<p>690</p>
+<p>सुश्रुतसंहिताविषयामुक्रमः । 958</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>े पृष्ठं विषयाः</p>
+<p>२४ गुल्मे षडङ्गघृतम्</p>
+<p>683 ५७ शोषहरा रसोना-</p>
+<p>२५-२६ ,, चित्रकादि-</p>
+<p>दियोगाः</p>
+<p>690</p>
+<p>घृतम्</p>
+<p>692 ५८ शोषे परिहार्याण,</p>
+<p>२७-२८ ,, हिड्ग्वादि-</p>
+<p>दैवव्यपाश्रय-</p>
+<p>घृतम्</p>
+<p>682</p>
+<p>चिकित्सा च</p>
+<p>690</p>
+<p>२९-३० „ दाधिकं घृतम् ८९२ द्विचत्वारिंशत्तमो-</p>
+<p>३१-३३ ,, रसोनादि-</p>
+<p>ऽध्यायः ४२</p>
+<p>घृतम्</p>
+<p>683 १-२ गुल्मप्रतिषेधो-</p>
+<p>३४-३५ बातगुल्मे घृतम् ८९३</p>
+<p>पक्रमः</p>
+<p>690</p>
+<p>३६ रक्त-पित्तगुल्मे</p>
+<p>३ गुल्मसंप्राप्तिः</p>
+<p>690</p>
+<p>घृतम्</p>
+<p>653</p>
+<p>४ गुल्मस्य सामा-</p>
+<p>३७-३८ कफगुल्मे घृतम् ८९३</p>
+<p>न्यरूपम्</p>
+<p>690</p>
+<p>३९ सांनिपातिकगुल्म-</p>
+<p>५ गुल्मनिरुक्तिः</p>
+<p>690</p>
+<p>चिकित्सा</p>
+<p>683</p>
+<p>६ गुल्मस्य पाका-</p>
+<p>४०-४५ गुल्मे पानी-</p>
+<p>भावे हेतुः</p>
+<p>690</p>
+<p>यक्षारः८९३-८९४</p>
+<p>७ गुल्मस्य पश्चवि-</p>
+<p>४६-४८ “ वश्वीरावरिष्टः ८९४</p>
+<p>धत्वम्</p>
+<p>690</p>
+<p>४९-६६ गुल्मे आवस्थिकी ' ८-९ गुल्मपूर्वरूपाणि ८९१</p>
+<p>चिकित्सा ८९४-८९६ १० वातगुल्मलक्षणम् ८९१</p>
+<p>६७-६८ गुल्मोपद्रवद्यल- ११ पित्तगुल्मलक्षणम्८९१</p>
+<p>लक्षणम्</p>
+<p>696</p>
+<p>६९-७५ गुल्मोपद्रवश्चल- १२ कफगुल्मलक्षणम् ८९१</p>
+<p>चिकित्सा ८९६-८९७ १३-१५ रक्तगुल्मलक्षणम् ८९१ १६-२३ दोषमेदेन गुल्म-</p>
+<p>७६ गुरुमं विनाऽपि</p>
+<p>चिकित्सा ८९१-८९२</p>
+<p>शलसंभवः ८९७ ' विषयाः प्रष्ठं</p>
+<p>विषयाः</p>
+<p>पृष्ठं ७७-८० शुलनिदानं संप्रा- •</p>
+<p>१३५ मूत्रश्ल- মিশ্ব 690</p>
+<p>लक्षणम्</p>
+<p>902 ८१ शूलनिरुक्तिः ८९७ १३६-१३९ विद्रशूल- ८२-८७ वातजादिमेदेन</p>
+<p>लक्षणम्</p>
+<p>९०२ शूललक्षणानि १४०-१४१ मूत्रश्ल-विदश-</p>
+<p>लयोश्चिकित्सा९०२ 690-696 ८८-१०२ वातश्लचिकित्सा १४२-१४५ अन्नरालनिदानं 696-699</p>
+<p>चिकित्सा च ९०३ १०३-१०८ पित्तजशूल-</p>
+<p>त्रिचत्वारिंशत्तमोऽ- चिकित्सा 688</p>
+<p>ध्यायः ४३ १०९-११६ श्लेष्मिकशूल-</p>
+<p>१-२ हृद्रोगप्रतिषेधो- चिकित्सा 699-900</p>
+<p>पक्रमः</p>
+<p>903 ११७-११९ पार्श्वशूल-</p>
+<p>३-४ हद्रोगनिदानं निदानम् 900</p>
+<p>संप्राप्तिश्व</p>
+<p>903 १२०-१२२ पार्श्वशूल-</p>
+<p>५ हृद्रोगभेदाः</p>
+<p>908 चिकित्सा 509 ६-१० वातजादिभेदेन हृदो- १२३-१२५ कुक्षिश्ल-</p>
+<p>गलक्षणानि</p>
+<p>808 निदानम् 509 ११-१४ वातजहद्रोग- १२६-१३० कुक्सिश्ल-</p>
+<p>चिकित्सा</p>
+<p>908 चिकित्सा 909 १५-१६ पित्तजहद्रोग- १३१-१३२ हृत्छूल-</p>
+<p>चिकित्सा ९०४-९०५ लक्षणमू 903 १७-१९ श्ठैष्मिकहृद्रोग- १३३-१३४ हृत्त्कुल- चिकित्सा</p>
+<p>चिकित्सा</p>
+<p>304 902</p>
+<p>सुश्रुतसंहिताविषयानुक्रमः । 966 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>३८ पाण्डुरोगोपद्रव- २०-२२ क्रमिहृद्रोग-</p>
+<p>चिकित्सा</p>
+<p>चिकित्सा</p>
+<p>909</p>
+<p>904</p>
+<p>३९-४० पाण्डुरोगिणोऽसाध्य- चतुश्चत्वारिंकत्तमोऽ-</p>
+<p>लक्षणानि</p>
+<p>909</p>
+<p>ध्यायः ४४</p>
+<p>पञ्चचत्वारिंशत्तमोऽ- १-२ पाण्डरोगप्रतिषेधो-</p>
+<p>ध्यायः ४५</p>
+<p>पक्रमः</p>
+<p>904</p>
+<p>१-२ रक्तपित्तप्रतिषे-</p>
+<p>३ पाण्डरोगनिदानं</p>
+<p>धोपक्रमः</p>
+<p>संप्राप्तिश्च ९०५</p>
+<p>590</p>
+<p>३-४ रक्तपित्तनिदानं</p>
+<p>४ पाण्डुरोगसंख्या ९०६</p>
+<p>संप्राप्तिश्व</p>
+<ol>
+<li>५-९ वातजादिमेदेन पाण्डु-</li>
+</ol>
+<p>रोगलक्षणानि ९०६</p>
+<p>५-६ रक्तपित्तलक्षणम् ९१० १० कामलालक्षणम् ९०६</p>
+<p>७ रक्तपित्तपूर्वरूपम् ९१०</p>
+<p>८ दोषभेदेन रक्तपित्त- ११ कुम्भकामला-</p>
+<p>लक्षणम्</p>
+<p>590</p>
+<p>लक्षणम्</p>
+<p>९०६</p>
+<p>९ रक्तपित्तोपद्रवाः ९१० १२ हलीमकलक्षणम् ९०६</p>
+<p>१० असाध्यरक्तपित्त- १३ पाण्डुरोगोपद्रवाः ९०७</p>
+<p>लक्षणम्</p>
+<p>899 १४-- २९ पाण्डरोग-</p>
+<p>११-१५ रक्तपित्ते चिकित्सा-</p>
+<p>चिकित्सा</p>
+<p>906</p>
+<p>सूत्रम् ३० कामलाचिकित्सा ९०८</p>
+<p>१६-१८ रक्तपित्ते भोजन- ३१-३५ कुम्भकामला-</p>
+<p>द्रव्याणि ९११-९१२</p>
+<p>चिकित्सा ९०८-९०९ ३६-३७ पाण्ड्वामयिभिः</p>
+<p>१९-३७ रक्तपित्ते कतिपय-</p>
+<p>सेव्यानि</p>
+<p>योगाः</p>
+<p>909</p>
+<p>592-593</p>
+<p>950</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>प्रष्ठं ३८-४२ रक्तपित्ते आस्थापना-</p>
+<p>सप्तचत्वारिंशत्तमोऽ-</p>
+<p>नुवासनोत्तरबस्तयः</p>
+<p>ध्यायः ४७</p>
+<p>593-598</p>
+<p>१-२ पानात्ययप्रतिषेधो- ४३-४५ रक्तपित्तचिकित्साया</p>
+<p>पक्रमः</p>
+<p>590</p>
+<p>रक्ताईसि रक्तप्रदरे</p>
+<p>३ मदागुणाः</p>
+<p>596</p>
+<p>चातिदेशः</p>
+<p>898</p>
+<p>४-५ मद्यकर्माणि</p>
+<p>-896</p>
+<p>षद्वचत्वारिंशत्तमोऽ-</p>
+<p>६ मद्यरसाः</p>
+<p>396</p>
+<p>ध्यायः ४६</p>
+<p>७-८ विधिसेवितमद्य-</p>
+<p>१-२ मूच्छांप्रतिषेधो-</p>
+<p>गुणाः</p>
+<p>396</p>
+<p>पक्रमः</p>
+<p>598</p>
+<p>९-१० अविधिसेवितमद्य-</p>
+<p>दोषाः</p>
+<p>३-४ मूच्छोनिदानं संप्रा-</p>
+<p>396</p>
+<p>মিশ্ব</p>
+<p>११-१२ मदस्य</p>
+<p>598</p>
+<p>५ मूच्छीयाः पूर्व-</p>
+<p>त्रयोऽवस्थाः</p>
+<p>396</p>
+<p>१३ पुरुषविशेषे मद्यस्य</p>
+<p>रूपम्</p>
+<p>894</p>
+<p>६ मूच्छीयाः सामान्य-</p>
+<p>नातिबाधकत्वम् ९१८</p>
+<p>लक्षणम्</p>
+<p>594</p>
+<p>१४-१६ मदात्यय-</p>
+<p>७-८ मूच्छांमेदाः</p>
+<p>594</p>
+<p>निदानम् ९१८--९१९ ९-१० रक्तगन्धजा</p>
+<p>१७ मदाखयमेदाः ९१९</p>
+<p>मुच्छो</p>
+<p>398</p>
+<p>१८ मदाखयलक्षणम् ९१९ ११-१३ विषमद्योत्थमूच्छां-</p>
+<p>१९ परमदलक्षणम् ९१९</p>
+<p>लक्षणम्</p>
+<p>395</p>
+<p>२० पानाजीर्णलक्षणम्९१९ १४-१९ मूच्छांचिकित्सा ९१६</p>
+<p>२१ पानविभ्रमलक्षणमू९१९ २०-२१ संन्यासलक्षणम् ९१७</p>
+<p>२२ मदाखयस्यासाध्य- २२-२५ संन्यासचिकित्सा ९१७</p>
+<p>लक्षणानि</p>
+<p>595</p>
+<p>सुश्रुतसंहिताविषयानुकमः । 950</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>२३ मदालयोपद्रवाः ९२०</p>
+<p>५० मद्यजतृष्णा-</p>
+<p>संप्राप्तिः</p>
+<p>928 २४-२५ वातिकमदाखय-</p>
+<p>चिकित्सा ९२०-९२१</p>
+<p>५१-५३ मद्यजतृष्णा-</p>
+<p>चिकित्सा</p>
+<p>528 २६-२७ पेत्तिकमदात्यय-</p>
+<p>चिकित्सा</p>
+<p>529</p>
+<p>५४ मद्यजदाह-</p>
+<p>संप्राप्तिः</p>
+<p>528</p>
+<p>२८ श्लैष्मिकमदालय-</p>
+<p>चिकित्सा</p>
+<p>529</p>
+<p>५५-६६ मद्यजदाहचिकित्सा</p>
+<p>९२४-९२५</p>
+<p>२९ सांनिपातिकमदात्यय-</p>
+<p>चिकित्सा</p>
+<p>529</p>
+<p>६७ रक्तजदाहलक्षणम् ९२६ ३०-३३ मदाखये कतिपये</p>
+<p>६८-६९ रक्तजदाह-</p>
+<p>चिकित्सा</p>
+<p>योगाः</p>
+<p>529</p>
+<p>325 ३४-३६ परमदचिकित्सा</p>
+<p>७०-७१ तृष्णानिरोधज-</p>
+<p>829-922</p>
+<p>दाहलक्षणम्</p>
+<p>520</p>
+<p>७२ तृष्णानिरोधजदाह- ३७-३८ पानाजीणे-</p>
+<p>चिकित्सा</p>
+<p>चिकित्सा</p>
+<p>522</p>
+<p>520</p>
+<p>७३ रक्तपूर्णकोष्ठजदाहल- ३९-४१ पानविभ्रम-</p>
+<p>क्षणं चिकित्सा च ९२.७</p>
+<p>चिकित्सा ९२२-९२३ ४२-४७ पानात्ययादीनां सामा-</p>
+<p>७४-७५ धातुक्षयजदाहलक्षणं</p>
+<p>चिकित्सा च</p>
+<p>न्यचिकित्सा</p>
+<p>523</p>
+<p>520</p>
+<p>४८ मदाखये मद्यस्रोप-</p>
+<p>७६-७७ रक्तजदाहलक्षणं</p>
+<p>चिकिस्सा च</p>
+<p>योगित्वम्</p>
+<p>523</p>
+<p>520</p>
+<p>४९ विच्छिन्नमद्यस्य पुन-</p>
+<p>७८ दाहानामसाध्य-</p>
+<p>र्मयसेवने दोषाः ९२४</p>
+<p>लक्षणम्</p>
+<p>920</p>
+<p>उत्तरतन्त्रम् । विषयाः</p>
+<p>पृष्ठं</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>७९ प्रशान्तोपद्रवस्यापि</p>
+<p>२१ कफजतृष्णा-</p>
+<p>९३०</p>
+<p>मदपीडितस्य</p>
+<p>चिकित्सा</p>
+<p>२२ सर्वतृष्णासु पित्तझो</p>
+<p>शोधनम्</p>
+<p>920 ८०--८१ मद्यसेवनविधिः ९२८</p>
+<p>विधिः</p>
+<p>830</p>
+<p>२३-२७ क्षतजतृष्णा- अष्टचत्वार्रिशत्तमोऽ-</p>
+<p>चिकित्सा ९३०-९३१</p>
+<p>ध्यायः ४८</p>
+<p>२८ आमजतृष्णा- १-२ तृष्णाप्रतिषे-</p>
+<p>चिकित्सा</p>
+<p>839</p>
+<p>धोपक्रमः</p>
+<p>976</p>
+<p>२९ गुर्वन्नजतृष्णा-</p>
+<p>३ तृष्णायाः सामान्य-</p>
+<p>चिकित्सा</p>
+<p>539</p>
+<p>लक्षणम् ९२८</p>
+<p>३० श्रमजतृष्णा-</p>
+<p>,, निदानं</p>
+<p>चिकित्सा</p>
+<p>539</p>
+<p>संप्राप्तिश्च ९२८</p>
+<p>३१ मद्यजतृष्णा-</p>
+<p>920</p>
+<p>,, संख्या</p>
+<p>चिकित्सा</p>
+<p>839</p>
+<p>,, पूर्वरूपम् ९२९</p>
+<p>३२ हृद्रोगजतृष्णा- ८-१४ सप्तविधतृष्णानां</p>
+<p>चिकित्सा</p>
+<p>939</p>
+<p>१५ असाध्यत्वणा-</p>
+<p>३३ सर्वतृष्णासु सामा-</p>
+<p>525</p>
+<p>लक्षणम्</p>
+<p>न्यविधिः</p>
+<p>539 १६-१८ तृष्णायां सामान्य-</p>
+<p>एकोनपञ्चारात्तमो-</p>
+<p>विधिः</p>
+<p>525-30</p>
+<p>ऽध्यायः ४९</p>
+<p>१९ वातिकतृष्णा-</p>
+<p>१-२ छर्दिप्रतिषे-</p>
+<p>चिकित्सा</p>
+<p>530</p>
+<p>धोपक्रमः</p>
+<p>539</p>
+<p>२० पित्तजतृष्णा-</p>
+<p>३-५ छर्दिनिदानम्</p>
+<p>चिकित्सा</p>
+<p>530</p>
+<p>839-933</p>
+<p>सुश्रुतसंहिताविषयानुकमः । 900</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>६ छर्दिनिरुक्तिः</p>
+<p>532</p>
+<p>३-५ हिकाया निदा-</p>
+<p>७ छर्दिसंप्राप्तिः</p>
+<p>533</p>
+<p>नम् ९३५</p>
+<p>८ छर्दिपूर्वरूपम्</p>
+<p>532</p>
+<p>६,, निरुक्तिः</p>
+<p>534 ९-१३ वातजादिभेदेन छर्दि-</p>
+<p>७,, संप्राप्तिः ९३५</p>
+<p>लक्षणानि</p>
+<p>533</p>
+<p>८ ,, पूर्वरूपाणि ९३५</p>
+<p>१४ छदींनामसाध्य-</p>
+<p>९-१४ पश्चविधहिकानां</p>
+<p>लक्षणानि</p>
+<p>833</p>
+<p>लक्षणानि ९३५-९३६ १५-१७ छर्दीनां सामान्य-</p>
+<p>१५ हिकाया असाध्य-</p>
+<p>चिकित्सितम्</p>
+<p>९३३</p>
+<p>लक्षणम्</p>
+<p>336 १८-२० वातजच्छार्देचि-</p>
+<p>१६-३० हिकायाश्विकित्सा</p>
+<p>कित्सितम्</p>
+<p>९३३</p>
+<p>535-930 २१-२२ पित्तजच्छदिंचि-</p>
+<p>एकपञ्चाशत्तमोऽध्यायः५१</p>
+<p>कित्सितम्</p>
+<p>533</p>
+<p>१-२ श्वासप्रतिषेधो-</p>
+<p>२३ कफजच्छार्देचि-</p>
+<p>पक्रमः</p>
+<p>कित्सितम्</p>
+<p>330</p>
+<p>३ श्वासनिदानम्</p>
+<p>836</p>
+<p>२४ सांनिपातिकच्छ-</p>
+<p>४ श्वाससंप्राप्तिः</p>
+<p>र्दिचिकित्सितम् ९३३</p>
+<p>536 3५-२६ बीभत्सजादिच्छ-</p>
+<p>५ श्वासमेदाः</p>
+<p>536</p>
+<p>र्दिचिकित्सितम् ९३४</p>
+<p>६ श्वासपूर्वरूपम् ९३८ २७-३५ छर्दिषु कतिपये</p>
+<p>७-१३ पद्यविधश्वासानां</p>
+<p>योगाः</p>
+<p>838</p>
+<p>लक्षणानि ९३८-९३९ पञ्चाशत्तमोऽध्यायः ५०</p>
+<p>१४ श्वासानां साध्या- १-२ हिकाप्रतिषेधो-</p>
+<p>साध्यविचारः</p>
+<p>535</p>
+<p>९३५</p>
+<p>१५-१६ श्वासे संशोधनं ९३९</p>
+<p>पक्रमः</p>
+<p>उत्तरतन्त्रम् ।</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>विषयाः</p>
+<p>प्रष्ठं १७-२८ श्वासे ष्टत-</p>
+<p>८-१२ वातजादिभेदेन</p>
+<p>योगाः९३९-९४०</p>
+<p>कासलक्षणानि</p>
+<p>988-984</p>
+<p>मृङ्गराज-</p>
+<p>तैलम्</p>
+<p>980</p>
+<p>१३ कासस्य असाध्य-</p>
+<p>लक्षणम्</p>
+<p>984 ३०-३१ ,, पथ्यम्</p>
+<p>९४०</p>
+<p>१४-२५ कासे सामान्य- ३२-३५ ,, लेहयोगाः</p>
+<p>889</p>
+<p>चिकित्सा ९४५-९४६ इ६-४७ ,, कतिपये</p>
+<p>२६-२७ वातजकास-</p>
+<p>योगाः९४१-९४२</p>
+<p>चिकित्सा</p>
+<p>४८ „ स्नेहस्वेदविधिः९४२</p>
+<p>९४६</p>
+<p>२८-३१ कफजकास- ४९-५२ ,, धूमयोगाः</p>
+<p>चिकित्सा ९४६-९४७</p>
+<p>९४२-९४३</p>
+<p>३२–३७ पित्तज-क्षयज-</p>
+<p>५३ „ वमनविरेचने९४३</p>
+<p>५४,, तर्पणम् ९४३</p>
+<p>क्षतजकासानां</p>
+<p>चिकित्सा</p>
+<p>980</p>
+<p>५५ ,, निदिग्धिका-</p>
+<p>३८-४१ कासे कल्याण-</p>
+<p>दिलेहः</p>
+<p>583</p>
+<p>गुडः</p>
+<p>980</p>
+<p>५६ श्वासादीनां कष्ट-</p>
+<p>४२-४६ कासे अगस्त्या-</p>
+<p>साध्यत्वम् ९४३</p>
+<p>वलेहः</p>
+<p>986 द्विपञ्चाशत्तमोऽध्यायः ५२</p>
+<p>४७ ,, कुलीरादि-</p>
+<p>१-२ कासप्रतिषेधो-</p>
+<p>घृतम</p>
+<p>386</p>
+<p>883</p>
+<p>पक्रमः</p>
+<p>त्रिपञ्चाशत्तमोऽध्यायः ५३</p>
+<p>३ कासनिदानम्</p>
+<p>883</p>
+<p>१-२ खरभेदप्रतिषेधो-</p>
+<p>४-५ काससंप्राप्तिः</p>
+<p>883-888</p>
+<p>पक्रमः</p>
+<p>986</p>
+<p>३ खरमेदनिदानं</p>
+<p>६ काससंख्या</p>
+<p>888</p>
+<p>মাধি</p>
+<p>७ कासपूर्वरूपम्</p>
+<p>888</p>
+<p>सुश्रुतसंहिताविषयानुक्रमः । 962 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः ४-७ वातजादिमेदेन</p>
+<p>१२-१४ कफजक्रमीणां</p>
+<p>खरभेद-</p>
+<p>नामलक्षण-</p>
+<p>लक्षणानि</p>
+<p>कर्माणि</p>
+<p>888</p>
+<p>949 ८-९ खरभेदे सामान्य-</p>
+<p>१५-१६ रक्तजक्रमीणां</p>
+<p>चिकित्सा ९४९-९५०</p>
+<p>नामलक्षणकर्माणि९५१ १०-१२ वातजस्वरभेद-</p>
+<p>१७ पुरीषजादिक्तमीणां</p>
+<p>चिकित्सा</p>
+<p>विशेषकारणानि ९५१</p>
+<p>340 १३-१४ पित्तजखरभेद-</p>
+<p>१८ संजातकृमि-</p>
+<p>चिकित्सा</p>
+<p>940</p>
+<p>लक्षणम्</p>
+<p>349 १५ कफजखरभेद.</p>
+<p>१९ कुमीणां दृर्यादृर्य-</p>
+<p>चिकित्सा</p>
+<p>940</p>
+<p>विभागः</p>
+<p>549 १६-१७ मेदोज-सान्निपा-</p>
+<p>२०-३३ पुरीषज-कफज-</p>
+<p>तिक-क्षयज-स्वरभे-</p>
+<p>कृमीणां सामान्य-</p>
+<p>दानां चिकित्सा ९५०</p>
+<p>चिकित्सितम् चतःपञ्चारात्तमोऽ-</p>
+<p>942-948</p>
+<p>ध्यायः ५४</p>
+<p>३४-३६ स्थानविशेषेण क्र- १-२ क्रमिरोगप्रतिषेधो-</p>
+<p>मीणां विशेष-</p>
+<p>चिकित्सा</p>
+<p>पक्रमः</p>
+<p>949</p>
+<p>348</p>
+<p>३७-३९ रक्तजक्रमि- ३-५ क्रमीणां निदानम्९५१</p>
+<p>चिकित्सितम्</p>
+<p>948 ६-७ क्रमीणामुत्पत्ति-</p>
+<p>४० कृमिरोगे वर्ज्यानि९५४</p>
+<p>स्थानानि</p>
+<p>549</p>
+<p>पञ्चपञ्चारात्तमोऽध्यायः५५ ८-११ पुरीषजक्रमीणां</p>
+<p>१-२ उदावर्तप्रति-</p>
+<p>नामानि लक्षण</p>
+<p>षेधोपक्रमः ९५५</p>
+<p>549</p>
+<p>903</p>
+<p>उत्तरतन्त्रम् । विषयाः</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>पृष्ठं</p>
+<p>३१ छर्याचातजोदावर्त-</p>
+<p>३ चेगविधारण-</p>
+<p>चिकित्सा</p>
+<p>540</p>
+<p>निषेधः</p>
+<p>944</p>
+<p>३२-३३ शुकोदावर्त-</p>
+<p>४ उदावर्तनिदानं</p>
+<p>चिकित्सा ९५७-९५८</p>
+<p>निरुक्तिश्च</p>
+<p>944</p>
+<p>३४ क्षुत्तृष्णाघातजोदाव- ५-१७ त्रयोदशविधोदाव-</p>
+<p>र्तचिकित्सा</p>
+<p>546</p>
+<p>र्तानां लक्षणानि</p>
+<p>३५ निद्राघातजोदावर्त-</p>
+<p>344-948</p>
+<p>चिकित्सा</p>
+<p>946</p>
+<p>१८ असाध्योदावर्त-</p>
+<p>३६ उदावतोंपद्रव-</p>
+<p>लक्षणम्</p>
+<p>348</p>
+<p>चिकित्सा</p>
+<p>546</p>
+<p>१९ उदावर्ते सामान्य-</p>
+<p>३७-४० दोषजोदावर्तनिदानं</p>
+<p>चिकित्सा</p>
+<p>348</p>
+<p>लक्षणानि च</p>
+<p>340 २० वातजोदावर्त-</p>
+<p>चिकित्सा</p>
+<p>४१-५३ दोषजोदावर्त-</p>
+<p>348</p>
+<p>चिकित्सा ९५८-९६० २१ पुरीषजोदावर्त-</p>
+<p>चिकित्सा</p>
+<p>348</p>
+<p>षट्पञ्चाशत्तमोऽध्यायः ५६ २२-२७ मुत्रजोदावर्त-</p>
+<p>१-२ विसूचिकाप्रतिषे-</p>
+<p>चिकित्सा</p>
+<p>940</p>
+<p>धोपक्रमः</p>
+<p>350<sup id="fnref:p226-1"><a class="footnote-ref" href="#fn:p226-1">22</a></sup><sup id="fnref:p226-2"><a class="footnote-ref" href="#fn:p226-2">23</a></sup><sup id="fnref:p226-3"><a class="footnote-ref" href="#fn:p226-3">24</a></sup><sup id="fnref:p226-4"><a class="footnote-ref" href="#fn:p226-4">25</a></sup><sup id="fnref:p226-5"><a class="footnote-ref" href="#fn:p226-5">26</a></sup></p>
+<p>श्रुसुतसंहिताविषयानुकमः । 908 विषयाः</p>
+<p>प्रष्ठं</p>
+<p>पृष्ठं</p>
+<p>विषयाः ९ विलम्बिका-</p>
+<p>७ पैत्तिकारोचक-</p>
+<p>चिकित्सा</p>
+<p>९६३</p>
+<p>लक्षणम्</p>
+<p>589</p>
+<p>८ कफजारोचक- १० आमस्य विकारान्तर-</p>
+<p>चिकित्सा</p>
+<p>कारित्वम्</p>
+<p>358</p>
+<p>389</p>
+<p>९-१५ अरोचके कतिपये ११ विस्चिकाया असा-</p>
+<p>योगाः ९६४-९६५</p>
+<p>ध्यलक्षणम्</p>
+<p>889</p>
+<p>१६-१७ आगन्तुजारोचक- १३-१९ विसूचिकादि-</p>
+<p>चिकित्सा</p>
+<p>384</p>
+<p>चिकित्सा ९६१-९६२</p>
+<p>अष्टपञ्चारात्तमोऽध्यायः५८ २० आनाहसंप्राप्तिः ९६२ २१ आमजानाह-</p>
+<p>१-२ मूत्राघातप्रतिषे-</p>
+<p>धोपक्रमः</p>
+<p>लक्षणम्</p>
+<p>982</p>
+<p>364</p>
+<p>३-४ मूत्राघातानां नाम- २२ पुरीषजानाह-</p>
+<p>भिर्निर्देशः</p>
+<p>366</p>
+<p>लक्षणम्</p>
+<p>582</p>
+<p>५-६ वातकुण्डलिका- २३-२७ आनाहचिकित्सा ९६२</p>
+<p>355</p>
+<p>लक्षणम् सप्तपञ्चाशत्तमोऽ-</p>
+<p>७-८ वाताष्ठीलालक्षणम्९६६</p>
+<p>ध्यायः ५७</p>
+<p>९-१० वातबस्तिलक्षणम् ९६६ १-२ अरोचकप्रतिषे-</p>
+<p>११-१२ मूत्रातीतलक्षणम् ९६६</p>
+<p>धोपक्रमः</p>
+<p>९६३</p>
+<p>१३-१४ मूत्रजठरलक्षणम् ३ अरोचकसंप्राप्तिः ९६३</p>
+<p>344-940 ४-५ पञ्चविधारोचकानां</p>
+<p>१५-१६ मूत्रोत्सज्ञलक्षणम् ९६७</p>
+<p>लक्षणानि</p>
+<p>९६३</p>
+<p>१७ मूत्रक्षयलक्षणम् ९६७</p>
+<p>१८-१९ मूत्रप्रन्थिलक्षणम्९६७ ६ वातिकारोचक-</p>
+<p>२०-२१ मूत्रशुकलक्षणम् ९६७</p>
+<p>चिकित्सा</p>
+<p>883</p>
+<p>404</p>
+<p>उत्तरतन्त्रम् ।</p>
+<p>विषयाः</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>प्रष्ठं</p>
+<p>२३ कफजमूत्रकृच्छू- २२--२३ उष्णवातलक्षणम् ९६७ २४-२६ मूत्रीकसाद-</p>
+<p>चिकित्सा</p>
+<p>904</p>
+<p>२४ संनिपातजमूत्रकृच्छू-</p>
+<p>लक्षणम्</p>
+<p>380</p>
+<p>चिकित्सा 🕐</p>
+<p>904 २७-५० मूत्राघातानां</p>
+<p>चिकित्सा</p>
+<p>২५ अभिघातजमूत्रकृच्छू-</p>
+<p>900</p>
+<p>चिकित्सा ५१-५२ मूत्ररक्तचिकित्सा ९७०</p>
+<p>904 ५३-५७ मूत्राघाते घृतम् ९७०</p>
+<p>२६ पुरीषजमूत्रकुच्छू- ५८-६४ ,, बलाघृतम् ९७१</p>
+<p>चिकित्सां</p>
+<p>9 34 ६५-७२ ,, महाबला-</p>
+<p>२७ अश्मरीजमूत्रकृच्छू-</p>
+<p>घृतम्</p>
+<p>902</p>
+<p>चिकित्सा</p>
+<p>904 एकोनषष्टितमोऽध्यायः५९</p>
+<p>षष्टितमोऽध्यायः ६०</p>
+<p>१-२ मूत्रकृच्छ्रप्रतिषे-</p>
+<p>१-३ अमानुषोपसर्गप्रति-</p>
+<p>धोपक्रमः</p>
+<p>903</p>
+<p>षेधोपकमः</p>
+<p>904</p>
+<p>३ मूत्रकृच्छ्रमेदाः ९७३</p>
+<p>४ ग्रहसामान्य- ४-१४ वातजादिमेदेन मूत्र-</p>
+<p>लक्षणम्</p>
+<p>308</p>
+<p>कृच्छाणा लक्षणानि</p>
+<p>५ प्रहावेशयोग्या</p>
+<p>503-508</p>
+<p>नराः</p>
+<p>308 १५-१६ मूत्रकृच्छू-</p>
+<p>६-- ७ प्रहाधिपानां</p>
+<p>चिकित्सितम् ९७४</p>
+<p>संख्या</p>
+<p>308 १७-१९ वातजमूत्रकुच्छ्-</p>
+<p>८-१६ देवार्यष्टविधग्रहजुष्ट-</p>
+<p>चिकित्सा.</p>
+<p>908</p>
+<p>लक्षणं ९७६-९७७</p>
+<p>१७-१८ देवादीनां महण- २०-२२ पित्तजमूत्रकृच्छू-</p>
+<p>चिकित्सा ९७४-९७५</p>
+<p>कालः ।</p>
+<p>900</p>
+<p>सुश्रतसंहिताविषयानुकमः । 946</p>
+<p>विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>पृष्ठं</p>
+<p>१९ देहं विशन्तो प्रहाः</p>
+<p>४१-४२ प्रहजुष्टे खरपुरीषादि-</p>
+<p>कुतो न दृश्यन्ते ? ९७७</p>
+<p>तैलम्</p>
+<p>560</p>
+<p>„कतिपययोगाः९८० २०-२५ ग्रहाणां मनुष्यशरी-</p>
+<p>83-84</p>
+<p>„ अपराजितो</p>
+<p>रावेशे विचारः ९७८</p>
+<p>४६-५३</p>
+<p>योगः</p>
+<p>२६ ग्रहाणां भूतसंज्ञत्वे</p>
+<p>560-569</p>
+<p>हेतुः</p>
+<p>300</p>
+<p>५४-५५ देवम्रहे अचौक्षप्र-</p>
+<p>२७ भूतविद्याशब्द-</p>
+<p>योगनिषेधः</p>
+<p>369</p>
+<p>निरुक्तिः</p>
+<p>300</p>
+<p>५६ ग्रहजुष्टे हिताहारादि- २८-३० सर्वप्रहाणां सामान्य-</p>
+<p>सेवनम्</p>
+<p>869</p>
+<p>चिकित्सा ९७८-९७९</p>
+<p>एकषष्टितमोऽध्यायः ६१</p>
+<p>३१ ग्रहाणा वस्त्रादिप्रदा-</p>
+<p>१-२ अपस्मारप्रतिषे-</p>
+<p>नकालः</p>
+<p>808</p>
+<p>३२ देवप्रहचिकित्सा ९७९</p>
+<p>धोपक्रमः</p>
+<p>869</p>
+<p>३ अपस्मारनिरुक्तिः ९८२</p>
+<p>३३ असुरमहचिकित्सा९७९</p>
+<p>३४ गन्धर्वयक्षग्रहयो-</p>
+<p>४-६ अपस्मारनिदानम्९८२</p>
+<p>श्चिकित्सा</p>
+<p>७ अपस्मारपूर्व-</p>
+<p>909</p>
+<p>३५ पित्रमहचिकित्सा ९७९</p>
+<p>रूपाणि</p>
+<p>962</p>
+<p>३६ नाग-राक्षसमहयो-</p>
+<p>८-९ अपसारसामान्य-</p>
+<p>श्चिकित्सा</p>
+<p>505</p>
+<p>लक्षणम्</p>
+<p>962</p>
+<p>३७ पिशाचग्रह-</p>
+<p>१० अपसारमेदाः ९८२</p>
+<p>चिकित्सा</p>
+<p>११-१६ वातजादिमेदेनापस्मा-</p>
+<p>848</p>
+<p>रलक्षणानि९८२-९८३ ३८-३९ प्रहजुष्टे ध्रुपनम् ९७९</p>
+<p>४० प्रहजुष्टे गजपिष्प-</p>
+<p>१७ एकीयमतेऽपसारस्या-</p>
+<p>ल्यादियोगः ९८०</p>
+<p>गन्तुकत्वम्</p>
+<p>963</p>
+<p>उत्तरतन्त्रम् । विषयाः</p>
+<p>प्रष्ठं</p>
+<p>विषयाः</p>
+<p>पृष्ठं १८-२१ खमते दोषजत्वप्रति-</p>
+<p>२२-२९ फलघृतम्</p>
+<p>866-868</p>
+<p>पादनम्</p>
+<p>863</p>
+<p>,, ब्राह्मयादि- २२-३० अपसारे कतिपये</p>
+<p>30-32</p>
+<p>योगः</p>
+<p>368</p>
+<p>योगा.९८३-९८४</p>
+<p>,, सिराव्यधः ९८९</p>
+<p>,, सिद्धार्थकं 39-33</p>
+<p>,, चित्तप्रसाद-</p>
+<p>28-24</p>
+<p>घृतम् ९८४</p>
+<p>नादि</p>
+<p>., पश्चगव्यं घृतम्</p>
+<p>968 28-30</p>
+<p>968-964</p>
+<p>त्रिषषितमोऽध्यायः ६३</p>
+<p>„ भाग्यांदि- 36-80</p>
+<p>१-२ रसमेदविकल्पो-</p>
+<p>सुरा</p>
+<p>९८५</p>
+<p>पक्रमः</p>
+<p>550</p>
+<p>,, सिराव्यधः ९८५</p>
+<p>३ रसमेदकथने प्रयो-</p>
+<p>जनम् द्विषष्टितमोऽध्यायः ६२</p>
+<p>550</p>
+<p>४ रसमेदाः ९९० १-२ उन्मादप्रतिषे-</p>
+<p>५ दोषभेदे रसभेदोन</p>
+<p>धोपक्रमः ९८५</p>
+<p>पयोगः</p>
+<p>990</p>
+<p>३ उन्मादनिइक्तिः ९८५</p>
+<p>६-८ पञ्चदश द्विरस- ४-५ उन्मादमेदाः</p>
+<p>984</p>
+<p>संयोगाः ६-७ उन्मादपूर्वरूपाणि९८५</p>
+<p>880</p>
+<p>९-१० विशतिस्रिरस- ८-१३ पद्यविधोन्मादानां</p>
+<p>संयोगाः ९९०-९९१</p>
+<p>लक्षणानि ९८६-९८७</p>
+<p>११-१२ पञ्चदश चतुष्करस- १४-१९ उन्मादे सामान्य-</p>
+<p>संयोगाः</p>
+<p>चिकिरसा</p>
+<p>889</p>
+<p>१३-१४ षद् पश्चरससंयोगा</p>
+<p>920-966</p>
+<p>559-552 20-29</p>
+<p>,, आहार-</p>
+<p>१५ एकः षड्रससंयोगः ९९२</p>
+<p>बिधानम् ९८६</p>
+<p>सुश्रुतसंहिताविषयानुकमः । 900</p>
+<p>प्रष्ठं</p>
+<p>प्रष्ठं विषयाः</p>
+<p>विषयाः</p>
+<p>५९ लिग्धाहारविषयः ९९८ १६ असंयुक्ताः षड्रसाः९९२ १७ अध्यायोपसंहारः९९२</p>
+<p>६० रुक्षाहारविषयः ९९८</p>
+<p>६१ द्रवशुष्काहारयो- चतुःषष्टितमोऽध्यायः ६४</p>
+<p>र्विषयः</p>
+<p>596 १-२ खस्थवृत्तोपक्रमः ९९२</p>
+<p>६२ एककालोभयकाला- ३-४ खस्थलक्षणम्</p>
+<p>हारविषयः</p>
+<p>396</p>
+<p>997-993</p>
+<p>६३ औषधयुक्तमात्राही- ५ ऋत्वाश्रयं खस्थ-</p>
+<p>नाहारविषयः</p>
+<p>वृत्तम्</p>
+<p>993</p>
+<p>354 ६-१२ वर्षाचर्या</p>
+<p>९९३</p>
+<p>६४ यथर्तुदत्ताहार- १३-२० शरचर्या ९९३-९९४</p>
+<p>फलम्</p>
+<p>386 २१-३१ हेमन्तचयाँ</p>
+<p>६५ दशौषधकालाः</p>
+<p>336</p>
+<p>998-994</p>
+<p>६६ अभक्तकाल-</p>
+<p>निरूपणम् ३२-३९ वसन्तचर्या</p>
+<p>333</p>
+<p>६७ अभक्तगुणविषय-</p>
+<p>994-995 ४०-४५ प्रीष्मचयाँ</p>
+<p>निरूपणम्</p>
+<p>399</p>
+<p>335</p>
+<p>६८-६९ प्राग्भक्तकाल- ४६-५४ प्रावृद्चर्या</p>
+<p>निरूपणम्</p>
+<p>335</p>
+<p>338-330</p>
+<p>७०-७२ अधोभक्तमध्यभक्त- ५५ आर्तवविधिसेवन-</p>
+<p>योर्रुक्षणम्</p>
+<p>330</p>
+<p>355</p>
+<p>फलम्</p>
+<p>७३-७५ अन्तराभक्तसभक्त- ५६ द्वादशाशन-</p>
+<p>प्रविचारा.</p>
+<p>निरूपणम् ९९९-१०००</p>
+<p>390 ५७ भीताहारविषयः ९९८</p>
+<p>७६-७७ सामुद्रकाल- ५८ उष्णाहारविषयः ९९८</p>
+<p>निरूपणम्</p>
+<p>9000</p>
+<p>उत्तरतन्त्रम्।</p>
+<p>909 विषयाः</p>
+<p>पृष्ठं</p>
+<p>विषयाः</p>
+<p>দূষ্ঠ ७८-७९ मुहुर्मुहुःकालनि-</p>
+<p>१८ अपवर्गलक्षणम् १००३</p>
+<p>रूपणम् १०००</p>
+<p>१९ वाक्यरोष- ८०-८३ प्रासप्रासान्तरकाल-</p>
+<p>लक्षणम्</p>
+<p>9003</p>
+<p>निरूपणम्</p>
+<p>9000</p>
+<p>२० अर्थापत्ति- ८४ आहारकालनि-</p>
+<p>लक्षणम् १००३</p>
+<p>रूपणम्</p>
+<p>9000</p>
+<p>२१ विपर्ययलक्षणम् १००३ पञ्चषष्टितमोऽध्यायः ६५</p>
+<p>२२ प्रसङ्गलक्षणम् १-२ तन्त्रयुक्लभ्यायो-</p>
+<p>9003-9008</p>
+<p>पक्रमः</p>
+<p>9009</p>
+<p>२३ एकान्तलक्षणम् १००४</p>
+<p>३ द्वात्रिंशतत्त्रयुक्तीनां</p>
+<p>२४ अनेकार्थ-</p>
+<p>नामतो निर्देशः १००१</p>
+<p>लक्षणम् १००४ ४-७ तन्त्रयुक्तीनां प्रयो-</p>
+<p>२५ पूर्वपक्षलक्षणम् १००४</p>
+<p>जनम्</p>
+<p>9009</p>
+<p>२६-२७ निर्णयलक्षणम् १००४</p>
+<p>८ अधिकरण-</p>
+<p>२८ अनुमतलक्षणम् १००४</p>
+<p>लक्षणम्</p>
+<p>9002</p>
+<p>२९ विधानलक्षणम् १००४</p>
+<p>९ योगलक्षणम् १००२</p>
+<p>३० अनागतावेक्षण- १० पदार्थलक्षणम् १००२</p>
+<p>लक्षणम्</p>
+<p>9008 ११ हेत्वर्थलक्षणम् १००२</p>
+<p>३१ अतिकान्तावेक्षण- १२ उद्देशलक्षणम् १००२</p>
+<p>लक्षणम्</p>
+<p>9008 १३ निर्देशलक्षणम् १००२</p>
+<p>३२ सशयलक्षणम् १००५ १४ उपदेशलक्षणम् १००३</p>
+<p>३३ व्याख्यान- १५ अपदेशलक्षणम् १००३</p>
+<p>लक्षणम्</p>
+<p>9004 १६ प्रदेशलक्षणम् १००३</p>
+<p>३४ खसंज्ञालक्षणम् १००५ १७ अतिदेश-</p>
+<p>३५ निर्वचनलक्षणम् १००५</p>
+<p>लक्षणम्</p>
+<p>9003</p>
+<p>सुश्रृतसंहिताविषयानुकर्मः । 900</p>
+<p>पृष्ठं विषयाः</p>
+<p>विषयाः</p>
+<p>६ दोषादीनां देहधार-</p>
+<p>३६ निदर्शनलक्षणम् १००५</p>
+<p>३७ नियोगलक्षणम् १००५</p>
+<p>9000</p>
+<p>कलम</p>
+<p>३८ समुचयलक्षणम् १००५</p>
+<p>७-८ तम्त्रोक्तविषयोप-</p>
+<p>३९ विकल्पलक्षणम् १००५</p>
+<p>संहार:</p>
+<p>9000</p>
+<p>४९ जह्यलक्षणम्</p>
+<p>९-११ द्विषष्टिदोषभेदनि-</p>
+<p>9004-9006</p>
+<p>9000</p>
+<p>रूपणम् ४१-४२ अध्यायोप-</p>
+<p>१२-१४ उक्तविषयोप-</p>
+<p>संहारः</p>
+<p>9006</p>
+<p>संहार: १००७-१००८ षट्रषष्टितमोऽध्यायः ६६</p>
+<p>१५-१६ एतत्तन्त्रप्रशंसा १००८ १-३ दोषभेदविकल्पोप-<sup id="fnref:p233-1"><a class="footnote-ref" href="#fn:p233-1">27</a></sup></p>
+<p>सुश्रुतसंहिता ।</p>
+<p>सूत्रस्थानम् ।</p>
+<p>प्रथमोऽध्यायः ।</p>
+<p>अथातो वेदोत्पैत्तिमध्यायं व्याख्यास्यामः ॥ १ ॥</p>
+<p>यथोवाच भगवान् धन्वन्तरिः ॥ २ ॥</p>
+<p>अथ खलु भगवन्तममरवरमृषिगणपरिवृतमाश्रमस्थं काझिराजं दिबोदेासं धन्वन्तरिमौपधेनवचैतरणौरअपौष्कलावतकरवीर्थ(र)गो- पुररक्षितसुश्चतप्रभृतय ऊचु. ॥ ३ ॥</p>
+<p>भगवन् ! शारीरमानसागैन्तुभिर्व्याधिभिविंविधवेद्नाभिघातो- पद्धतान् सनाथानप्यनाथवद्विचेष्टमानान् विकोशतश्च मानवानभि- समीक्ष्य मनसि नः पीडा भवति, तेषां सुखैषिणां रोगोपशमार्थ- माध्मनश्च प्राणयात्रार्थं प्रजाहितहेतोरायुर्वेदं श्रोतुमिच्छाम इहोपदि- इयमानम्, अत्रायत्तमैहिकमामुध्मिकं च श्रेयः; तद्भगवन्तमुपपन्नाः साः शिष्यत्वेनेति ॥ ४ ॥</p>
+<p>तानुवाच भगवान्—स्वागतं वः; सर्वे एवामीमांस्या अध्याप्याश्च भनन्तो वत्साः ॥ ५ ॥</p>
+<p>इह खल्वायुर्वेदं नामोपेंाङ्गमधर्ववेदस्यानुत्पाद्यैव प्रजाः श्लोक- शतसहस्रमध्यायसहस्रं च कृतवान् स्वयम्भूः, ततोऽल्पायुष्ट्रमल्प- मेधस्त्वं चालोक्य नराणां भूयोऽष्टधा प्रणीतवान् ॥ ६ ॥ १ 'वेदोत्पत्तिनामाध्याय' इति, 'वेदोत्पत्ति नामाध्याय' इति च. । २ 'दिवोदाइां' इति हा. । ३ 'शारीरमानसागन्तुस्वाभाविकें' इति हा. ।<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">28</a></sup></p>
+<p>सुश्रुतसंहिता ।</p>
+<p>ि अ० १</p>
+<p>तद्यथा- शल्यं, शालाक्यं, कायचिकित्सा, भूतविद्या, कौमार- भ्रत्यम्, अगदतन्नं, रसायनतन्नं, वाजीकरणतन्नमिति ॥ ७ ॥</p>
+<p>अथास्य प्रत्यङ्गलक्षणसैमासः ।- // तत्र, शब्यं नाम विविधतृणकाष्ठपाषाणपां शुलोहलोष्टास्थिबालन- खपूर्यांसावदुष्टवणान्तर्गर्भशल्योद्धरणार्थं, यन्नशस्त्रक्षाराग्निप्रणिधा- नव्रणविनिश्चयार्थ च (॥ १॥); ्रशालाक्यं नामोर्ध्वजञ्चगतानां अवणनयनवदनघाणादिसंश्रितानां व्याधीनामुपशमनार्थम् (॥ २ ॥ ),</p>
+<p>कायचिकित्सा नाम सर्वाङ्गसंश्रितानां व्याघीनां उवररकैपित्त- शोषोन्मादापसारकुष्ठमेहेँतिसारादीनामुपशमनार्थम् (॥ ३ ॥)</p>
+<p>भूतविद्या नाम देवासुरगन्धर्वयक्षरक्षःपितृपिशाचनागग्रहाद्युप- सृष्टचेतसां शान्तिकर्मबलिहरणादिग्रहोपशमनार्थम् (॥ ४॥)</p>
+<p>क्रौमारश्वसं नाम कुमारभरणधात्रीक्षीरदोषसंशोधनार्थं दुष्ट- स्तन्यग्रहसमुखानां च व्याधीनामुपशमनार्थम् (॥ ५॥);</p>
+<p>अगदतन्नं नाम सर्पकीटऌतों मूषकादिदष्टविषव्य अनार्थ विविध- विंषसंयोगोपशमनार्थ च (॥ ६ ॥);</p>
+<p>रसायनतन्नं नाम वयःस्थापनमायुर्मेधाबलकरं रोगापहरण- समर्थ च ( ॥ ७ ॥ ), ्रवाजीकरणतम्रं नामाल्पदुष्टक्षीणविशुष्करेतसामाप्यायनप्रसादो- पचयजनननिमित्तं प्रहर्षजननार्थं च (॥ ८॥)॥ ८॥</p>
+<p>१ 'प्रत्येकाङ्गलक्षणसमास ' इति च; 'प्रत्येकमङ्गलक्षणसमास' इति 'अथाख प्रत्यज्ञ रुक्षण समासेनोपदेक्ष्यामः' इति च पा०।<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">29</a></sup><sup id="fnref:p235-2"><a class="footnote-ref" href="#fn:p235-2">30</a></sup><sup id="fnref:p235-3"><a class="footnote-ref" href="#fn:p235-3">31</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0216.jpg" alt="Page 216 of the scan: a picture, a plate or a page with little text." loading="lazy" width="471" height="715">
+<figcaption><strong>Scan page 216.</strong> Page 216 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 190–235 of the <a href="https://archive.org/details/in.ernet.dli.2015.369682">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p195-1">
+<p>तीक्ष्णाजनदुबेलस्य</p>
+<p>१-२ रक्ताभिष्यन्दप्रतिषे-</p>
+<p>नयनस्य प्रत्य-</p>
+<p>धोपक्रमः</p>
+<p>688</p>
+<p>जनम्</p>
+<p>000</p>
+<p>३-१४ रक्ताभिष्यन्द-रक्ता-</p>
+<p>५१-५३ प्रक्तिन्नवत्मीनि चूर्णा-</p>
+<p>धिमन्थ-सिरा-</p>
+<p>जनम्</p>
+<p>000&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>वातजतिमिरे पट-</p>
+<p>विधिः ७८२-७८३</p>
+<p>पाकाजनम्</p>
+<p>960</p>
+<p>३६-३७ वातजरागितिमिर-</p>
+<p>६१-६३ सम्यग्विदे नेत्रे</p>
+<p>चिकित्सितम्</p>
+<p>पश्चात्कर्म</p>
+<p>069</p>
+<p>530</p>
+<p>३८-४० पित्तजतिमिर-</p>
+<p>६४-६८ सम्यग्लिखित-</p>
+<p>चिकित्सितम</p>
+<p>069</p>
+<p>लक्षणम्</p>
+<p>520</p>
+<p>४१-४३ कफातिमिरे नस्यधू-</p>
+<p>६९-७० सम्यग्लिखिते धाव-</p>
+<p>मतर्पणपुटपाकाज्जन-</p>
+<p>नादिविधिः ७८३-७८४</p>
+<p>नरसकियाजन-&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-2">
+<p>श्लैष्मिके लिज्जनाशे</p>
+<p>योगाः</p>
+<p>930</p>
+<p>शस्त्रकर्मानहाः</p>
+<p>668</p>
+<p>४४-४५ सर्बजकाच-</p>
+<p>७२-७९ दैवक्रतछिद्रादन्यत्र</p>
+<p>चिकित्सा</p>
+<p>929</p>
+<p>वेधे चिकित्सा</p>
+<p>928</p>
+<p>४६-४७ तिमिरेष्वभिष्यन्द-&#160;<a class="footnote-backref" href="#fnref:p198-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-3">
+<p>शस्त्रकर्माहों लिङ्ग-</p>
+<p>चिकित्साति-</p>
+<p>देशः</p>
+<p>नाशः</p>
+<p>409-402</p>
+<p>820&#160;<a class="footnote-backref" href="#fnref:p198-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>अतितृप्तनेत्र-&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-2">
+<p>,, परिहार्याणि ७८९</p>
+<p>लक्षणम्</p>
+<p>966&#160;<a class="footnote-backref" href="#fnref:p199-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-3">
+<p>,, व्याप-&#160;<a class="footnote-backref" href="#fnref:p199-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-4">
+<p>हीनत्र सनेत्र-</p>
+<p>चिकित्सा ७८९</p>
+<p>लक्षणम्</p>
+<p>966</p>
+<p>३१-पुटपाकस्य सम्यग्यो-</p>
+<p>.१६ हीनातितृप्तयो-</p>
+<p>गलक्षणं</p>
+<p>श्चिकित्सा</p>
+<p>220</p>
+<p>966&#160;<a class="footnote-backref" href="#fnref:p199-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>अतिनिर्गतनयन-&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-2">
+<p>प्रसादनरोपणयोहींन-</p>
+<p>चिकित्सा</p>
+<p>490</p>
+<p>योगलक्षणम</p>
+<p>698</p>
+<p>९-१५ कुकूणकलक्षणं चि-&#160;<a class="footnote-backref" href="#fnref:p201-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-3">
+<p>पूर्वोक्तबीजेनान्यान्य-</p>
+<p>जनानि कार्याणि ७९४</p>
+<p>कित्सा च ७९७-७९८</p>
+<p>८४-९३ घूर्णाअनविधानम्&#160;<a class="footnote-backref" href="#fnref:p201-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-4">
+<p>बालानां ग्रुकलेखना-</p>
+<p>र्थमजनम्</p>
+<p>498-494</p>
+<p>380&#160;<a class="footnote-backref" href="#fnref:p201-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-1">
+<p>क्षयजचिरोरोग-</p>
+<p>चिकित्सा ८९७</p>
+<p>र्लक्षणम् ८१४&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-2">
+<p>क्षयजशिरोरोग-</p>
+<p>२६-- २९ किमिजशिरोरोग-</p>
+<p>लक्षणम्</p>
+<p>698</p>
+<p>चिकित्सा ८१७-८१८&#160;<a class="footnote-backref" href="#fnref:p205-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-3">
+<p>सर्यावर्त्तक-&#160;<a class="footnote-backref" href="#fnref:p205-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-4">
+<p>क्रिमिजशिरोरोग-</p>
+<p>- चिकित्सा</p>
+<p>लक्षणम्</p>
+<p>698</p>
+<p>696&#160;<a class="footnote-backref" href="#fnref:p205-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-1">
+<p>देहं विशन्तो ग्रहाः</p>
+<p>ध्यायः २८</p>
+<p>कसान्नोपल-</p>
+<p>१-२ स्कन्दग्रहप्रतिषेधो-</p>
+<p>भयन्ते ?</p>
+<p>620</p>
+<p>पक्रमः</p>
+<p>622&#160;<a class="footnote-backref" href="#fnref:p206-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-2">
+<p>स्कन्दप्रहार्त-&#160;<a class="footnote-backref" href="#fnref:p206-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-3">
+<p>स्कन्दप्रहे परिषे-</p>
+<p>लक्षणम्</p>
+<p>620</p>
+<p>चनम् ८२२&#160;<a class="footnote-backref" href="#fnref:p206-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-4">
+<p>स्कन्दापस्मारार्त-</p>
+<p>,, अभ्यज्ञनार्थ</p>
+<p>तैलम्</p>
+<p>लक्षणम्</p>
+<p>620</p>
+<p>८२३&#160;<a class="footnote-backref" href="#fnref:p206-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p206-5">
+<p>शकुनिप्रहार्त-</p>
+<p>, घृतं</p>
+<p>लक्षणम् ८२०-८२१</p>
+<p>623</p>
+<p>धूपनम्&#160;<a class="footnote-backref" href="#fnref:p206-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-1">
+<p>जृम्भाश्रुजोदावर्त-&#160;<a class="footnote-backref" href="#fnref:p226-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-2">
+<p>अजीर्णमेदाः</p>
+<p>550</p>
+<p>चिकित्सा</p>
+<p>540&#160;<a class="footnote-backref" href="#fnref:p226-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-3">
+<p>विसूचिकानि-&#160;<a class="footnote-backref" href="#fnref:p226-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-4">
+<p>क्षवजोदावर्त-</p>
+<p>रुक्तिः</p>
+<p>350</p>
+<p>चिकित्सा</p>
+<p>540</p>
+<p>५-६ विसूचिका-&#160;<a class="footnote-backref" href="#fnref:p226-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p226-5">
+<p>उद्गारजोदावर्त-</p>
+<p>लक्षणम्</p>
+<p>360</p>
+<p>चिकित्सा</p>
+<p>340</p>
+<p>५-८ अलस्कलक्षणम् ९६१&#160;<a class="footnote-backref" href="#fnref:p226-5" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p233-1">
+<p>एतत्तन्त्राध्ययन-</p>
+<p>क्रमः १००६-१००७</p>
+<p>फलम्</p>
+<p>9006 ४-५ दोषभेदविषये</p>
+<p>इत्युत्तरतन्नं समाप्तम् ।</p>
+<p>सुश्रुतप्रश्नः</p>
+<p>9000 समाप्ता चेयं सुश्रुतसंहिताविषयानुक्रमणिका ॥&#160;<a class="footnote-backref" href="#fnref:p233-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>'नाम यदुपाइं' इति हा.; 'आयुर्वेदमष्टाइमुपाइमधर्ववेदस्य इति च. !&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-1">
+<p>'पुयास्ताव- गर्भश्वल्योद्धरणार्थं इति पा०, 'षष्ट्याविधानै.' इत्यधिक. पाठः च । 'पूयास्ता- वान्तर्गभेशल्योद्धरणार्थ' इति हा. । ३ 'ज्वरातिसाररक्तपत्त' इति हा. ।&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-2">
+<p>‘‘मेहादीनामुपशमनार्थम्’ इति हा । ५ ‘'ऌतावृश्चिक'' इति हा. ।&#160;<a class="footnote-backref" href="#fnref:p235-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-3">
+<p>विविधविषसंयोगविषोपहतोपशमनार्थम्' इति हा. ।&#160;<a class="footnote-backref" href="#fnref:p235-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-4.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. कल्पस्थानम्">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. कल्पस्थानम्
+</div>
+</div>
+</a>
+<a href="chapter-6.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. सूत्रस्थानम्">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. सूत्रस्थानम्
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
